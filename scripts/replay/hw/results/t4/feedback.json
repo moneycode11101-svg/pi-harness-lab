@@ -1,0 +1,313 @@
+{
+  "calibration": {
+    "after_hits": 2,
+    "after_mae": 72.5,
+    "before_hits": 1,
+    "before_mae": 106.16666666666667,
+    "steps": [
+      {
+        "actual": [
+          828,
+          849,
+          674,
+          695
+        ],
+        "adjusted": [
+          921,
+          939,
+          797,
+          815
+        ],
+        "best": "defer",
+        "choice_after": "defer",
+        "choice_before": "defer",
+        "decision": "e7c3ce2356f1935b946e678a16af71555b6be5b5e3d08e483cc6d9b460374d44",
+        "errors_after": [
+          -93,
+          -90,
+          -123,
+          -120
+        ],
+        "original": [
+          921,
+          939,
+          797,
+          815
+        ],
+        "previous_sets": 0,
+        "signed_errors": [
+          -93,
+          -90,
+          -123,
+          -120
+        ],
+        "task": "calc"
+      },
+      {
+        "actual": [
+          1910,
+          1952,
+          2012,
+          2054
+        ],
+        "adjusted": [
+          2082,
+          2118,
+          2048,
+          2084
+        ],
+        "best": "base",
+        "choice_after": "defer",
+        "choice_before": "defer",
+        "decision": "4c81f3d6d6b46d05fd8bad016b89c169c1bdd0237e1f3254533052d42300bf11",
+        "errors_after": [
+          -172,
+          -166,
+          -36,
+          -30
+        ],
+        "original": [
+          2082,
+          2118,
+          2048,
+          2084
+        ],
+        "previous_sets": 0,
+        "signed_errors": [
+          -172,
+          -166,
+          -36,
+          -30
+        ],
+        "task": "revision"
+      },
+      {
+        "actual": [
+          1760,
+          1802,
+          1862,
+          1904
+        ],
+        "adjusted": [
+          1770,
+          1812,
+          1872,
+          1914
+        ],
+        "best": "base",
+        "choice_after": "base",
+        "choice_before": "defer",
+        "decision": "e79b3d62d5eccd1847493047a0975084511306f4b99a503db540c36f6c3ee149",
+        "errors_after": [
+          -10,
+          -10,
+          -10,
+          -10
+        ],
+        "original": [
+          1942,
+          1978,
+          1908,
+          1944
+        ],
+        "previous_sets": 1,
+        "signed_errors": [
+          -182,
+          -176,
+          -46,
+          -40
+        ],
+        "task": "missing"
+      }
+    ]
+  },
+  "grid": {
+    "conditions": 183315,
+    "cpu_gpu_checked": 549945,
+    "losses": 145918,
+    "max_extra": 1180.0,
+    "min_extra": -135.52,
+    "sha256": "df3253d108ea3f597ca1d4ed101a1ee7dd763088b9a2430ef5834bbeae2526dd",
+    "ties": 1818,
+    "wins": 35579
+  },
+  "input_digest": "36f4429acad06dab3522c1328ee3128ae1571f553d3334c3a5c852ab642407d1",
+  "notes": "Diagnostic after the trial. Hints are hypothetical. Repeated grid rows are not new answers.",
+  "paired": {
+    "base": {
+      "arms": [
+        "base",
+        "base",
+        "base"
+      ],
+      "cache": 0,
+      "calls": 5,
+      "expected_missing": 1,
+      "follow": 1906,
+      "fresh": 4362,
+      "gross": 4498,
+      "hit_ratio": 0.0,
+      "initial": 2592,
+      "load_calls": 0,
+      "ms": 11302,
+      "net": 4498,
+      "output": 136,
+      "qualified": 3,
+      "tools": 3
+    },
+    "both": {
+      "arms": [
+        "both",
+        "both",
+        "both"
+      ],
+      "cache": 2175,
+      "calls": 7,
+      "expected_missing": 1,
+      "follow": 2515,
+      "fresh": 4479,
+      "gross": 6828,
+      "hit_ratio": 0.3268710550045086,
+      "initial": 2138,
+      "load_calls": 2,
+      "ms": 15458,
+      "net": 4653,
+      "output": 174,
+      "qualified": 3,
+      "tools": 5
+    },
+    "check": {
+      "arms": [
+        "check",
+        "check",
+        "check"
+      ],
+      "cache": 0,
+      "calls": 5,
+      "expected_missing": 1,
+      "follow": 1948,
+      "fresh": 4467,
+      "gross": 4603,
+      "hit_ratio": 0.0,
+      "initial": 2655,
+      "load_calls": 0,
+      "ms": 11989,
+      "net": 4603,
+      "output": 136,
+      "qualified": 3,
+      "tools": 3
+    },
+    "defer": {
+      "arms": [
+        "defer",
+        "defer",
+        "defer"
+      ],
+      "cache": 2133,
+      "calls": 7,
+      "expected_missing": 1,
+      "follow": 2473,
+      "fresh": 4374,
+      "gross": 6681,
+      "hit_ratio": 0.3278008298755187,
+      "initial": 2075,
+      "load_calls": 2,
+      "ms": 16218,
+      "net": 4548,
+      "output": 174,
+      "qualified": 3,
+      "tools": 5
+    },
+    "given_file_hint": {
+      "arms": [
+        "defer",
+        "base",
+        "base"
+      ],
+      "cache": 0,
+      "calls": 5,
+      "expected_missing": 1,
+      "follow": 1906,
+      "fresh": 4208,
+      "gross": 4344,
+      "hit_ratio": 0.0,
+      "initial": 2438,
+      "load_calls": 0,
+      "ms": 11657,
+      "net": 4344,
+      "output": 136,
+      "qualified": 3,
+      "tools": 3
+    },
+    "without_hint": {
+      "arms": [
+        "defer",
+        "defer",
+        "defer"
+      ],
+      "cache": 2133,
+      "calls": 7,
+      "expected_missing": 1,
+      "follow": 2473,
+      "fresh": 4374,
+      "gross": 6681,
+      "hit_ratio": 0.3278008298755187,
+      "initial": 2075,
+      "load_calls": 2,
+      "ms": 16218,
+      "net": 4548,
+      "output": 174,
+      "qualified": 3,
+      "tools": 5
+    }
+  },
+  "protocol": "feedback-1",
+  "sensitivity": [
+    {
+      "file_fraction_break_even": 0.6015625,
+      "late_minus_early": [
+        -154.0,
+        102.0,
+        102.0
+      ],
+      "reprocess_percent": 0
+    },
+    {
+      "file_fraction_break_even": 0.5775036093975588,
+      "late_minus_early": [
+        -154.0,
+        112.78,
+        112.55
+      ],
+      "reprocess_percent": 1
+    },
+    {
+      "file_fraction_break_even": 0.4246518681924721,
+      "late_minus_early": [
+        -154.0,
+        209.8,
+        207.5
+      ],
+      "reprocess_percent": 10
+    },
+    {
+      "file_fraction_break_even": 0.1951219512195122,
+      "late_minus_early": [
+        -154.0,
+        641.0,
+        629.5
+      ],
+      "reprocess_percent": 50
+    },
+    {
+      "file_fraction_break_even": 0.1164461247637051,
+      "late_minus_early": [
+        -154.0,
+        1180.0,
+        1157.0
+      ],
+      "reprocess_percent": 100
+    }
+  ],
+  "unit": "independent short sessions, conditional reweighting"
+}

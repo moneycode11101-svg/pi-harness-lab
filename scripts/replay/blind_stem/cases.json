@@ -1,0 +1,50 @@
+[
+  {
+    "kind": "shared_parameters",
+    "prompt": "Two branches share the same trainable convolution stack. Its depthwise 1D convolution has 6 input channels, two distinct length-5 filters per input channel, and one bias per filter. A bias-free pointwise convolution maps all resulting channels to 5 outputs. Each branch then applies its own trainable scalar gain per output channel. The results are averaged with fixed weights. There are no other parameters. How many distinct trainable scalars are there? Reply only with one decimal integer.",
+    "expected": "142",
+    "difficulty": "medium"
+  },
+  {
+    "kind": "causal_support",
+    "prompt": "In a causal network, h[t] reads exactly x[2t], x[2t-3], and x[2t-6]. Output y[t] reads exactly h[t], h[t-2], and h[t-4]. Negative indices are fixed zero padding. Count distinct real input indices of x that can influence both y[5] and y[6], then distinct real indices that can influence at least one of them. Count index 0 as real. Ignore weight cancellations. Reply only with two decimal integers separated by /, intersection first and union second.",
+    "expected": "3/12",
+    "difficulty": "hard"
+  },
+  {
+    "kind": "tank_control",
+    "prompt": "A tank twin starts at 4 liters with the pump off. Each tick first drains 3 liters or all remaining water if less. It then adds 5 liters if the pump was on at the start of that tick. Finally it sets the pump for the next tick to on at levels of 2 liters or less, off at 8 liters or more, and otherwise leaves its state unchanged. After seven ticks, report final liters and number of ticks that added water. Reply only with two decimal integers separated by /, liters first.",
+    "expected": "0/3",
+    "difficulty": "medium"
+  },
+  {
+    "kind": "sensor_calibration",
+    "prompt": "A machine twin predicts sensor readings as y[t] = g*x[t-d] + b. Delay d is 0, 1, or 2 ticks. Gain g is 1 or 2. Offset b is an integer from 0 through 9. At ticks 0 through 6, x is respectively [3, 8, 5, 12, 7, 2, 9]. At ticks 2 through 6, recorded y is respectively [19, 16, 27, 17, 7]. Exactly one recorded y differs from the prediction. Find d, g, b, and the corrupted tick t. Reply only with four decimal integers in that order separated by /.",
+    "expected": "1/2/3/3",
+    "difficulty": "hard"
+  },
+  {
+    "kind": "deployment_mix",
+    "prompt": "On 90 routine and 10 rare test cases, model M makes 9 routine errors and 4 rare errors. Model N makes 18 routine errors and 1 rare error. Deployment traffic is 60% routine and 40% rare. Assume each model's error rate within each group carries over exactly. Which model has the lower expected deployment error rate, and by how many percentage points? Reply only with the winning uppercase letter, a slash, and the decimal integer gap in percentage points.",
+    "expected": "N/6",
+    "difficulty": "medium"
+  },
+  {
+    "kind": "in_place_update",
+    "prompt": "Four cells A, B, C, D initially hold [8, 2, 6, 4] from left to right. Fixed outside neighbors are 0 on the left and 10 on the right. Each sweep replaces each cell with the floor of the mean of its two immediate neighbors. The reference reads a snapshot taken at the start of each sweep. The implementation updates cells in place from A to D, reading current values. After two sweeps of each method, which cells differ between them? Reply only with their uppercase letters concatenated in alphabetical order.",
+    "expected": "ACD",
+    "difficulty": "hard"
+  },
+  {
+    "kind": "robot_schedule",
+    "prompt": "Two identical robots each handle one job at a time. Jobs A through F last 3, 2, 4, 3, 2, 2 ticks respectively, each uninterrupted on one robot. A, B, C are ready at tick 0. D waits for A to finish, E for both A and B, F for both D and E. Starts must occur at integer ticks. Immediate handoffs and idling are allowed. Reply only with the minimum finish tick for all jobs, /, then the uppercase letters of jobs starting at 0 in every optimal schedule, alphabetically without spaces.",
+    "expected": "9/A",
+    "difficulty": "hard"
+  },
+  {
+    "kind": "paired_outcomes",
+    "prompt": "On the same 120 labeled binary examples, the old classifier gets 89 correct and the replacement gets 83 correct. They predict different labels on 24 examples. Each classifier always predicts exactly one of the two labels. How many old mistakes does the replacement fix, and how many previously correct predictions become wrong? Reply only with two decimal integers separated by /, fixes first and regressions second.",
+    "expected": "9/15",
+    "difficulty": "medium"
+  }
+]

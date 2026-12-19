@@ -1,0 +1,1 @@
+{"gpu": "Tesla T4", "jobs": [["hw/feedback.py", "--gpu", "--input", "hw/results/feedback_input.json", "--out", "out/feedback.json"]], "seconds": [4.1484], "source": {"hw/feedback.py": "2d64cd588dd1551f4a046595c054cbbdc988a82055e01fa1e8c3225198e8b2ac", "hw/results/feedback_input.json": "829cc422d006878684bb7f3f4e07d24da0a343677ae6d193e4f8481d9ab2e2bc"}}

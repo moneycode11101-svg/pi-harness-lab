@@ -1,0 +1,208 @@
+{
+  "seal": "e0d98286434104979bf469889f1578f9e19e045bfe9bc281c83e316a1db782d5",
+  "version": 1,
+  "inputs": {
+    "archiveSHA256": "3c8106905919e653dc6f41d2d241da4fa48a20ac67f9d5962f20481b0633251f",
+    "generatorSHA256": "611d912ac6c80390ca7e8756b0d04271a84fc4bae0ed37befddaa6eed925ac70",
+    "core": 912,
+    "tool": 124,
+    "checkTokens": 18
+  },
+  "estimand": "new input plus output, all calls of one independent synthetic task",
+  "caveat": "wide scenario band, not a confidence interval. Nominal winner for audit only. Keep base on overlap.",
+  "split": "development",
+  "predictions": {
+    "calc": {
+      "byArm": {
+        "base": {
+          "net": 921,
+          "firstInput": 912,
+          "min": 571,
+          "max": 1371,
+          "calls": 1,
+          "tools": 0,
+          "loads": 0,
+          "reads": 0,
+          "expectedMiss": 0,
+          "strict": true,
+          "evidence": null
+        },
+        "check": {
+          "net": 939,
+          "firstInput": 930,
+          "min": 589,
+          "max": 1389,
+          "calls": 1,
+          "tools": 0,
+          "loads": 0,
+          "reads": 0,
+          "expectedMiss": 0,
+          "strict": true,
+          "evidence": null
+        },
+        "defer": {
+          "net": 797,
+          "firstInput": 788,
+          "min": 447,
+          "max": 1247,
+          "calls": 1,
+          "tools": 0,
+          "loads": 0,
+          "reads": 0,
+          "expectedMiss": 0,
+          "strict": true,
+          "evidence": null
+        },
+        "both": {
+          "net": 815,
+          "firstInput": 806,
+          "min": 465,
+          "max": 1265,
+          "calls": 1,
+          "tools": 0,
+          "loads": 0,
+          "reads": 0,
+          "expectedMiss": 0,
+          "strict": true,
+          "evidence": null
+        }
+      },
+      "rank": [
+        "defer",
+        "both",
+        "base",
+        "check"
+      ],
+      "nominal": "defer",
+      "conservative": "base"
+    },
+    "revision": {
+      "byArm": {
+        "base": {
+          "net": 2082,
+          "firstInput": 912,
+          "min": 823,
+          "max": 2532,
+          "calls": 2,
+          "tools": 2,
+          "loads": 0,
+          "reads": 2,
+          "expectedMiss": 0,
+          "strict": true,
+          "evidence": true
+        },
+        "check": {
+          "net": 2118,
+          "firstInput": 930,
+          "min": 841,
+          "max": 2568,
+          "calls": 2,
+          "tools": 2,
+          "loads": 0,
+          "reads": 2,
+          "expectedMiss": 0,
+          "strict": true,
+          "evidence": true
+        },
+        "defer": {
+          "net": 2048,
+          "firstInput": 788,
+          "min": 913,
+          "max": 2498,
+          "calls": 3,
+          "tools": 3,
+          "loads": 1,
+          "reads": 2,
+          "expectedMiss": 0,
+          "strict": true,
+          "evidence": true
+        },
+        "both": {
+          "net": 2084,
+          "firstInput": 806,
+          "min": 931,
+          "max": 2534,
+          "calls": 3,
+          "tools": 3,
+          "loads": 1,
+          "reads": 2,
+          "expectedMiss": 0,
+          "strict": true,
+          "evidence": true
+        }
+      },
+      "rank": [
+        "defer",
+        "base",
+        "both",
+        "check"
+      ],
+      "nominal": "defer",
+      "conservative": "base"
+    },
+    "missing": {
+      "byArm": {
+        "base": {
+          "net": 1942,
+          "firstInput": 912,
+          "min": 683,
+          "max": 2392,
+          "calls": 2,
+          "tools": 1,
+          "loads": 0,
+          "reads": 1,
+          "expectedMiss": 1,
+          "strict": true,
+          "evidence": true
+        },
+        "check": {
+          "net": 1978,
+          "firstInput": 930,
+          "min": 701,
+          "max": 2428,
+          "calls": 2,
+          "tools": 1,
+          "loads": 0,
+          "reads": 1,
+          "expectedMiss": 1,
+          "strict": true,
+          "evidence": true
+        },
+        "defer": {
+          "net": 1908,
+          "firstInput": 788,
+          "min": 773,
+          "max": 2358,
+          "calls": 3,
+          "tools": 2,
+          "loads": 1,
+          "reads": 1,
+          "expectedMiss": 1,
+          "strict": true,
+          "evidence": true
+        },
+        "both": {
+          "net": 1944,
+          "firstInput": 806,
+          "min": 791,
+          "max": 2394,
+          "calls": 3,
+          "tools": 2,
+          "loads": 1,
+          "reads": 1,
+          "expectedMiss": 1,
+          "strict": true,
+          "evidence": true
+        }
+      },
+      "rank": [
+        "defer",
+        "base",
+        "both",
+        "check"
+      ],
+      "nominal": "defer",
+      "conservative": "base"
+    }
+  }
+}

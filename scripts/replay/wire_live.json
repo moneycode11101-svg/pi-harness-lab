@@ -1,0 +1,38 @@
+{
+  "native-tagged": {
+    "fresh": 2116,
+    "cache": 5506,
+    "out": 39,
+    "calls": 4,
+    "exact": 4,
+    "tools": 0,
+    "matched": 13,
+    "fields": 13,
+    "net": 2155,
+    "total": 7661,
+    "transitions": [
+      -3,
+      -3,
+      -3
+    ],
+    "hit": 0.7223825767515087
+  },
+  "native-packed": {
+    "fresh": 1898,
+    "cache": 4982,
+    "out": 39,
+    "calls": 4,
+    "exact": 4,
+    "tools": 0,
+    "matched": 13,
+    "fields": 13,
+    "net": 1937,
+    "total": 6919,
+    "transitions": [
+      -3,
+      -3,
+      -3
+    ],
+    "hit": 0.7241279069767442
+  }
+}

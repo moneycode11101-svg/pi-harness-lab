@@ -1,0 +1,132 @@
+{
+  "recount": {
+    "source_pairs": [
+      {
+        "(1, 1)": 71,
+        "(0, 0)": 1
+      },
+      {
+        "(1, 1)": 18
+      }
+    ],
+    "fit": {
+      "bits": 144,
+      "failures": 2,
+      "queries": 1872,
+      "errors": {
+        "global": 866,
+        "version": 578,
+        "namespaced": 2,
+        "decline_all": 1858,
+        "selected": 0
+      },
+      "zero_error_masks": [
+        127
+      ]
+    },
+    "test": {
+      "bits": 36,
+      "failures": 0,
+      "queries": 468,
+      "errors": {
+        "global": 216,
+        "version": 144,
+        "namespaced": 0,
+        "decline_all": 468,
+        "selected": 0
+      }
+    },
+    "shift": {
+      "bits": 36,
+      "failures": 0,
+      "queries": 540,
+      "errors": {
+        "global": 252,
+        "version": 144,
+        "namespaced": 0,
+        "decline_all": 468,
+        "selected": 0
+      }
+    },
+    "training": {
+      "schedules": 2,
+      "pairs": 72,
+      "queries": 216,
+      "errors": {
+        "previous": 144,
+        "slot": 72,
+        "sequence": 72,
+        "both": 0
+      }
+    },
+    "combine": {
+      "schedules": 6,
+      "pairs": 18,
+      "queries": 324,
+      "errors": {
+        "previous": 252,
+        "slot": 54,
+        "sequence": 216,
+        "both": 0
+      }
+    },
+    "fresh": {
+      "schedules": 3,
+      "pairs": 18,
+      "queries": 216,
+      "errors": {
+        "previous": 162,
+        "slot": 108,
+        "sequence": 108,
+        "both": 0
+      }
+    }
+  },
+  "synthetic": {
+    "completed": {
+      "probes": 4336,
+      "wrong": 0
+    },
+    "task_alias": {
+      "probes": 4336,
+      "wrong": 1344,
+      "shortest": {
+        "events": [
+          1,
+          -1
+        ],
+        "outcomes": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "read": "B",
+        "want": null,
+        "got": 1
+      }
+    },
+    "pending": {
+      "probes": 4336,
+      "wrong": 240,
+      "shortest": {
+        "events": [
+          1,
+          -1,
+          2
+        ],
+        "outcomes": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "read": "A",
+        "want": null,
+        "got": 1
+      }
+    },
+    "task_and_start_gate": {
+      "probes": 4336,
+      "wrong": 0
+    }
+  }
+}

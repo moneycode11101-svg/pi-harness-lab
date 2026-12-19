@@ -1,0 +1,120 @@
+{
+  "scope_lock": "9365fd580f2c2d55d122f3cbb81ae6b0415bae2f8012d6db317548ba93bea2fd",
+  "selected": "both",
+  "groups": {
+    "training": {
+      "previous": {
+        "queries": 216,
+        "delivered": 72,
+        "withheld": 0,
+        "wrong": 144,
+        "false_answer": 1,
+        "miss": 0,
+        "misattributed": 143
+      },
+      "slot": {
+        "queries": 216,
+        "delivered": 144,
+        "withheld": 0,
+        "wrong": 72,
+        "false_answer": 1,
+        "miss": 0,
+        "misattributed": 71
+      },
+      "sequence": {
+        "queries": 216,
+        "delivered": 143,
+        "withheld": 1,
+        "wrong": 72,
+        "false_answer": 0,
+        "miss": 0,
+        "misattributed": 72
+      },
+      "both": {
+        "queries": 216,
+        "delivered": 215,
+        "withheld": 1,
+        "wrong": 0,
+        "false_answer": 0,
+        "miss": 0,
+        "misattributed": 0
+      }
+    },
+    "combine": {
+      "previous": {
+        "queries": 324,
+        "delivered": 72,
+        "withheld": 0,
+        "wrong": 252,
+        "false_answer": 108,
+        "miss": 0,
+        "misattributed": 144
+      },
+      "slot": {
+        "queries": 324,
+        "delivered": 162,
+        "withheld": 108,
+        "wrong": 54,
+        "false_answer": 0,
+        "miss": 0,
+        "misattributed": 54
+      },
+      "sequence": {
+        "queries": 324,
+        "delivered": 108,
+        "withheld": 0,
+        "wrong": 216,
+        "false_answer": 108,
+        "miss": 0,
+        "misattributed": 108
+      },
+      "both": {
+        "queries": 324,
+        "delivered": 216,
+        "withheld": 108,
+        "wrong": 0,
+        "false_answer": 0,
+        "miss": 0,
+        "misattributed": 0
+      }
+    },
+    "fresh": {
+      "previous": {
+        "queries": 216,
+        "delivered": 54,
+        "withheld": 0,
+        "wrong": 162,
+        "false_answer": 108,
+        "miss": 0,
+        "misattributed": 54
+      },
+      "slot": {
+        "queries": 216,
+        "delivered": 54,
+        "withheld": 54,
+        "wrong": 108,
+        "false_answer": 54,
+        "miss": 0,
+        "misattributed": 54
+      },
+      "sequence": {
+        "queries": 216,
+        "delivered": 72,
+        "withheld": 36,
+        "wrong": 108,
+        "false_answer": 72,
+        "miss": 36,
+        "misattributed": 0
+      },
+      "both": {
+        "queries": 216,
+        "delivered": 108,
+        "withheld": 108,
+        "wrong": 0,
+        "false_answer": 0,
+        "miss": 0,
+        "misattributed": 0
+      }
+    }
+  }
+}

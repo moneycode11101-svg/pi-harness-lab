@@ -1,0 +1,1 @@
+{"version": "c9812a0177e664d4cd045c975c2bb4e6b901ad0eba12e937d60293378d7e8cf6", "dataset": "e93bdcf29c5395152d52f473438b9db535c3ffca9ee9014ec3eec5e8db538722", "groups": 452, "largest": 2, "counts": {"test": 201, "train": 183, "dev": 86}, "flags": {"test": 183, "train": 176, "dev": 79}, "time": 24.26986743899988}

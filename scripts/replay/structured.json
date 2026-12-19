@@ -1,0 +1,15 @@
+{
+  "explicit": 306,
+  "visibleMiss": 0,
+  "absent": 34,
+  "corrupt": 1360,
+  "detected": 1360,
+  "wrongScope": 2142,
+  "blocked": 2142,
+  "ambiguous": 204,
+  "keywordMiss": 170,
+  "fallbackMiss": 0,
+  "oversize": 272,
+  "overconfidentMiss": 170,
+  "queries": 510
+}

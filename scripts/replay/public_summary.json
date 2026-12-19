@@ -1,0 +1,1161 @@
+{
+  "S": {
+    "n": 201,
+    "eligible": 183,
+    "n_sessions": 9628,
+    "n_turns": 99257,
+    "median": 101742,
+    "doc": {
+      "bm": {
+        "all": [
+          64,
+          157,
+          169,
+          184,
+          189
+        ],
+        "mean": 13306.407960199005
+      },
+      "dense": {
+        "all": [
+          64,
+          164,
+          187,
+          195,
+          198
+        ],
+        "mean": 13073.328358208955
+      }
+    },
+    "budgets": {
+      "body": {
+        "session-blend": [
+          {
+            "marked": 29,
+            "strong": 29,
+            "cost": 378587,
+            "turns": 3641,
+            "flags": 29,
+            "fit_all": 6,
+            "fit_assistant": 23,
+            "fit_both": 0
+          },
+          {
+            "marked": 144,
+            "strong": 147,
+            "cost": 1585203,
+            "turns": 8529,
+            "flags": 155,
+            "fit_all": 119,
+            "fit_assistant": 24,
+            "fit_both": 1
+          },
+          {
+            "marked": 174,
+            "strong": 186,
+            "cost": 3194186,
+            "turns": 15895,
+            "flags": 190,
+            "fit_all": 148,
+            "fit_assistant": 24,
+            "fit_both": 2
+          },
+          {
+            "marked": 180,
+            "strong": 196,
+            "cost": 6405218,
+            "turns": 31010,
+            "flags": 198,
+            "fit_all": 154,
+            "fit_assistant": 24,
+            "fit_both": 2
+          }
+        ],
+        "turn-dense": [
+          {
+            "marked": 148,
+            "strong": 148,
+            "cost": 401886,
+            "turns": 3591,
+            "flags": 161,
+            "fit_all": 124,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 176,
+            "strong": 176,
+            "cost": 1607878,
+            "turns": 10755,
+            "flags": 192,
+            "fit_all": 151,
+            "fit_assistant": 24,
+            "fit_both": 1
+          },
+          {
+            "marked": 180,
+            "strong": 183,
+            "cost": 3215860,
+            "turns": 20147,
+            "flags": 198,
+            "fit_all": 154,
+            "fit_assistant": 24,
+            "fit_both": 2
+          },
+          {
+            "marked": 181,
+            "strong": 192,
+            "cost": 6431806,
+            "turns": 38113,
+            "flags": 199,
+            "fit_all": 155,
+            "fit_assistant": 24,
+            "fit_both": 2
+          }
+        ],
+        "turn-mix": [
+          {
+            "marked": 169,
+            "strong": 169,
+            "cost": 401882,
+            "turns": 6322,
+            "flags": 185,
+            "fit_all": 149,
+            "fit_assistant": 20,
+            "fit_both": 0
+          },
+          {
+            "marked": 180,
+            "strong": 180,
+            "cost": 1607830,
+            "turns": 22250,
+            "flags": 198,
+            "fit_all": 156,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 183,
+            "strong": 183,
+            "cost": 3215719,
+            "turns": 39939,
+            "flags": 201,
+            "fit_all": 157,
+            "fit_assistant": 24,
+            "fit_both": 2
+          },
+          {
+            "marked": 183,
+            "strong": 192,
+            "cost": 6431329,
+            "turns": 57948,
+            "flags": 201,
+            "fit_all": 157,
+            "fit_assistant": 24,
+            "fit_both": 2
+          }
+        ],
+        "pair-mix": [
+          {
+            "marked": 113,
+            "strong": 113,
+            "cost": 399694,
+            "turns": 2437,
+            "flags": 121,
+            "fit_all": 87,
+            "fit_assistant": 24,
+            "fit_both": 2
+          },
+          {
+            "marked": 173,
+            "strong": 176,
+            "cost": 1605392,
+            "turns": 7634,
+            "flags": 188,
+            "fit_all": 147,
+            "fit_assistant": 24,
+            "fit_both": 2
+          },
+          {
+            "marked": 180,
+            "strong": 191,
+            "cost": 3213402,
+            "turns": 14960,
+            "flags": 197,
+            "fit_all": 154,
+            "fit_assistant": 24,
+            "fit_both": 2
+          },
+          {
+            "marked": 181,
+            "strong": 194,
+            "cost": 6429356,
+            "turns": 29759,
+            "flags": 199,
+            "fit_all": 155,
+            "fit_assistant": 24,
+            "fit_both": 2
+          }
+        ],
+        "half": [
+          {
+            "marked": 166,
+            "strong": 166,
+            "cost": 401886,
+            "turns": 5051,
+            "flags": 181,
+            "fit_all": 142,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 178,
+            "strong": 178,
+            "cost": 1607875,
+            "turns": 16536,
+            "flags": 196,
+            "fit_all": 154,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 182,
+            "strong": 183,
+            "cost": 3215809,
+            "turns": 30713,
+            "flags": 200,
+            "fit_all": 156,
+            "fit_assistant": 24,
+            "fit_both": 2
+          },
+          {
+            "marked": 183,
+            "strong": 192,
+            "cost": 6431689,
+            "turns": 50613,
+            "flags": 201,
+            "fit_all": 157,
+            "fit_assistant": 24,
+            "fit_both": 2
+          }
+        ],
+        "roles": [
+          {
+            "marked": 167,
+            "strong": 167,
+            "cost": 401807,
+            "turns": 5609,
+            "flags": 182,
+            "fit_all": 143,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 178,
+            "strong": 178,
+            "cost": 1607774,
+            "turns": 18499,
+            "flags": 196,
+            "fit_all": 154,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 183,
+            "strong": 183,
+            "cost": 3215636,
+            "turns": 35772,
+            "flags": 201,
+            "fit_all": 157,
+            "fit_assistant": 24,
+            "fit_both": 2
+          },
+          {
+            "marked": 183,
+            "strong": 192,
+            "cost": 6429839,
+            "turns": 60369,
+            "flags": 201,
+            "fit_all": 157,
+            "fit_assistant": 24,
+            "fit_both": 2
+          }
+        ]
+      },
+      "tagged": {
+        "session-blend": [
+          {
+            "marked": 23,
+            "strong": 23,
+            "cost": 370736,
+            "turns": 2915,
+            "flags": 23,
+            "fit_all": 4,
+            "fit_assistant": 19,
+            "fit_both": 0
+          },
+          {
+            "marked": 138,
+            "strong": 139,
+            "cost": 1577470,
+            "turns": 7380,
+            "flags": 146,
+            "fit_all": 113,
+            "fit_assistant": 24,
+            "fit_both": 1
+          },
+          {
+            "marked": 173,
+            "strong": 186,
+            "cost": 3183832,
+            "turns": 14045,
+            "flags": 189,
+            "fit_all": 147,
+            "fit_assistant": 24,
+            "fit_both": 2
+          },
+          {
+            "marked": 179,
+            "strong": 195,
+            "cost": 6403050,
+            "turns": 28060,
+            "flags": 197,
+            "fit_all": 153,
+            "fit_assistant": 24,
+            "fit_both": 2
+          }
+        ],
+        "turn-dense": [
+          {
+            "marked": 148,
+            "strong": 148,
+            "cost": 400549,
+            "turns": 2713,
+            "flags": 160,
+            "fit_all": 124,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 175,
+            "strong": 175,
+            "cost": 1606383,
+            "turns": 8942,
+            "flags": 191,
+            "fit_all": 150,
+            "fit_assistant": 24,
+            "fit_both": 1
+          },
+          {
+            "marked": 180,
+            "strong": 182,
+            "cost": 3214252,
+            "turns": 17386,
+            "flags": 197,
+            "fit_all": 154,
+            "fit_assistant": 24,
+            "fit_both": 2
+          },
+          {
+            "marked": 181,
+            "strong": 190,
+            "cost": 6430243,
+            "turns": 33813,
+            "flags": 199,
+            "fit_all": 155,
+            "fit_assistant": 24,
+            "fit_both": 2
+          }
+        ],
+        "turn-mix": [
+          {
+            "marked": 167,
+            "strong": 167,
+            "cost": 400604,
+            "turns": 4528,
+            "flags": 182,
+            "fit_all": 146,
+            "fit_assistant": 21,
+            "fit_both": 0
+          },
+          {
+            "marked": 178,
+            "strong": 178,
+            "cost": 1606367,
+            "turns": 16972,
+            "flags": 196,
+            "fit_all": 154,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 181,
+            "strong": 181,
+            "cost": 3214133,
+            "turns": 32511,
+            "flags": 199,
+            "fit_all": 157,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 183,
+            "strong": 187,
+            "cost": 6429989,
+            "turns": 52774,
+            "flags": 201,
+            "fit_all": 157,
+            "fit_assistant": 24,
+            "fit_both": 2
+          }
+        ],
+        "pair-mix": [
+          {
+            "marked": 114,
+            "strong": 114,
+            "cost": 397034,
+            "turns": 1970,
+            "flags": 123,
+            "fit_all": 88,
+            "fit_assistant": 24,
+            "fit_both": 2
+          },
+          {
+            "marked": 173,
+            "strong": 175,
+            "cost": 1602806,
+            "turns": 6725,
+            "flags": 187,
+            "fit_all": 147,
+            "fit_assistant": 24,
+            "fit_both": 2
+          },
+          {
+            "marked": 180,
+            "strong": 190,
+            "cost": 3210724,
+            "turns": 13369,
+            "flags": 197,
+            "fit_all": 154,
+            "fit_assistant": 24,
+            "fit_both": 2
+          },
+          {
+            "marked": 181,
+            "strong": 194,
+            "cost": 6426850,
+            "turns": 26881,
+            "flags": 199,
+            "fit_all": 155,
+            "fit_assistant": 24,
+            "fit_both": 2
+          }
+        ],
+        "half": [
+          {
+            "marked": 164,
+            "strong": 164,
+            "cost": 400560,
+            "turns": 3754,
+            "flags": 179,
+            "fit_all": 140,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 178,
+            "strong": 178,
+            "cost": 1606399,
+            "turns": 13340,
+            "flags": 195,
+            "fit_all": 154,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 182,
+            "strong": 182,
+            "cost": 3214511,
+            "turns": 25731,
+            "flags": 200,
+            "fit_all": 156,
+            "fit_assistant": 24,
+            "fit_both": 2
+          },
+          {
+            "marked": 183,
+            "strong": 190,
+            "cost": 6430127,
+            "turns": 45092,
+            "flags": 201,
+            "fit_all": 157,
+            "fit_assistant": 24,
+            "fit_both": 2
+          }
+        ],
+        "roles": [
+          {
+            "marked": 153,
+            "strong": 153,
+            "cost": 400190,
+            "turns": 3696,
+            "flags": 166,
+            "fit_all": 130,
+            "fit_assistant": 23,
+            "fit_both": 0
+          },
+          {
+            "marked": 178,
+            "strong": 178,
+            "cost": 1606254,
+            "turns": 13412,
+            "flags": 196,
+            "fit_all": 154,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 181,
+            "strong": 181,
+            "cost": 3214063,
+            "turns": 26027,
+            "flags": 199,
+            "fit_all": 155,
+            "fit_assistant": 24,
+            "fit_both": 2
+          },
+          {
+            "marked": 183,
+            "strong": 187,
+            "cost": 6429720,
+            "turns": 52466,
+            "flags": 201,
+            "fit_all": 157,
+            "fit_assistant": 24,
+            "fit_both": 2
+          }
+        ]
+      }
+    },
+    "role": {
+      "user": 157,
+      "assistant": 24,
+      "mixed": 2
+    }
+  },
+  "M": {
+    "n": 201,
+    "eligible": 183,
+    "n_sessions": 95520,
+    "n_turns": 983104,
+    "median": 1002971,
+    "doc": {
+      "bm": {
+        "all": [
+          53,
+          129,
+          143,
+          155,
+          167
+        ],
+        "mean": 13249.995024875621
+      },
+      "dense": {
+        "all": [
+          46,
+          122,
+          140,
+          166,
+          179
+        ],
+        "mean": 13377.26368159204
+      }
+    },
+    "budgets": {
+      "body": {
+        "session-blend": [
+          {
+            "marked": 29,
+            "strong": 29,
+            "cost": 397804,
+            "turns": 4370,
+            "flags": 29,
+            "fit_all": 6,
+            "fit_assistant": 23,
+            "fit_both": 0
+          },
+          {
+            "marked": 104,
+            "strong": 105,
+            "cost": 1604534,
+            "turns": 9394,
+            "flags": 110,
+            "fit_all": 79,
+            "fit_assistant": 24,
+            "fit_both": 1
+          },
+          {
+            "marked": 139,
+            "strong": 144,
+            "cost": 3212166,
+            "turns": 16673,
+            "flags": 149,
+            "fit_all": 114,
+            "fit_assistant": 24,
+            "fit_both": 1
+          },
+          {
+            "marked": 158,
+            "strong": 167,
+            "cost": 6427649,
+            "turns": 31202,
+            "flags": 172,
+            "fit_all": 132,
+            "fit_assistant": 24,
+            "fit_both": 2
+          }
+        ],
+        "turn-dense": [
+          {
+            "marked": 117,
+            "strong": 117,
+            "cost": 402000,
+            "turns": 3970,
+            "flags": 126,
+            "fit_all": 93,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 150,
+            "strong": 150,
+            "cost": 1608000,
+            "turns": 11780,
+            "flags": 163,
+            "fit_all": 126,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 159,
+            "strong": 159,
+            "cost": 3216000,
+            "turns": 22549,
+            "flags": 173,
+            "fit_all": 135,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 169,
+            "strong": 169,
+            "cost": 6432000,
+            "turns": 43855,
+            "flags": 185,
+            "fit_all": 145,
+            "fit_assistant": 24,
+            "fit_both": 0
+          }
+        ],
+        "turn-mix": [
+          {
+            "marked": 142,
+            "strong": 142,
+            "cost": 402000,
+            "turns": 7641,
+            "flags": 153,
+            "fit_all": 127,
+            "fit_assistant": 15,
+            "fit_both": 0
+          },
+          {
+            "marked": 165,
+            "strong": 165,
+            "cost": 1608000,
+            "turns": 26708,
+            "flags": 181,
+            "fit_all": 144,
+            "fit_assistant": 21,
+            "fit_both": 0
+          },
+          {
+            "marked": 169,
+            "strong": 169,
+            "cost": 3216000,
+            "turns": 52385,
+            "flags": 186,
+            "fit_all": 148,
+            "fit_assistant": 21,
+            "fit_both": 0
+          },
+          {
+            "marked": 177,
+            "strong": 177,
+            "cost": 6432000,
+            "turns": 103413,
+            "flags": 194,
+            "fit_all": 154,
+            "fit_assistant": 23,
+            "fit_both": 0
+          }
+        ],
+        "pair-mix": [
+          {
+            "marked": 99,
+            "strong": 99,
+            "cost": 401432,
+            "turns": 2751,
+            "flags": 103,
+            "fit_all": 74,
+            "fit_assistant": 24,
+            "fit_both": 1
+          },
+          {
+            "marked": 151,
+            "strong": 151,
+            "cost": 1607513,
+            "turns": 8003,
+            "flags": 161,
+            "fit_all": 126,
+            "fit_assistant": 24,
+            "fit_both": 1
+          },
+          {
+            "marked": 167,
+            "strong": 170,
+            "cost": 3215400,
+            "turns": 15029,
+            "flags": 180,
+            "fit_all": 141,
+            "fit_assistant": 24,
+            "fit_both": 2
+          },
+          {
+            "marked": 169,
+            "strong": 175,
+            "cost": 6431419,
+            "turns": 29180,
+            "flags": 183,
+            "fit_all": 143,
+            "fit_assistant": 24,
+            "fit_both": 2
+          }
+        ],
+        "half": [
+          {
+            "marked": 141,
+            "strong": 141,
+            "cost": 402000,
+            "turns": 6255,
+            "flags": 151,
+            "fit_all": 119,
+            "fit_assistant": 22,
+            "fit_both": 0
+          },
+          {
+            "marked": 164,
+            "strong": 164,
+            "cost": 1608000,
+            "turns": 21328,
+            "flags": 179,
+            "fit_all": 141,
+            "fit_assistant": 23,
+            "fit_both": 0
+          },
+          {
+            "marked": 170,
+            "strong": 170,
+            "cost": 3216000,
+            "turns": 41890,
+            "flags": 186,
+            "fit_all": 146,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 178,
+            "strong": 178,
+            "cost": 6432000,
+            "turns": 81536,
+            "flags": 195,
+            "fit_all": 154,
+            "fit_assistant": 24,
+            "fit_both": 0
+          }
+        ],
+        "roles": [
+          {
+            "marked": 140,
+            "strong": 140,
+            "cost": 402000,
+            "turns": 5910,
+            "flags": 149,
+            "fit_all": 116,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 162,
+            "strong": 162,
+            "cost": 1608000,
+            "turns": 18481,
+            "flags": 176,
+            "fit_all": 138,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 168,
+            "strong": 168,
+            "cost": 3216000,
+            "turns": 34797,
+            "flags": 184,
+            "fit_all": 144,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 172,
+            "strong": 172,
+            "cost": 6431998,
+            "turns": 67711,
+            "flags": 189,
+            "fit_all": 148,
+            "fit_assistant": 24,
+            "fit_both": 0
+          }
+        ]
+      },
+      "tagged": {
+        "session-blend": [
+          {
+            "marked": 23,
+            "strong": 23,
+            "cost": 395361,
+            "turns": 3453,
+            "flags": 23,
+            "fit_all": 4,
+            "fit_assistant": 19,
+            "fit_both": 0
+          },
+          {
+            "marked": 99,
+            "strong": 100,
+            "cost": 1602038,
+            "turns": 8100,
+            "flags": 105,
+            "fit_all": 74,
+            "fit_assistant": 24,
+            "fit_both": 1
+          },
+          {
+            "marked": 136,
+            "strong": 140,
+            "cost": 3209925,
+            "turns": 14457,
+            "flags": 145,
+            "fit_all": 111,
+            "fit_assistant": 24,
+            "fit_both": 1
+          },
+          {
+            "marked": 157,
+            "strong": 165,
+            "cost": 6426319,
+            "turns": 27810,
+            "flags": 171,
+            "fit_all": 131,
+            "fit_assistant": 24,
+            "fit_both": 2
+          }
+        ],
+        "turn-dense": [
+          {
+            "marked": 114,
+            "strong": 114,
+            "cost": 400676,
+            "turns": 2913,
+            "flags": 122,
+            "fit_all": 90,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 148,
+            "strong": 148,
+            "cost": 1606468,
+            "turns": 9776,
+            "flags": 161,
+            "fit_all": 124,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 159,
+            "strong": 159,
+            "cost": 3214653,
+            "turns": 19116,
+            "flags": 173,
+            "fit_all": 135,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 167,
+            "strong": 167,
+            "cost": 6430521,
+            "turns": 37858,
+            "flags": 183,
+            "fit_all": 143,
+            "fit_assistant": 24,
+            "fit_both": 0
+          }
+        ],
+        "turn-mix": [
+          {
+            "marked": 136,
+            "strong": 136,
+            "cost": 400583,
+            "turns": 5195,
+            "flags": 146,
+            "fit_all": 121,
+            "fit_assistant": 15,
+            "fit_both": 0
+          },
+          {
+            "marked": 160,
+            "strong": 160,
+            "cost": 1606601,
+            "turns": 19602,
+            "flags": 174,
+            "fit_all": 141,
+            "fit_assistant": 19,
+            "fit_both": 0
+          },
+          {
+            "marked": 168,
+            "strong": 168,
+            "cost": 3214383,
+            "turns": 38679,
+            "flags": 184,
+            "fit_all": 147,
+            "fit_assistant": 21,
+            "fit_both": 0
+          },
+          {
+            "marked": 175,
+            "strong": 175,
+            "cost": 6430465,
+            "turns": 76862,
+            "flags": 192,
+            "fit_all": 154,
+            "fit_assistant": 21,
+            "fit_both": 0
+          }
+        ],
+        "pair-mix": [
+          {
+            "marked": 95,
+            "strong": 95,
+            "cost": 399323,
+            "turns": 2059,
+            "flags": 100,
+            "fit_all": 70,
+            "fit_assistant": 24,
+            "fit_both": 1
+          },
+          {
+            "marked": 152,
+            "strong": 152,
+            "cost": 1605233,
+            "turns": 6812,
+            "flags": 162,
+            "fit_all": 127,
+            "fit_assistant": 24,
+            "fit_both": 1
+          },
+          {
+            "marked": 167,
+            "strong": 168,
+            "cost": 3212904,
+            "turns": 13310,
+            "flags": 180,
+            "fit_all": 141,
+            "fit_assistant": 24,
+            "fit_both": 2
+          },
+          {
+            "marked": 169,
+            "strong": 174,
+            "cost": 6429134,
+            "turns": 26229,
+            "flags": 183,
+            "fit_all": 143,
+            "fit_assistant": 24,
+            "fit_both": 2
+          }
+        ],
+        "half": [
+          {
+            "marked": 135,
+            "strong": 135,
+            "cost": 400591,
+            "turns": 4403,
+            "flags": 144,
+            "fit_all": 114,
+            "fit_assistant": 21,
+            "fit_both": 0
+          },
+          {
+            "marked": 161,
+            "strong": 161,
+            "cost": 1606653,
+            "turns": 16283,
+            "flags": 175,
+            "fit_all": 138,
+            "fit_assistant": 23,
+            "fit_both": 0
+          },
+          {
+            "marked": 167,
+            "strong": 167,
+            "cost": 3214702,
+            "turns": 32307,
+            "flags": 183,
+            "fit_all": 144,
+            "fit_assistant": 23,
+            "fit_both": 0
+          },
+          {
+            "marked": 176,
+            "strong": 176,
+            "cost": 6430516,
+            "turns": 64180,
+            "flags": 193,
+            "fit_all": 152,
+            "fit_assistant": 24,
+            "fit_both": 0
+          }
+        ],
+        "roles": [
+          {
+            "marked": 125,
+            "strong": 125,
+            "cost": 400191,
+            "turns": 3710,
+            "flags": 133,
+            "fit_all": 102,
+            "fit_assistant": 23,
+            "fit_both": 0
+          },
+          {
+            "marked": 158,
+            "strong": 158,
+            "cost": 1606277,
+            "turns": 13304,
+            "flags": 172,
+            "fit_all": 134,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 166,
+            "strong": 166,
+            "cost": 3214186,
+            "turns": 25713,
+            "flags": 180,
+            "fit_all": 142,
+            "fit_assistant": 24,
+            "fit_both": 0
+          },
+          {
+            "marked": 171,
+            "strong": 171,
+            "cost": 6430269,
+            "turns": 50741,
+            "flags": 188,
+            "fit_all": 147,
+            "fit_assistant": 24,
+            "fit_both": 0
+          }
+        ]
+      }
+    },
+    "role": {
+      "user": 157,
+      "assistant": 24,
+      "mixed": 2
+    }
+  },
+  "paired": {
+    "document": [
+      187,
+      140,
+      47,
+      0,
+      201
+    ],
+    "turn": {
+      "body": [
+        [
+          169,
+          142,
+          27,
+          0,
+          183
+        ],
+        [
+          180,
+          165,
+          15,
+          0,
+          183
+        ],
+        [
+          183,
+          169,
+          14,
+          0,
+          183
+        ],
+        [
+          183,
+          177,
+          6,
+          0,
+          183
+        ]
+      ],
+      "tagged": [
+        [
+          167,
+          136,
+          31,
+          0,
+          183
+        ],
+        [
+          178,
+          160,
+          18,
+          0,
+          183
+        ],
+        [
+          181,
+          168,
+          13,
+          0,
+          183
+        ],
+        [
+          183,
+          175,
+          8,
+          0,
+          183
+        ]
+      ]
+    }
+  }
+}

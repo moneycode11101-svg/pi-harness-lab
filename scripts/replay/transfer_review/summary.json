@@ -1,0 +1,216 @@
+{
+  "groups": 190,
+  "eligible_groups": 179,
+  "docs_at_5": {
+    "all": {
+      "n": 201,
+      "bm": 169,
+      "dense": 187,
+      "infeasible": 2
+    },
+    "eligible": {
+      "n": 183,
+      "bm": 162,
+      "dense": 174,
+      "infeasible": 2
+    },
+    "ineligible": {
+      "n": 18,
+      "bm": 7,
+      "dense": 13,
+      "infeasible": 0
+    },
+    "no_duplicates": {
+      "n": 193,
+      "bm": 162,
+      "dense": 180,
+      "infeasible": 2
+    },
+    "dense_vs_bm": {
+      "won": 19,
+      "lost": 1,
+      "tied": 181,
+      "group_flip_p": 7.2479248046875e-05
+    }
+  },
+  "excluded": {
+    "multi-session": 5,
+    "temporal-reasoning": 12,
+    "knowledge-update": 1
+  },
+  "user_flags": 328,
+  "all_flags": 354,
+  "by_budget": {
+    "2000": {
+      "n": 183,
+      "dense": {
+        "success": 148,
+        "messages": 17.64
+      },
+      "mix": {
+        "success": 169,
+        "messages": 31.28
+      },
+      "won": 25,
+      "lost": 4,
+      "tied": 154,
+      "group_flip_p": 0.00010371580719947815
+    },
+    "8000": {
+      "n": 183,
+      "dense": {
+        "success": 176,
+        "messages": 53.04
+      },
+      "mix": {
+        "success": 180,
+        "messages": 110.48
+      },
+      "won": 5,
+      "lost": 1,
+      "tied": 177,
+      "group_flip_p": 0.21875
+    },
+    "16000": {
+      "n": 183,
+      "dense": {
+        "success": 180,
+        "messages": 99.76
+      },
+      "mix": {
+        "success": 183,
+        "messages": 198.93
+      },
+      "won": 3,
+      "lost": 0,
+      "tied": 180,
+      "group_flip_p": 0.25
+    },
+    "32000": {
+      "n": 183,
+      "dense": {
+        "success": 181,
+        "messages": 188.42
+      },
+      "mix": {
+        "success": 183,
+        "messages": 288.8
+      },
+      "won": 2,
+      "lost": 0,
+      "tied": 181,
+      "group_flip_p": 0.5
+    }
+  },
+  "by_role": {
+    "2000": {
+      "user_only": {
+        "n": 157,
+        "dense": {
+          "success": 124,
+          "messages": 17.41
+        },
+        "mix": {
+          "success": 149,
+          "messages": 31.37
+        },
+        "won": 25,
+        "lost": 0,
+        "tied": 132,
+        "group_flip_p": 5.960464477539063e-08
+      },
+      "non_user_only": {
+        "n": 24,
+        "dense": {
+          "success": 24,
+          "messages": 18.88
+        },
+        "mix": {
+          "success": 20,
+          "messages": 30.42
+        },
+        "won": 0,
+        "lost": 4,
+        "tied": 20,
+        "group_flip_p": 0.125
+      },
+      "mixed": {
+        "n": 2,
+        "dense": {
+          "success": 0,
+          "messages": 21
+        },
+        "mix": {
+          "success": 0,
+          "messages": 35
+        },
+        "won": 0,
+        "lost": 0,
+        "tied": 2,
+        "group_flip_p": 1.0
+      }
+    },
+    "8000": {
+      "user_only": {
+        "n": 157,
+        "dense": {
+          "success": 151,
+          "messages": 52.03
+        },
+        "mix": {
+          "success": 156,
+          "messages": 107.96
+        },
+        "won": 5,
+        "lost": 0,
+        "tied": 152,
+        "group_flip_p": 0.0625
+      },
+      "non_user_only": {
+        "n": 24,
+        "dense": {
+          "success": 24,
+          "messages": 59.21
+        },
+        "mix": {
+          "success": 24,
+          "messages": 124.71
+        },
+        "won": 0,
+        "lost": 0,
+        "tied": 24,
+        "group_flip_p": 1.0
+      },
+      "mixed": {
+        "n": 2,
+        "dense": {
+          "success": 1,
+          "messages": 58.5
+        },
+        "mix": {
+          "success": 0,
+          "messages": 137
+        },
+        "won": 0,
+        "lost": 1,
+        "tied": 1,
+        "group_flip_p": 1.0
+      }
+    }
+  },
+  "no_duplicates_8000": {
+    "n": 176,
+    "dense": {
+      "success": 170,
+      "messages": 52.95
+    },
+    "mix": {
+      "success": 174,
+      "messages": 110.28
+    },
+    "won": 5,
+    "lost": 1,
+    "tied": 170,
+    "group_flip_p": 0.21875
+  }
+}

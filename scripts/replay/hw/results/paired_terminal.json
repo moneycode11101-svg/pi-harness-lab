@@ -1,0 +1,211 @@
+{
+  "pairs": [
+    {
+      "task": "regex-log",
+      "level": "medium",
+      "cli": [
+        11385,
+        10900,
+        485,
+        21864
+      ],
+      "pi": [
+        2896,
+        991,
+        1905,
+        4304
+      ]
+    },
+    {
+      "task": "prove-plus-comm",
+      "level": "easy",
+      "cli": [
+        10900,
+        10443,
+        457,
+        31828
+      ],
+      "pi": [
+        3159,
+        886,
+        2273,
+        8690
+      ]
+    },
+    {
+      "task": "sparql-university",
+      "level": "hard",
+      "cli": [
+        14433,
+        10614,
+        3819,
+        61775
+      ],
+      "pi": [
+        6667,
+        1041,
+        5626,
+        21394
+      ]
+    },
+    {
+      "task": "constraints-scheduling",
+      "level": "medium",
+      "cli": [
+        12257,
+        10929,
+        1328,
+        34481
+      ],
+      "pi": [
+        3024,
+        1332,
+        1692,
+        7892
+      ]
+    },
+    {
+      "task": "cobol-modernization",
+      "level": "easy",
+      "cli": [
+        15683,
+        10674,
+        5009,
+        77617
+      ],
+      "pi": [
+        7045,
+        1069,
+        5976,
+        27084
+      ]
+    },
+    {
+      "task": "polyglot-rust-c",
+      "level": "hard",
+      "cli": [
+        11875,
+        10480,
+        1395,
+        43994
+      ],
+      "pi": [
+        4038,
+        898,
+        3140,
+        6852
+      ]
+    },
+    {
+      "task": "log-summary-date-ranges",
+      "level": "medium",
+      "cli": [
+        11827,
+        10686,
+        1141,
+        44151
+      ],
+      "pi": [
+        2975,
+        1103,
+        1872,
+        6945
+      ]
+    },
+    {
+      "task": "overfull-hbox",
+      "level": "easy",
+      "cli": [
+        14422,
+        10464,
+        3958,
+        97021
+      ],
+      "pi": [
+        4212,
+        835,
+        3377,
+        9162
+      ]
+    },
+    {
+      "task": "circuit-fibsqrt",
+      "level": "hard",
+      "cli": [
+        17293,
+        10584,
+        6709,
+        137838
+      ],
+      "pi": [
+        8554,
+        1020,
+        7534,
+        35271
+      ]
+    }
+  ],
+  "resamples": 19683,
+  "columns": [
+    "net",
+    "initial",
+    "follow",
+    "gross"
+  ],
+  "observed": {
+    "net": {
+      "cli": 120075,
+      "pi": 42570,
+      "delta": -77505,
+      "relative_pct": -64.5471580262336,
+      "interval_pct": [
+        -68.93982151045893,
+        -60.52214939362275
+      ],
+      "wins": 9,
+      "ties": 0,
+      "losses": 0
+    },
+    "initial": {
+      "cli": 95774,
+      "pi": 9175,
+      "delta": -86599,
+      "relative_pct": -90.42015578340677,
+      "interval_pct": [
+        -91.02444446774818,
+        -89.78447648172418
+      ],
+      "wins": 9,
+      "ties": 0,
+      "losses": 0
+    },
+    "follow": {
+      "cli": 24301,
+      "pi": 33395,
+      "delta": 9094,
+      "relative_pct": 37.42232829924694,
+      "interval_pct": [
+        16.244782752304587,
+        85.53861288735858
+      ],
+      "wins": 1,
+      "ties": 0,
+      "losses": 8
+    },
+    "gross": {
+      "cli": 550569,
+      "pi": 127594,
+      "delta": -422975,
+      "relative_pct": -76.82506643127383,
+      "interval_pct": [
+        -83.15193753099922,
+        -70.81796252900543
+      ],
+      "wins": 9,
+      "ties": 0,
+      "losses": 0
+    }
+  },
+  "limits": "Descriptive paired percentile interval, equal strata of three selected tasks. No inference for the full suite or the current harness.",
+  "source": "08b673b2905f4a0ae75b2ed6452ed7e5d452609a6526cdfe7a8974bd46b9cb6a"
+}

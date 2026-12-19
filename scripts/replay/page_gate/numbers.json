@@ -1,0 +1,123 @@
+{
+  "measured_pi": {
+    "turns": 100,
+    "calls": 132,
+    "peak": 10960,
+    "resumes": 0,
+    "strict": 99,
+    "threshold": 240000,
+    "threshold_hits": 0
+  },
+  "archived_pairs": {
+    "1000": {
+      "pairs": 576,
+      "cuts": 144,
+      "no_cuts": 432,
+      "wins": 96
+    },
+    "10000": {
+      "pairs": 576,
+      "cuts": 4520,
+      "no_cuts": 0,
+      "wins": 472
+    }
+  },
+  "quiet_10000_cache": {
+    "read_tokens": 46915988699,
+    "saved": 4665566,
+    "additional_miss_break_even_ppm": 99.44511731241518,
+    "additional_miss_ppm": {
+      "0": {
+        "pi": 70954730,
+        "candidate": 66289164,
+        "ratio": 0.9342458776180249,
+        "wins": 32,
+        "losses": 0,
+        "schedules": 32
+      },
+      "50": {
+        "pi": 70954730,
+        "candidate": 68634950,
+        "ratio": 0.9673061965002192,
+        "wins": 24,
+        "losses": 8,
+        "schedules": 32
+      },
+      "100": {
+        "pi": 70954730,
+        "candidate": 70980746,
+        "ratio": 1.0003666563173448,
+        "wins": 8,
+        "losses": 24,
+        "schedules": 32
+      },
+      "200": {
+        "pi": 70954730,
+        "candidate": 75672346,
+        "ratio": 1.0664876886995411,
+        "wins": 0,
+        "losses": 32,
+        "schedules": 32
+      }
+    },
+    "lookups": 9816,
+    "first_lookup_cold_once": {
+      "ratio": 0.9372973302836893,
+      "losses": 0
+    },
+    "lookup_prefix_tokens": 986902469,
+    "cold_lookup_probability_break_even": 0.004727484373129073
+  },
+  "quiet_10000_cuts": {
+    "paired_cuts": 248,
+    "before_actual_threshold": 216,
+    "live_cuts": 224,
+    "live_peak": 243364,
+    "live_peak_exceeds_pi": 17,
+    "largest_peak_excess": {
+      "schedule_zero_based": 7,
+      "pi": 242707,
+      "paired": 240077,
+      "live": 243200
+    },
+    "live_net_ratio": 0.9322959441886397,
+    "paired_gross_ratio": 0.8848214851976549,
+    "live_gross_ratio": 0.9294555464630211
+  },
+  "quiet_10000_address": {
+    "schedule_zero_based": 1,
+    "block_zero_based": 999,
+    "archive_end_exclusive": 973,
+    "correct_page": 752,
+    "substituted_page": 2,
+    "true_page_absent": true,
+    "original_oracle_passes": true,
+    "unchanged_fields": 17
+  },
+  "surprise_1000": {
+    "instant": {
+      "pi": 13119375,
+      "candidate": 13119375,
+      "ratio": 1.0,
+      "wins": 0,
+      "losses": 0,
+      "schedules": 32
+    },
+    "mean5": {
+      "pi": 13119375,
+      "candidate": 13119700,
+      "ratio": 1.0000247725215567,
+      "wins": 0,
+      "losses": 8,
+      "schedules": 32
+    },
+    "robust5": {
+      "pi": 13119375,
+      "candidate": 13119440,
+      "ratio": 1.0000049545043113,
+      "wins": 0,
+      "losses": 8,
+      "schedules": 32
+    }
+  }
+}

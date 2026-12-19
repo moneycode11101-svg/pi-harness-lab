@@ -1,0 +1,4416 @@
+{
+  "limits": [
+    "Post-hoc use of previously inspected public packets. No new independent trial.",
+    "Wire uses M development questions and LoCoMo. Recent and roles use the earlier held-out LongMemEval questions, now reviewed.",
+    "Question-level counts include dependent examples. Macro rates weight each original group equally.",
+    "Per-packet gold judgments are archived. Individual evidence IDs and ranked utterances are unavailable.",
+    "Selection uses lengths, tier and utterance counts only. No re-ranking or re-tokenization.",
+    "Not answer accuracy, service token usage, or a compressed-summary fidelity test.",
+    "Defer counts as failure. Cost comparisons require all evidence, paired costs condition on joint success."
+  ],
+  "longmem_split_groups": {
+    "dev": 81,
+    "test": 190,
+    "train": 181
+  },
+  "model_calls": 0,
+  "previously_unseen_groups": 0,
+  "recent": {
+    "grade": "Last required session rank at most the selected count. This is session recall, not marked utterance recall.",
+    "measurement": "LongMemEval S. Sum of body lengths, without date, role or request overhead.",
+    "policy": "Ten whole sessions if they fit, else five, else defer.",
+    "results": {
+      "baseline": "recent",
+      "caps": {
+        "16000": {
+          "comparisons": {
+            "bm": {
+              "baseline_cost_on_both": 73889,
+              "both": 7,
+              "candidate_cost_on_both": 76905,
+              "change_on_both": 3016,
+              "gained": 142,
+              "groups_better": 138,
+              "groups_tied": 50,
+              "groups_worse": 2,
+              "lost": 3,
+              "neither": 49
+            },
+            "dense": {
+              "baseline_cost_on_both": 97723,
+              "both": 9,
+              "candidate_cost_on_both": 106434,
+              "change_on_both": 8711,
+              "gained": 163,
+              "groups_better": 158,
+              "groups_tied": 32,
+              "groups_worse": 0,
+              "lost": 1,
+              "neither": 28
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "bm": {
+              "all_complete_groups": 142,
+              "complete": 149,
+              "deferred": 26,
+              "eligible_for_total_cost": false,
+              "failed": 52,
+              "gold_utterances": null,
+              "groups": 190,
+              "macro_complete": 0.7552631578947369,
+              "missing_utterances": null,
+              "n": 201,
+              "sent": 175,
+              "sent_incomplete": 26,
+              "spent": 2237727,
+              "spent_on_incomplete": 332473,
+              "tiers": {
+                "10": 1,
+                "5": 174,
+                "defer": 26
+              }
+            },
+            "dense": {
+              "all_complete_groups": 163,
+              "complete": 172,
+              "deferred": 18,
+              "eligible_for_total_cost": false,
+              "failed": 29,
+              "gold_utterances": null,
+              "groups": 190,
+              "macro_complete": 0.868421052631579,
+              "missing_utterances": null,
+              "n": 201,
+              "sent": 183,
+              "sent_incomplete": 11,
+              "spent": 2343805,
+              "spent_on_incomplete": 148935,
+              "tiers": {
+                "10": 3,
+                "5": 180,
+                "defer": 18
+              }
+            },
+            "recent": {
+              "all_complete_groups": 8,
+              "complete": 10,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 191,
+              "gold_utterances": null,
+              "groups": 190,
+              "macro_complete": 0.04736842105263158,
+              "missing_utterances": null,
+              "n": 201,
+              "sent": 201,
+              "sent_incomplete": 191,
+              "spent": 2186063,
+              "spent_on_incomplete": 2077155,
+              "tiers": {
+                "10": 7,
+                "5": 194
+              }
+            }
+          }
+        },
+        "32000": {
+          "comparisons": {
+            "bm": {
+              "baseline_cost_on_both": 466956,
+              "both": 21,
+              "candidate_cost_on_both": 496658,
+              "change_on_both": 29702,
+              "gained": 160,
+              "groups_better": 155,
+              "groups_tied": 34,
+              "groups_worse": 1,
+              "lost": 2,
+              "neither": 18
+            },
+            "dense": {
+              "baseline_cost_on_both": 491541,
+              "both": 22,
+              "candidate_cost_on_both": 531525,
+              "change_on_both": 39984,
+              "gained": 172,
+              "groups_better": 165,
+              "groups_tied": 25,
+              "groups_worse": 0,
+              "lost": 1,
+              "neither": 6
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "bm": {
+              "all_complete_groups": 172,
+              "complete": 181,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 20,
+              "gold_utterances": null,
+              "groups": 190,
+              "macro_complete": 0.9157894736842105,
+              "missing_utterances": null,
+              "n": 201,
+              "sent": 201,
+              "sent_incomplete": 20,
+              "spent": 5026040,
+              "spent_on_incomplete": 452967,
+              "tiers": {
+                "10": 192,
+                "5": 9
+              }
+            },
+            "dense": {
+              "all_complete_groups": 183,
+              "complete": 194,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 7,
+              "gold_utterances": null,
+              "groups": 190,
+              "macro_complete": 0.9736842105263158,
+              "missing_utterances": null,
+              "n": 201,
+              "sent": 201,
+              "sent_incomplete": 7,
+              "spent": 4976219,
+              "spent_on_incomplete": 157483,
+              "tiers": {
+                "10": 195,
+                "5": 6
+              }
+            },
+            "recent": {
+              "all_complete_groups": 21,
+              "complete": 23,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 178,
+              "gold_utterances": null,
+              "groups": 190,
+              "macro_complete": 0.11578947368421053,
+              "missing_utterances": null,
+              "n": 201,
+              "sent": 201,
+              "sent_incomplete": 178,
+              "spent": 4352147,
+              "spent_on_incomplete": 3838427,
+              "tiers": {
+                "10": 201
+              }
+            }
+          }
+        },
+        "8000": {
+          "comparisons": {
+            "bm": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 1,
+              "groups_better": 1,
+              "groups_tied": 187,
+              "groups_worse": 2,
+              "lost": 2,
+              "neither": 198
+            },
+            "dense": {
+              "baseline_cost_on_both": 7837,
+              "both": 1,
+              "candidate_cost_on_both": 7653,
+              "change_on_both": -184,
+              "gained": 3,
+              "groups_better": 3,
+              "groups_tied": 186,
+              "groups_worse": 1,
+              "lost": 1,
+              "neither": 196
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "bm": {
+              "all_complete_groups": 1,
+              "complete": 1,
+              "deferred": 200,
+              "eligible_for_total_cost": false,
+              "failed": 200,
+              "gold_utterances": null,
+              "groups": 190,
+              "macro_complete": 0.005263157894736842,
+              "missing_utterances": null,
+              "n": 201,
+              "sent": 1,
+              "sent_incomplete": 0,
+              "spent": 7925,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "5": 1,
+                "defer": 200
+              }
+            },
+            "dense": {
+              "all_complete_groups": 4,
+              "complete": 4,
+              "deferred": 197,
+              "eligible_for_total_cost": false,
+              "failed": 197,
+              "gold_utterances": null,
+              "groups": 190,
+              "macro_complete": 0.021052631578947368,
+              "missing_utterances": null,
+              "n": 201,
+              "sent": 4,
+              "sent_incomplete": 0,
+              "spent": 26847,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "5": 4,
+                "defer": 197
+              }
+            },
+            "recent": {
+              "all_complete_groups": 2,
+              "complete": 2,
+              "deferred": 172,
+              "eligible_for_total_cost": false,
+              "failed": 199,
+              "gold_utterances": null,
+              "groups": 190,
+              "macro_complete": 0.010526315789473684,
+              "missing_utterances": null,
+              "n": 201,
+              "sent": 29,
+              "sent_incomplete": 27,
+              "spent": 197595,
+              "spent_on_incomplete": 182552,
+              "tiers": {
+                "5": 29,
+                "defer": 172
+              }
+            }
+          }
+        }
+      },
+      "plan_sha256": "0b356d92e7d4f86a092869665ff35df2402ed76c409a9e16c952946572be9483"
+    }
+  },
+  "roles": {
+    "M": {
+      "2000": {
+        "conservative": {
+          "baseline": "turn-dense",
+          "caps": {
+            "2000": {
+              "comparisons": {
+                "most_rows": {
+                  "baseline_cost_on_both": 211244,
+                  "both": 106,
+                  "candidate_cost_on_both": 211171,
+                  "change_on_both": -73,
+                  "gained": 31,
+                  "groups_better": 30,
+                  "groups_tied": 152,
+                  "groups_worse": 8,
+                  "lost": 8,
+                  "neither": 56
+                },
+                "roles": {
+                  "baseline_cost_on_both": 225166,
+                  "both": 113,
+                  "candidate_cost_on_both": 225070,
+                  "change_on_both": -96,
+                  "gained": 12,
+                  "groups_better": 11,
+                  "groups_tied": 178,
+                  "groups_worse": 1,
+                  "lost": 1,
+                  "neither": 75
+                },
+                "turn-mix": {
+                  "baseline_cost_on_both": 209244,
+                  "both": 105,
+                  "candidate_cost_on_both": 209193,
+                  "change_on_both": -51,
+                  "gained": 31,
+                  "groups_better": 30,
+                  "groups_tied": 151,
+                  "groups_worse": 9,
+                  "lost": 9,
+                  "neither": 56
+                }
+              },
+              "cost_winners": [],
+              "metrics": {
+                "most_rows": {
+                  "all_complete_groups": 130,
+                  "complete": 137,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 64,
+                  "gold_utterances": null,
+                  "groups": 190,
+                  "macro_complete": 0.6973684210526315,
+                  "missing_utterances": null,
+                  "n": 201,
+                  "sent": 201,
+                  "sent_incomplete": 64,
+                  "spent": 400563,
+                  "spent_on_incomplete": 127594,
+                  "tiers": {
+                    "2000": 201
+                  }
+                },
+                "roles": {
+                  "all_complete_groups": 122,
+                  "complete": 125,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 76,
+                  "gold_utterances": null,
+                  "groups": 190,
+                  "macro_complete": 0.6447368421052632,
+                  "missing_utterances": null,
+                  "n": 201,
+                  "sent": 201,
+                  "sent_incomplete": 76,
+                  "spent": 400191,
+                  "spent_on_incomplete": 151223,
+                  "tiers": {
+                    "2000": 201
+                  }
+                },
+                "turn-dense": {
+                  "all_complete_groups": 112,
+                  "complete": 114,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 87,
+                  "gold_utterances": null,
+                  "groups": 190,
+                  "macro_complete": 0.5947368421052631,
+                  "missing_utterances": null,
+                  "n": 201,
+                  "sent": 201,
+                  "sent_incomplete": 87,
+                  "spent": 400676,
+                  "spent_on_incomplete": 173520,
+                  "tiers": {
+                    "2000": 201
+                  }
+                },
+                "turn-mix": {
+                  "all_complete_groups": 129,
+                  "complete": 136,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 65,
+                  "gold_utterances": null,
+                  "groups": 190,
+                  "macro_complete": 0.6921052631578948,
+                  "missing_utterances": null,
+                  "n": 201,
+                  "sent": 201,
+                  "sent_incomplete": 65,
+                  "spent": 400583,
+                  "spent_on_incomplete": 129592,
+                  "tiers": {
+                    "2000": 201
+                  }
+                }
+              }
+            }
+          },
+          "chosen_on_all": {
+            "roles": 8,
+            "turn-mix": 193
+          },
+          "plan_sha256": "bee317d5fa4ab69b41d85d2acb0987432ecdb84eecec740f74615e88b1d4f426"
+        },
+        "marked": {
+          "baseline": "turn-dense",
+          "caps": {
+            "2000": {
+              "comparisons": {
+                "most_rows": {
+                  "baseline_cost_on_both": 211244,
+                  "both": 106,
+                  "candidate_cost_on_both": 211171,
+                  "change_on_both": -73,
+                  "gained": 31,
+                  "groups_better": 30,
+                  "groups_tied": 141,
+                  "groups_worse": 8,
+                  "lost": 8,
+                  "neither": 38
+                },
+                "roles": {
+                  "baseline_cost_on_both": 225166,
+                  "both": 113,
+                  "candidate_cost_on_both": 225070,
+                  "change_on_both": -96,
+                  "gained": 12,
+                  "groups_better": 11,
+                  "groups_tied": 167,
+                  "groups_worse": 1,
+                  "lost": 1,
+                  "neither": 57
+                },
+                "turn-mix": {
+                  "baseline_cost_on_both": 209244,
+                  "both": 105,
+                  "candidate_cost_on_both": 209193,
+                  "change_on_both": -51,
+                  "gained": 31,
+                  "groups_better": 30,
+                  "groups_tied": 140,
+                  "groups_worse": 9,
+                  "lost": 9,
+                  "neither": 38
+                }
+              },
+              "cost_winners": [],
+              "metrics": {
+                "most_rows": {
+                  "all_complete_groups": 134,
+                  "complete": 137,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 46,
+                  "gold_utterances": null,
+                  "groups": 179,
+                  "macro_complete": 0.7513966480446927,
+                  "missing_utterances": null,
+                  "n": 183,
+                  "sent": 183,
+                  "sent_incomplete": 46,
+                  "spent": 364695,
+                  "spent_on_incomplete": 91726,
+                  "tiers": {
+                    "2000": 183
+                  }
+                },
+                "roles": {
+                  "all_complete_groups": 123,
+                  "complete": 125,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 58,
+                  "gold_utterances": null,
+                  "groups": 179,
+                  "macro_complete": 0.6871508379888268,
+                  "missing_utterances": null,
+                  "n": 183,
+                  "sent": 183,
+                  "sent_incomplete": 58,
+                  "spent": 364325,
+                  "spent_on_incomplete": 115357,
+                  "tiers": {
+                    "2000": 183
+                  }
+                },
+                "turn-dense": {
+                  "all_complete_groups": 113,
+                  "complete": 114,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 69,
+                  "gold_utterances": null,
+                  "groups": 179,
+                  "macro_complete": 0.6340782122905028,
+                  "missing_utterances": null,
+                  "n": 183,
+                  "sent": 183,
+                  "sent_incomplete": 69,
+                  "spent": 364735,
+                  "spent_on_incomplete": 137579,
+                  "tiers": {
+                    "2000": 183
+                  }
+                },
+                "turn-mix": {
+                  "all_complete_groups": 133,
+                  "complete": 136,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 47,
+                  "gold_utterances": null,
+                  "groups": 179,
+                  "macro_complete": 0.7458100558659218,
+                  "missing_utterances": null,
+                  "n": 183,
+                  "sent": 183,
+                  "sent_incomplete": 47,
+                  "spent": 364717,
+                  "spent_on_incomplete": 93726,
+                  "tiers": {
+                    "2000": 183
+                  }
+                }
+              }
+            }
+          },
+          "chosen_on_all": {
+            "roles": 8,
+            "turn-mix": 193
+          },
+          "plan_sha256": "bee317d5fa4ab69b41d85d2acb0987432ecdb84eecec740f74615e88b1d4f426"
+        }
+      },
+      "8000": {
+        "conservative": {
+          "baseline": "turn-dense",
+          "caps": {
+            "8000": {
+              "comparisons": {
+                "most_rows": {
+                  "baseline_cost_on_both": 1150896,
+                  "both": 144,
+                  "candidate_cost_on_both": 1151024,
+                  "change_on_both": 128,
+                  "gained": 17,
+                  "groups_better": 17,
+                  "groups_tied": 169,
+                  "groups_worse": 4,
+                  "lost": 4,
+                  "neither": 36
+                },
+                "roles": {
+                  "baseline_cost_on_both": 1182873,
+                  "both": 148,
+                  "candidate_cost_on_both": 1182781,
+                  "change_on_both": -92,
+                  "gained": 10,
+                  "groups_better": 10,
+                  "groups_tied": 180,
+                  "groups_worse": 0,
+                  "lost": 0,
+                  "neither": 43
+                },
+                "turn-mix": {
+                  "baseline_cost_on_both": 1142901,
+                  "both": 143,
+                  "candidate_cost_on_both": 1143028,
+                  "change_on_both": 127,
+                  "gained": 17,
+                  "groups_better": 17,
+                  "groups_tied": 168,
+                  "groups_worse": 5,
+                  "lost": 5,
+                  "neither": 36
+                }
+              },
+              "cost_winners": [],
+              "metrics": {
+                "most_rows": {
+                  "all_complete_groups": 151,
+                  "complete": 161,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 40,
+                  "gold_utterances": null,
+                  "groups": 190,
+                  "macro_complete": 0.8157894736842105,
+                  "missing_utterances": null,
+                  "n": 201,
+                  "sent": 201,
+                  "sent_incomplete": 40,
+                  "spent": 1606616,
+                  "spent_on_incomplete": 319694,
+                  "tiers": {
+                    "8000": 201
+                  }
+                },
+                "roles": {
+                  "all_complete_groups": 150,
+                  "complete": 158,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 43,
+                  "gold_utterances": null,
+                  "groups": 190,
+                  "macro_complete": 0.8052631578947368,
+                  "missing_utterances": null,
+                  "n": 201,
+                  "sent": 201,
+                  "sent_incomplete": 43,
+                  "spent": 1606277,
+                  "spent_on_incomplete": 343629,
+                  "tiers": {
+                    "8000": 201
+                  }
+                },
+                "turn-dense": {
+                  "all_complete_groups": 141,
+                  "complete": 148,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 53,
+                  "gold_utterances": null,
+                  "groups": 190,
+                  "macro_complete": 0.7552631578947369,
+                  "missing_utterances": null,
+                  "n": 201,
+                  "sent": 201,
+                  "sent_incomplete": 53,
+                  "spent": 1606468,
+                  "spent_on_incomplete": 423595,
+                  "tiers": {
+                    "8000": 201
+                  }
+                },
+                "turn-mix": {
+                  "all_complete_groups": 150,
+                  "complete": 160,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 41,
+                  "gold_utterances": null,
+                  "groups": 190,
+                  "macro_complete": 0.8105263157894737,
+                  "missing_utterances": null,
+                  "n": 201,
+                  "sent": 201,
+                  "sent_incomplete": 41,
+                  "spent": 1606601,
+                  "spent_on_incomplete": 327675,
+                  "tiers": {
+                    "8000": 201
+                  }
+                }
+              }
+            }
+          },
+          "chosen_on_all": {
+            "roles": 2,
+            "turn-mix": 199
+          },
+          "plan_sha256": "96f247a793adaec4e7592cb8af1855661a0fe2f54a12d5a294a45c886d59be04"
+        },
+        "marked": {
+          "baseline": "turn-dense",
+          "caps": {
+            "8000": {
+              "comparisons": {
+                "most_rows": {
+                  "baseline_cost_on_both": 1150896,
+                  "both": 144,
+                  "candidate_cost_on_both": 1151024,
+                  "change_on_both": 128,
+                  "gained": 17,
+                  "groups_better": 17,
+                  "groups_tied": 158,
+                  "groups_worse": 4,
+                  "lost": 4,
+                  "neither": 18
+                },
+                "roles": {
+                  "baseline_cost_on_both": 1182873,
+                  "both": 148,
+                  "candidate_cost_on_both": 1182781,
+                  "change_on_both": -92,
+                  "gained": 10,
+                  "groups_better": 10,
+                  "groups_tied": 169,
+                  "groups_worse": 0,
+                  "lost": 0,
+                  "neither": 25
+                },
+                "turn-mix": {
+                  "baseline_cost_on_both": 1142901,
+                  "both": 143,
+                  "candidate_cost_on_both": 1143028,
+                  "change_on_both": 127,
+                  "gained": 17,
+                  "groups_better": 17,
+                  "groups_tied": 157,
+                  "groups_worse": 5,
+                  "lost": 5,
+                  "neither": 18
+                }
+              },
+              "cost_winners": [],
+              "metrics": {
+                "most_rows": {
+                  "all_complete_groups": 157,
+                  "complete": 161,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 22,
+                  "gold_utterances": null,
+                  "groups": 179,
+                  "macro_complete": 0.88268156424581,
+                  "missing_utterances": null,
+                  "n": 183,
+                  "sent": 183,
+                  "sent_incomplete": 22,
+                  "spent": 1462748,
+                  "spent_on_incomplete": 175826,
+                  "tiers": {
+                    "8000": 183
+                  }
+                },
+                "roles": {
+                  "all_complete_groups": 155,
+                  "complete": 158,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 25,
+                  "gold_utterances": null,
+                  "groups": 179,
+                  "macro_complete": 0.8687150837988827,
+                  "missing_utterances": null,
+                  "n": 183,
+                  "sent": 183,
+                  "sent_incomplete": 25,
+                  "spent": 1462444,
+                  "spent_on_incomplete": 199796,
+                  "tiers": {
+                    "8000": 183
+                  }
+                },
+                "turn-dense": {
+                  "all_complete_groups": 145,
+                  "complete": 148,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 35,
+                  "gold_utterances": null,
+                  "groups": 179,
+                  "macro_complete": 0.8128491620111732,
+                  "missing_utterances": null,
+                  "n": 183,
+                  "sent": 183,
+                  "sent_incomplete": 35,
+                  "spent": 1462624,
+                  "spent_on_incomplete": 279751,
+                  "tiers": {
+                    "8000": 183
+                  }
+                },
+                "turn-mix": {
+                  "all_complete_groups": 156,
+                  "complete": 160,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 23,
+                  "gold_utterances": null,
+                  "groups": 179,
+                  "macro_complete": 0.8770949720670391,
+                  "missing_utterances": null,
+                  "n": 183,
+                  "sent": 183,
+                  "sent_incomplete": 23,
+                  "spent": 1462733,
+                  "spent_on_incomplete": 183807,
+                  "tiers": {
+                    "8000": 183
+                  }
+                }
+              }
+            }
+          },
+          "chosen_on_all": {
+            "roles": 2,
+            "turn-mix": 199
+          },
+          "plan_sha256": "96f247a793adaec4e7592cb8af1855661a0fe2f54a12d5a294a45c886d59be04"
+        }
+      }
+    },
+    "S": {
+      "2000": {
+        "conservative": {
+          "baseline": "turn-dense",
+          "caps": {
+            "2000": {
+              "comparisons": {
+                "most_rows": {
+                  "baseline_cost_on_both": 287031,
+                  "both": 144,
+                  "candidate_cost_on_both": 286974,
+                  "change_on_both": -57,
+                  "gained": 23,
+                  "groups_better": 22,
+                  "groups_tied": 164,
+                  "groups_worse": 4,
+                  "lost": 4,
+                  "neither": 30
+                },
+                "roles": {
+                  "baseline_cost_on_both": 289029,
+                  "both": 145,
+                  "candidate_cost_on_both": 288646,
+                  "change_on_both": -383,
+                  "gained": 8,
+                  "groups_better": 7,
+                  "groups_tied": 180,
+                  "groups_worse": 3,
+                  "lost": 3,
+                  "neither": 45
+                },
+                "turn-mix": {
+                  "baseline_cost_on_both": 287031,
+                  "both": 144,
+                  "candidate_cost_on_both": 287061,
+                  "change_on_both": 30,
+                  "gained": 23,
+                  "groups_better": 22,
+                  "groups_tied": 164,
+                  "groups_worse": 4,
+                  "lost": 4,
+                  "neither": 30
+                }
+              },
+              "cost_winners": [],
+              "metrics": {
+                "most_rows": {
+                  "all_complete_groups": 158,
+                  "complete": 167,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 34,
+                  "gold_utterances": null,
+                  "groups": 190,
+                  "macro_complete": 0.8473684210526315,
+                  "missing_utterances": null,
+                  "n": 201,
+                  "sent": 201,
+                  "sent_incomplete": 34,
+                  "spent": 400499,
+                  "spent_on_incomplete": 67711,
+                  "tiers": {
+                    "2000": 201
+                  }
+                },
+                "roles": {
+                  "all_complete_groups": 145,
+                  "complete": 153,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 48,
+                  "gold_utterances": null,
+                  "groups": 190,
+                  "macro_complete": 0.7789473684210526,
+                  "missing_utterances": null,
+                  "n": 201,
+                  "sent": 201,
+                  "sent_incomplete": 48,
+                  "spent": 400190,
+                  "spent_on_incomplete": 95591,
+                  "tiers": {
+                    "2000": 201
+                  }
+                },
+                "turn-dense": {
+                  "all_complete_groups": 140,
+                  "complete": 148,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 53,
+                  "gold_utterances": null,
+                  "groups": 190,
+                  "macro_complete": 0.7552631578947369,
+                  "missing_utterances": null,
+                  "n": 201,
+                  "sent": 201,
+                  "sent_incomplete": 53,
+                  "spent": 400549,
+                  "spent_on_incomplete": 105554,
+                  "tiers": {
+                    "2000": 201
+                  }
+                },
+                "turn-mix": {
+                  "all_complete_groups": 158,
+                  "complete": 167,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 34,
+                  "gold_utterances": null,
+                  "groups": 190,
+                  "macro_complete": 0.8473684210526315,
+                  "missing_utterances": null,
+                  "n": 201,
+                  "sent": 201,
+                  "sent_incomplete": 34,
+                  "spent": 400604,
+                  "spent_on_incomplete": 67724,
+                  "tiers": {
+                    "2000": 201
+                  }
+                }
+              }
+            }
+          },
+          "chosen_on_all": {
+            "roles": 31,
+            "turn-mix": 170
+          },
+          "plan_sha256": "358a1491b558816d5c6c815100a7f256159fce6394e103af43f3e2c6dd8696fb"
+        },
+        "marked": {
+          "baseline": "turn-dense",
+          "caps": {
+            "2000": {
+              "comparisons": {
+                "most_rows": {
+                  "baseline_cost_on_both": 287031,
+                  "both": 144,
+                  "candidate_cost_on_both": 286974,
+                  "change_on_both": -57,
+                  "gained": 23,
+                  "groups_better": 22,
+                  "groups_tied": 153,
+                  "groups_worse": 4,
+                  "lost": 4,
+                  "neither": 12
+                },
+                "roles": {
+                  "baseline_cost_on_both": 289029,
+                  "both": 145,
+                  "candidate_cost_on_both": 288646,
+                  "change_on_both": -383,
+                  "gained": 8,
+                  "groups_better": 7,
+                  "groups_tied": 169,
+                  "groups_worse": 3,
+                  "lost": 3,
+                  "neither": 27
+                },
+                "turn-mix": {
+                  "baseline_cost_on_both": 287031,
+                  "both": 144,
+                  "candidate_cost_on_both": 287061,
+                  "change_on_both": 30,
+                  "gained": 23,
+                  "groups_better": 22,
+                  "groups_tied": 153,
+                  "groups_worse": 4,
+                  "lost": 4,
+                  "neither": 12
+                }
+              },
+              "cost_winners": [],
+              "metrics": {
+                "most_rows": {
+                  "all_complete_groups": 164,
+                  "complete": 167,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 16,
+                  "gold_utterances": null,
+                  "groups": 179,
+                  "macro_complete": 0.9162011173184358,
+                  "missing_utterances": null,
+                  "n": 183,
+                  "sent": 183,
+                  "sent_incomplete": 16,
+                  "spent": 364674,
+                  "spent_on_incomplete": 31886,
+                  "tiers": {
+                    "2000": 183
+                  }
+                },
+                "roles": {
+                  "all_complete_groups": 150,
+                  "complete": 153,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 30,
+                  "gold_utterances": null,
+                  "groups": 179,
+                  "macro_complete": 0.840782122905028,
+                  "missing_utterances": null,
+                  "n": 183,
+                  "sent": 183,
+                  "sent_incomplete": 30,
+                  "spent": 364375,
+                  "spent_on_incomplete": 59776,
+                  "tiers": {
+                    "2000": 183
+                  }
+                },
+                "turn-dense": {
+                  "all_complete_groups": 145,
+                  "complete": 148,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 35,
+                  "gold_utterances": null,
+                  "groups": 179,
+                  "macro_complete": 0.8156424581005587,
+                  "missing_utterances": null,
+                  "n": 183,
+                  "sent": 183,
+                  "sent_incomplete": 35,
+                  "spent": 364737,
+                  "spent_on_incomplete": 69742,
+                  "tiers": {
+                    "2000": 183
+                  }
+                },
+                "turn-mix": {
+                  "all_complete_groups": 164,
+                  "complete": 167,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 16,
+                  "gold_utterances": null,
+                  "groups": 179,
+                  "macro_complete": 0.9162011173184358,
+                  "missing_utterances": null,
+                  "n": 183,
+                  "sent": 183,
+                  "sent_incomplete": 16,
+                  "spent": 364765,
+                  "spent_on_incomplete": 31885,
+                  "tiers": {
+                    "2000": 183
+                  }
+                }
+              }
+            }
+          },
+          "chosen_on_all": {
+            "roles": 31,
+            "turn-mix": 170
+          },
+          "plan_sha256": "358a1491b558816d5c6c815100a7f256159fce6394e103af43f3e2c6dd8696fb"
+        }
+      },
+      "8000": {
+        "conservative": {
+          "baseline": "turn-dense",
+          "caps": {
+            "8000": {
+              "comparisons": {
+                "most_rows": {
+                  "baseline_cost_on_both": 1390576,
+                  "both": 174,
+                  "candidate_cost_on_both": 1390605,
+                  "change_on_both": 29,
+                  "gained": 4,
+                  "groups_better": 4,
+                  "groups_tied": 185,
+                  "groups_worse": 1,
+                  "lost": 1,
+                  "neither": 22
+                },
+                "roles": {
+                  "baseline_cost_on_both": 1390576,
+                  "both": 174,
+                  "candidate_cost_on_both": 1390491,
+                  "change_on_both": -85,
+                  "gained": 4,
+                  "groups_better": 4,
+                  "groups_tied": 185,
+                  "groups_worse": 1,
+                  "lost": 1,
+                  "neither": 22
+                },
+                "turn-mix": {
+                  "baseline_cost_on_both": 1390576,
+                  "both": 174,
+                  "candidate_cost_on_both": 1390547,
+                  "change_on_both": -29,
+                  "gained": 4,
+                  "groups_better": 4,
+                  "groups_tied": 185,
+                  "groups_worse": 1,
+                  "lost": 1,
+                  "neither": 22
+                }
+              },
+              "cost_winners": [],
+              "metrics": {
+                "most_rows": {
+                  "all_complete_groups": 168,
+                  "complete": 178,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 23,
+                  "gold_utterances": null,
+                  "groups": 190,
+                  "macro_complete": 0.9,
+                  "missing_utterances": null,
+                  "n": 201,
+                  "sent": 201,
+                  "sent_incomplete": 23,
+                  "spent": 1606402,
+                  "spent_on_incomplete": 183848,
+                  "tiers": {
+                    "8000": 201
+                  }
+                },
+                "roles": {
+                  "all_complete_groups": 168,
+                  "complete": 178,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 23,
+                  "gold_utterances": null,
+                  "groups": 190,
+                  "macro_complete": 0.9,
+                  "missing_utterances": null,
+                  "n": 201,
+                  "sent": 201,
+                  "sent_incomplete": 23,
+                  "spent": 1606254,
+                  "spent_on_incomplete": 183819,
+                  "tiers": {
+                    "8000": 201
+                  }
+                },
+                "turn-dense": {
+                  "all_complete_groups": 165,
+                  "complete": 175,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 26,
+                  "gold_utterances": null,
+                  "groups": 190,
+                  "macro_complete": 0.8868421052631579,
+                  "missing_utterances": null,
+                  "n": 201,
+                  "sent": 201,
+                  "sent_incomplete": 26,
+                  "spent": 1606383,
+                  "spent_on_incomplete": 207814,
+                  "tiers": {
+                    "8000": 201
+                  }
+                },
+                "turn-mix": {
+                  "all_complete_groups": 168,
+                  "complete": 178,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 23,
+                  "gold_utterances": null,
+                  "groups": 190,
+                  "macro_complete": 0.9,
+                  "missing_utterances": null,
+                  "n": 201,
+                  "sent": 201,
+                  "sent_incomplete": 23,
+                  "spent": 1606367,
+                  "spent_on_incomplete": 183848,
+                  "tiers": {
+                    "8000": 201
+                  }
+                }
+              }
+            }
+          },
+          "chosen_on_all": {
+            "roles": 24,
+            "turn-mix": 177
+          },
+          "plan_sha256": "8877fbf00afba8d004e39d16934c299c40b205ed6bcbff6a4e7a278032dac092"
+        },
+        "marked": {
+          "baseline": "turn-dense",
+          "caps": {
+            "8000": {
+              "comparisons": {
+                "most_rows": {
+                  "baseline_cost_on_both": 1390576,
+                  "both": 174,
+                  "candidate_cost_on_both": 1390605,
+                  "change_on_both": 29,
+                  "gained": 4,
+                  "groups_better": 4,
+                  "groups_tied": 174,
+                  "groups_worse": 1,
+                  "lost": 1,
+                  "neither": 4
+                },
+                "roles": {
+                  "baseline_cost_on_both": 1390576,
+                  "both": 174,
+                  "candidate_cost_on_both": 1390491,
+                  "change_on_both": -85,
+                  "gained": 4,
+                  "groups_better": 4,
+                  "groups_tied": 174,
+                  "groups_worse": 1,
+                  "lost": 1,
+                  "neither": 4
+                },
+                "turn-mix": {
+                  "baseline_cost_on_both": 1390576,
+                  "both": 174,
+                  "candidate_cost_on_both": 1390547,
+                  "change_on_both": -29,
+                  "gained": 4,
+                  "groups_better": 4,
+                  "groups_tied": 174,
+                  "groups_worse": 1,
+                  "lost": 1,
+                  "neither": 4
+                }
+              },
+              "cost_winners": [],
+              "metrics": {
+                "most_rows": {
+                  "all_complete_groups": 174,
+                  "complete": 178,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 5,
+                  "gold_utterances": null,
+                  "groups": 179,
+                  "macro_complete": 0.9720670391061452,
+                  "missing_utterances": null,
+                  "n": 183,
+                  "sent": 183,
+                  "sent_incomplete": 5,
+                  "spent": 1462521,
+                  "spent_on_incomplete": 39967,
+                  "tiers": {
+                    "8000": 183
+                  }
+                },
+                "roles": {
+                  "all_complete_groups": 174,
+                  "complete": 178,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 5,
+                  "gold_utterances": null,
+                  "groups": 179,
+                  "macro_complete": 0.9720670391061452,
+                  "missing_utterances": null,
+                  "n": 183,
+                  "sent": 183,
+                  "sent_incomplete": 5,
+                  "spent": 1462380,
+                  "spent_on_incomplete": 39945,
+                  "tiers": {
+                    "8000": 183
+                  }
+                },
+                "turn-dense": {
+                  "all_complete_groups": 171,
+                  "complete": 175,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 8,
+                  "gold_utterances": null,
+                  "groups": 179,
+                  "macro_complete": 0.9581005586592178,
+                  "missing_utterances": null,
+                  "n": 183,
+                  "sent": 183,
+                  "sent_incomplete": 8,
+                  "spent": 1462501,
+                  "spent_on_incomplete": 63932,
+                  "tiers": {
+                    "8000": 183
+                  }
+                },
+                "turn-mix": {
+                  "all_complete_groups": 174,
+                  "complete": 178,
+                  "deferred": 0,
+                  "eligible_for_total_cost": false,
+                  "failed": 5,
+                  "gold_utterances": null,
+                  "groups": 179,
+                  "macro_complete": 0.9720670391061452,
+                  "missing_utterances": null,
+                  "n": 183,
+                  "sent": 183,
+                  "sent_incomplete": 5,
+                  "spent": 1462486,
+                  "spent_on_incomplete": 39967,
+                  "tiers": {
+                    "8000": 183
+                  }
+                }
+              }
+            }
+          },
+          "chosen_on_all": {
+            "roles": 24,
+            "turn-mix": 177
+          },
+          "plan_sha256": "8877fbf00afba8d004e39d16934c299c40b205ed6bcbff6a4e7a278032dac092"
+        }
+      }
+    },
+    "grade": "All marked utterances. Conservative also requires entire answer sessions without marks.",
+    "measurement": "Sum of tagged record lengths. S and M share the same 201 questions.",
+    "policy": "Select the most utterances among dense, user +0.25 and half per role. Ties in that order."
+  },
+  "schema": "hw.gold_memory.v1",
+  "wire": {
+    "expansions": {
+      "baseline": "small",
+      "both": "Send the 2000 tier first, then the entire 8000 tier only if both fit. Separate grouped strings, no deduplication or service overhead.",
+      "bounds": "Union hits between max(a,b) and min(gold,a+b). Unknown overlap, not two separate policies.",
+      "caps": {
+        "6000": {
+          "comparisons": {
+            "both_lower": {
+              "baseline_cost_on_both": 1701983,
+              "both": 1022,
+              "candidate_cost_on_both": 1701983,
+              "change_on_both": 0,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 10,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 505
+            },
+            "both_upper": {
+              "baseline_cost_on_both": 1701983,
+              "both": 1022,
+              "candidate_cost_on_both": 1701983,
+              "change_on_both": 0,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 10,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 505
+            },
+            "fourfold": {
+              "baseline_cost_on_both": 1701983,
+              "both": 1022,
+              "candidate_cost_on_both": 2760200,
+              "change_on_both": 1058217,
+              "gained": 65,
+              "groups_better": 10,
+              "groups_tied": 0,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 440
+            },
+            "largest": {
+              "baseline_cost_on_both": 1700344,
+              "both": 1021,
+              "candidate_cost_on_both": 4182377,
+              "change_on_both": 2482033,
+              "gained": 160,
+              "groups_better": 10,
+              "groups_tied": 0,
+              "groups_worse": 0,
+              "lost": 1,
+              "neither": 345
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "both_lower": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 2538813,
+              "spent_on_incomplete": 836830,
+              "tiers": {
+                "2000": 1527
+              }
+            },
+            "both_upper": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 2538813,
+              "spent_on_incomplete": 836830,
+              "tiers": {
+                "2000": 1527
+              }
+            },
+            "fourfold": {
+              "all_complete_groups": 0,
+              "complete": 1087,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 440,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.7120801201423175,
+              "missing_utterances": 751,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 440,
+              "spent": 4050443,
+              "spent_on_incomplete": 908945,
+              "tiers": {
+                "2000": 1168,
+                "8000": 359
+              }
+            },
+            "largest": {
+              "all_complete_groups": 0,
+              "complete": 1181,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 346,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.7708470661911692,
+              "missing_utterances": 558,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 346,
+              "spent": 6415039,
+              "spent_on_incomplete": 1299896,
+              "tiers": {
+                "2000": 606,
+                "8000": 921
+              }
+            },
+            "small": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 2538813,
+              "spent_on_incomplete": 836830,
+              "tiers": {
+                "2000": 1527
+              }
+            }
+          }
+        },
+        "7000": {
+          "comparisons": {
+            "both_lower": {
+              "baseline_cost_on_both": 1701983,
+              "both": 1022,
+              "candidate_cost_on_both": 1707549,
+              "change_on_both": 5566,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 10,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 505
+            },
+            "both_upper": {
+              "baseline_cost_on_both": 1701983,
+              "both": 1022,
+              "candidate_cost_on_both": 1707549,
+              "change_on_both": 5566,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 10,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 505
+            },
+            "fourfold": {
+              "baseline_cost_on_both": 1701983,
+              "both": 1022,
+              "candidate_cost_on_both": 3757962,
+              "change_on_both": 2055979,
+              "gained": 106,
+              "groups_better": 10,
+              "groups_tied": 0,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 399
+            },
+            "largest": {
+              "baseline_cost_on_both": 1700344,
+              "both": 1021,
+              "candidate_cost_on_both": 6097183,
+              "change_on_both": 4396839,
+              "gained": 246,
+              "groups_better": 10,
+              "groups_tied": 0,
+              "groups_worse": 0,
+              "lost": 1,
+              "neither": 259
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "both_lower": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 2544379,
+              "spent_on_incomplete": 836830,
+              "tiers": {
+                "10000": 1,
+                "2000": 1526
+              }
+            },
+            "both_upper": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 2544379,
+              "spent_on_incomplete": 836830,
+              "tiers": {
+                "10000": 1,
+                "2000": 1526
+              }
+            },
+            "fourfold": {
+              "all_complete_groups": 0,
+              "complete": 1128,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 399,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.7385025690133026,
+              "missing_utterances": 656,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 399,
+              "spent": 5419214,
+              "spent_on_incomplete": 1028134,
+              "tiers": {
+                "2000": 858,
+                "8000": 669
+              }
+            },
+            "largest": {
+              "all_complete_groups": 0,
+              "complete": 1267,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 260,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.8285590368303289,
+              "missing_utterances": 377,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 260,
+              "spent": 9100152,
+              "spent_on_incomplete": 1541996,
+              "tiers": {
+                "8000": 1527
+              }
+            },
+            "small": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 2538813,
+              "spent_on_incomplete": 836830,
+              "tiers": {
+                "2000": 1527
+              }
+            }
+          }
+        },
+        "7500": {
+          "comparisons": {
+            "both_lower": {
+              "baseline_cost_on_both": 1701983,
+              "both": 1022,
+              "candidate_cost_on_both": 3416261,
+              "change_on_both": 1714278,
+              "gained": 86,
+              "groups_better": 9,
+              "groups_tied": 1,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 419
+            },
+            "both_upper": {
+              "baseline_cost_on_both": 1701983,
+              "both": 1022,
+              "candidate_cost_on_both": 3416261,
+              "change_on_both": 1714278,
+              "gained": 113,
+              "groups_better": 9,
+              "groups_tied": 1,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 392
+            },
+            "fourfold": {
+              "baseline_cost_on_both": 1701983,
+              "both": 1022,
+              "candidate_cost_on_both": 3757962,
+              "change_on_both": 2055979,
+              "gained": 106,
+              "groups_better": 10,
+              "groups_tied": 0,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 399
+            },
+            "largest": {
+              "baseline_cost_on_both": 1700344,
+              "both": 1021,
+              "candidate_cost_on_both": 6097183,
+              "change_on_both": 4396839,
+              "gained": 246,
+              "groups_better": 10,
+              "groups_tied": 0,
+              "groups_worse": 0,
+              "lost": 1,
+              "neither": 259
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "both_lower": {
+              "all_complete_groups": 0,
+              "complete": 1108,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 419,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.7229642446164807,
+              "missing_utterances": 684,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 419,
+              "spent": 5318744,
+              "spent_on_incomplete": 1270460,
+              "tiers": {
+                "10000": 482,
+                "2000": 1045
+              }
+            },
+            "both_upper": {
+              "all_complete_groups": 0,
+              "complete": 1135,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 392,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.7400678587063487,
+              "missing_utterances": 645,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 392,
+              "spent": 5318744,
+              "spent_on_incomplete": 1071146,
+              "tiers": {
+                "10000": 482,
+                "2000": 1045
+              }
+            },
+            "fourfold": {
+              "all_complete_groups": 0,
+              "complete": 1128,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 399,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.7385025690133026,
+              "missing_utterances": 656,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 399,
+              "spent": 5419214,
+              "spent_on_incomplete": 1028134,
+              "tiers": {
+                "2000": 858,
+                "8000": 669
+              }
+            },
+            "largest": {
+              "all_complete_groups": 0,
+              "complete": 1267,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 260,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.8285590368303289,
+              "missing_utterances": 377,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 260,
+              "spent": 9100152,
+              "spent_on_incomplete": 1541996,
+              "tiers": {
+                "8000": 1527
+              }
+            },
+            "small": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 2538813,
+              "spent_on_incomplete": 836830,
+              "tiers": {
+                "2000": 1527
+              }
+            }
+          }
+        },
+        "8000": {
+          "comparisons": {
+            "both_lower": {
+              "baseline_cost_on_both": 1701983,
+              "both": 1022,
+              "candidate_cost_on_both": 7469079,
+              "change_on_both": 5767096,
+              "gained": 237,
+              "groups_better": 10,
+              "groups_tied": 0,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 268
+            },
+            "both_upper": {
+              "baseline_cost_on_both": 1701983,
+              "both": 1022,
+              "candidate_cost_on_both": 7469079,
+              "change_on_both": 5767096,
+              "gained": 330,
+              "groups_better": 10,
+              "groups_tied": 0,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 175
+            },
+            "fourfold": {
+              "baseline_cost_on_both": 1701983,
+              "both": 1022,
+              "candidate_cost_on_both": 3757962,
+              "change_on_both": 2055979,
+              "gained": 106,
+              "groups_better": 10,
+              "groups_tied": 0,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 399
+            },
+            "largest": {
+              "baseline_cost_on_both": 1700344,
+              "both": 1021,
+              "candidate_cost_on_both": 6097183,
+              "change_on_both": 4396839,
+              "gained": 246,
+              "groups_better": 10,
+              "groups_tied": 0,
+              "groups_worse": 0,
+              "lost": 1,
+              "neither": 259
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "both_lower": {
+              "all_complete_groups": 0,
+              "complete": 1259,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 268,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.8234078450619243,
+              "missing_utterances": 397,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 268,
+              "spent": 11208002,
+              "spent_on_incomplete": 1942557,
+              "tiers": {
+                "10000": 1459,
+                "2000": 68
+              }
+            },
+            "both_upper": {
+              "all_complete_groups": 0,
+              "complete": 1352,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 175,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.8857959720105588,
+              "missing_utterances": 273,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 175,
+              "spent": 11208002,
+              "spent_on_incomplete": 1233695,
+              "tiers": {
+                "10000": 1459,
+                "2000": 68
+              }
+            },
+            "fourfold": {
+              "all_complete_groups": 0,
+              "complete": 1128,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 399,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.7385025690133026,
+              "missing_utterances": 656,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 399,
+              "spent": 5419214,
+              "spent_on_incomplete": 1028134,
+              "tiers": {
+                "2000": 858,
+                "8000": 669
+              }
+            },
+            "largest": {
+              "all_complete_groups": 0,
+              "complete": 1267,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 260,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.8285590368303289,
+              "missing_utterances": 377,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 260,
+              "spent": 9100152,
+              "spent_on_incomplete": 1541996,
+              "tiers": {
+                "8000": 1527
+              }
+            },
+            "small": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 2538813,
+              "spent_on_incomplete": 836830,
+              "tiers": {
+                "2000": 1527
+              }
+            }
+          }
+        }
+      },
+      "caveat": "Designed after seeing a regression. No independent tuning or validation group.",
+      "fourfold": "Admit the 8000 tier only with at least four times as many utterances as the 2000 tier.",
+      "minimum_joint_cost": 6996,
+      "plan_sha256": "1cdaa6b2f8a69086f6d17e70300d3d32e944696754cd1c069e4263197a9fac26"
+    },
+    "grade": "All marked utterances required. Conservative M additionally requires entire answer sessions missing marks.",
+    "locomo": {
+      "baseline": "repeated",
+      "caps": {
+        "1500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 8,
+              "groups_better": 2,
+              "groups_tied": 8,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 1519
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 8,
+              "deferred": 1516,
+              "eligible_for_total_cost": false,
+              "failed": 1519,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.008186262324964786,
+              "missing_utterances": 2319,
+              "n": 1527,
+              "sent": 11,
+              "sent_incomplete": 3,
+              "spent": 16212,
+              "spent_on_incomplete": 4406,
+              "tiers": {
+                "2000": 11,
+                "defer": 1516
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 1527,
+              "eligible_for_total_cost": false,
+              "failed": 1527,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.0,
+              "missing_utterances": 2329,
+              "n": 1527,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 1527
+              }
+            }
+          }
+        },
+        "2000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 2033272,
+              "both": 1022,
+              "candidate_cost_on_both": 1701983,
+              "change_on_both": -331289,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 10,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 505
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 2538813,
+              "spent_on_incomplete": 836830,
+              "tiers": {
+                "2000": 1527
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 3037782,
+              "spent_on_incomplete": 1004510,
+              "tiers": {
+                "2000": 1527
+              }
+            }
+          }
+        },
+        "2500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 2033272,
+              "both": 1022,
+              "candidate_cost_on_both": 1701983,
+              "change_on_both": -331289,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 10,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 505
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 2538813,
+              "spent_on_incomplete": 836830,
+              "tiers": {
+                "2000": 1527
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 3037782,
+              "spent_on_incomplete": 1004510,
+              "tiers": {
+                "2000": 1527
+              }
+            }
+          }
+        },
+        "3000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 2033272,
+              "both": 1022,
+              "candidate_cost_on_both": 1701983,
+              "change_on_both": -331289,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 10,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 505
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 2538813,
+              "spent_on_incomplete": 836830,
+              "tiers": {
+                "2000": 1527
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 3037782,
+              "spent_on_incomplete": 1004510,
+              "tiers": {
+                "2000": 1527
+              }
+            }
+          }
+        },
+        "3500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 2033272,
+              "both": 1022,
+              "candidate_cost_on_both": 1701983,
+              "change_on_both": -331289,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 10,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 505
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 2538813,
+              "spent_on_incomplete": 836830,
+              "tiers": {
+                "2000": 1527
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 3037782,
+              "spent_on_incomplete": 1004510,
+              "tiers": {
+                "2000": 1527
+              }
+            }
+          }
+        },
+        "4000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 2033272,
+              "both": 1022,
+              "candidate_cost_on_both": 1701983,
+              "change_on_both": -331289,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 10,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 505
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 2538813,
+              "spent_on_incomplete": 836830,
+              "tiers": {
+                "2000": 1527
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 3037782,
+              "spent_on_incomplete": 1004510,
+              "tiers": {
+                "2000": 1527
+              }
+            }
+          }
+        },
+        "4500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 2033272,
+              "both": 1022,
+              "candidate_cost_on_both": 1701983,
+              "change_on_both": -331289,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 10,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 505
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 2538813,
+              "spent_on_incomplete": 836830,
+              "tiers": {
+                "2000": 1527
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 3037782,
+              "spent_on_incomplete": 1004510,
+              "tiers": {
+                "2000": 1527
+              }
+            }
+          }
+        },
+        "5000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 2033272,
+              "both": 1022,
+              "candidate_cost_on_both": 1701983,
+              "change_on_both": -331289,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 10,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 505
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 2538813,
+              "spent_on_incomplete": 836830,
+              "tiers": {
+                "2000": 1527
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 3037782,
+              "spent_on_incomplete": 1004510,
+              "tiers": {
+                "2000": 1527
+              }
+            }
+          }
+        },
+        "5500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 2033272,
+              "both": 1022,
+              "candidate_cost_on_both": 1701983,
+              "change_on_both": -331289,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 10,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 505
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 2538813,
+              "spent_on_incomplete": 836830,
+              "tiers": {
+                "2000": 1527
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 3037782,
+              "spent_on_incomplete": 1004510,
+              "tiers": {
+                "2000": 1527
+              }
+            }
+          }
+        },
+        "6000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 2031280,
+              "both": 1021,
+              "candidate_cost_on_both": 4182377,
+              "change_on_both": 2151097,
+              "gained": 160,
+              "groups_better": 10,
+              "groups_tied": 0,
+              "groups_worse": 0,
+              "lost": 1,
+              "neither": 345
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 1181,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 346,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.7708470661911692,
+              "missing_utterances": 558,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 346,
+              "spent": 6415039,
+              "spent_on_incomplete": 1299896,
+              "tiers": {
+                "2000": 606,
+                "8000": 921
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 3037782,
+              "spent_on_incomplete": 1004510,
+              "tiers": {
+                "2000": 1527
+              }
+            }
+          }
+        },
+        "6500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 2031280,
+              "both": 1021,
+              "candidate_cost_on_both": 6082914,
+              "change_on_both": 4051634,
+              "gained": 246,
+              "groups_better": 10,
+              "groups_tied": 0,
+              "groups_worse": 0,
+              "lost": 1,
+              "neither": 259
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 1267,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 260,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.8285590368303289,
+              "missing_utterances": 377,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 260,
+              "spent": 9085883,
+              "spent_on_incomplete": 1541996,
+              "tiers": {
+                "2000": 3,
+                "8000": 1524
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 3037782,
+              "spent_on_incomplete": 1004510,
+              "tiers": {
+                "2000": 1527
+              }
+            }
+          }
+        },
+        "7000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 2031280,
+              "both": 1021,
+              "candidate_cost_on_both": 6097183,
+              "change_on_both": 4065903,
+              "gained": 246,
+              "groups_better": 10,
+              "groups_tied": 0,
+              "groups_worse": 0,
+              "lost": 1,
+              "neither": 259
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 1267,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 260,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.8285590368303289,
+              "missing_utterances": 377,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 260,
+              "spent": 9100152,
+              "spent_on_incomplete": 1541996,
+              "tiers": {
+                "8000": 1527
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 3037782,
+              "spent_on_incomplete": 1004510,
+              "tiers": {
+                "2000": 1527
+              }
+            }
+          }
+        },
+        "7500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 2031280,
+              "both": 1021,
+              "candidate_cost_on_both": 6097183,
+              "change_on_both": 4065903,
+              "gained": 246,
+              "groups_better": 10,
+              "groups_tied": 0,
+              "groups_worse": 0,
+              "lost": 1,
+              "neither": 259
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 1267,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 260,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.8285590368303289,
+              "missing_utterances": 377,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 260,
+              "spent": 9100152,
+              "spent_on_incomplete": 1541996,
+              "tiers": {
+                "8000": 1527
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 1022,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 505,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.6699506355299979,
+              "missing_utterances": 855,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 505,
+              "spent": 3037782,
+              "spent_on_incomplete": 1004510,
+              "tiers": {
+                "2000": 1527
+              }
+            }
+          }
+        },
+        "8000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 10122727,
+              "both": 1267,
+              "candidate_cost_on_both": 7558156,
+              "change_on_both": -2564571,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 10,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 260
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 1267,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 260,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.8285590368303289,
+              "missing_utterances": 377,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 260,
+              "spent": 9100152,
+              "spent_on_incomplete": 1541996,
+              "tiers": {
+                "8000": 1527
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 1267,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 260,
+              "gold_utterances": 2329,
+              "groups": 10,
+              "macro_complete": 0.8285590368303289,
+              "missing_utterances": 377,
+              "n": 1527,
+              "sent": 1527,
+              "sent_incomplete": 260,
+              "spent": 12199930,
+              "spent_on_incomplete": 2077203,
+              "tiers": {
+                "8000": 1527
+              }
+            }
+          }
+        }
+      },
+      "plan_sha256": "37ecb52cee6c642362070bc96f78061f3ae0c11f375dcdb75b3d0b792ade467a"
+    },
+    "longmem_m": {
+      "baseline": "repeated",
+      "caps": {
+        "1500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 79,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 79
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            }
+          }
+        },
+        "2000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 79,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 79
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            }
+          }
+        },
+        "2500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 79,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 79
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            }
+          }
+        },
+        "3000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 79,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 79
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            }
+          }
+        },
+        "3500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 79,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 79
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            }
+          }
+        },
+        "4000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 79,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 79
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            }
+          }
+        },
+        "4500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 79,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 79
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            }
+          }
+        },
+        "5000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 79,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 79
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            }
+          }
+        },
+        "5500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 79,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 79
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            }
+          }
+        },
+        "6000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 79,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 79
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            }
+          }
+        },
+        "6500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 79,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 79
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            }
+          }
+        },
+        "7000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 79,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 79
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            }
+          }
+        },
+        "7500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 31,
+              "groups_better": 31,
+              "groups_tied": 48,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 48
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 31,
+              "complete": 31,
+              "deferred": 48,
+              "eligible_for_total_cost": false,
+              "failed": 48,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.3924050632911392,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 31,
+              "sent_incomplete": 0,
+              "spent": 230522,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "8000": 31,
+                "defer": 48
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 79,
+              "eligible_for_total_cost": false,
+              "failed": 79,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 79
+              }
+            }
+          }
+        },
+        "8000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 575462,
+              "both": 72,
+              "candidate_cost_on_both": 543127,
+              "change_on_both": -32335,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 79,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 7
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 72,
+              "complete": 72,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 7,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.9113924050632911,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 79,
+              "sent_incomplete": 7,
+              "spent": 596450,
+              "spent_on_incomplete": 53323,
+              "tiers": {
+                "8000": 79
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 72,
+              "complete": 72,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 7,
+              "gold_utterances": null,
+              "groups": 79,
+              "macro_complete": 0.9113924050632911,
+              "missing_utterances": null,
+              "n": 79,
+              "sent": 79,
+              "sent_incomplete": 7,
+              "spent": 631397,
+              "spent_on_incomplete": 55935,
+              "tiers": {
+                "8000": 79
+              }
+            }
+          }
+        }
+      },
+      "plan_sha256": "dc704159d24173714f595785d5236e7196d71971908035ec570391fe9e44d4a2"
+    },
+    "longmem_m_conservative": {
+      "baseline": "repeated",
+      "caps": {
+        "1500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 81,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 86
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            }
+          }
+        },
+        "2000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 81,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 86
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            }
+          }
+        },
+        "2500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 81,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 86
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            }
+          }
+        },
+        "3000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 81,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 86
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            }
+          }
+        },
+        "3500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 81,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 86
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            }
+          }
+        },
+        "4000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 81,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 86
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            }
+          }
+        },
+        "4500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 81,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 86
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            }
+          }
+        },
+        "5000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 81,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 86
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            }
+          }
+        },
+        "5500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 81,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 86
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            }
+          }
+        },
+        "6000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 81,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 86
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            }
+          }
+        },
+        "6500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 81,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 86
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            }
+          }
+        },
+        "7000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 81,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 86
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            }
+          }
+        },
+        "7500": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 0,
+              "both": 0,
+              "candidate_cost_on_both": 0,
+              "change_on_both": null,
+              "gained": 31,
+              "groups_better": 31,
+              "groups_tied": 50,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 55
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 30,
+              "complete": 31,
+              "deferred": 52,
+              "eligible_for_total_cost": false,
+              "failed": 55,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.3765432098765432,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 34,
+              "sent_incomplete": 3,
+              "spent": 252948,
+              "spent_on_incomplete": 22426,
+              "tiers": {
+                "8000": 34,
+                "defer": 52
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 0,
+              "complete": 0,
+              "deferred": 86,
+              "eligible_for_total_cost": false,
+              "failed": 86,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.0,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 0,
+              "sent_incomplete": 0,
+              "spent": 0,
+              "spent_on_incomplete": 0,
+              "tiers": {
+                "defer": 86
+              }
+            }
+          }
+        },
+        "8000": {
+          "comparisons": {
+            "grouped": {
+              "baseline_cost_on_both": 575462,
+              "both": 72,
+              "candidate_cost_on_both": 543127,
+              "change_on_both": -32335,
+              "gained": 0,
+              "groups_better": 0,
+              "groups_tied": 81,
+              "groups_worse": 0,
+              "lost": 0,
+              "neither": 14
+            }
+          },
+          "cost_winners": [],
+          "metrics": {
+            "grouped": {
+              "all_complete_groups": 69,
+              "complete": 72,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 14,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.8703703703703703,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 86,
+              "sent_incomplete": 14,
+              "spent": 649635,
+              "spent_on_incomplete": 106508,
+              "tiers": {
+                "8000": 86
+              }
+            },
+            "repeated": {
+              "all_complete_groups": 69,
+              "complete": 72,
+              "deferred": 0,
+              "eligible_for_total_cost": false,
+              "failed": 14,
+              "gold_utterances": null,
+              "groups": 81,
+              "macro_complete": 0.8703703703703703,
+              "missing_utterances": null,
+              "n": 86,
+              "sent": 86,
+              "sent_incomplete": 14,
+              "spent": 687349,
+              "spent_on_incomplete": 111887,
+              "tiers": {
+                "8000": 86
+              }
+            }
+          }
+        }
+      },
+      "plan_sha256": "dc704159d24173714f595785d5236e7196d71971908035ec570391fe9e44d4a2"
+    },
+    "measurement": "Connected o200k_base history strings only. Same selected utterances at a given tier.",
+    "policy": "Largest frozen packet that fits, no truncation. LoCoMo offers 8000 then 2000, LongMemEval M only 8000.",
+    "regression_examples": [
+      {
+        "large_hits": 0,
+        "large_units": 171,
+        "lengths": [
+          [
+            1992,
+            1639
+          ],
+          [
+            7988,
+            5887
+          ]
+        ],
+        "required": 1,
+        "small_hits": 1,
+        "small_units": 47
+      }
+    ]
+  }
+}

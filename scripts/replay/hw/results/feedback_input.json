@@ -1,0 +1,783 @@
+{
+  "protocol": 1,
+  "plan": "e0d98286434104979bf469889f1578f9e19e045bfe9bc281c83e316a1db782d5",
+  "source": "9f433849dc11a218cd7b89b6ca1004fc2cf8a85b3713ab368e0f4aaeefb1a25f",
+  "code": "4f50d0538f475ff6832a3f48e44148a2d942a0e60a4ec6919512bbba3d4e1232",
+  "lock": "6aa0bf76fea237e2be2165b594ae808e781874a661023af100729d0e1f7ee35e",
+  "totals": {
+    "n": 24,
+    "unknown": 0,
+    "fresh": 17682,
+    "cache": 4308,
+    "out": 620,
+    "net": 18302,
+    "all": 22610,
+    "write": 0
+  },
+  "rows": [
+    {
+      "task": 0,
+      "arm": 0,
+      "strict": 1,
+      "value": 1,
+      "format": 1,
+      "evidence": null,
+      "ms": 2084,
+      "events": [
+        {
+          "call": 1,
+          "fresh": 819,
+          "cache": 0,
+          "write": 0,
+          "out": 9,
+          "ms": 1962,
+          "firstTokenMs": 1891,
+          "firstTextMs": 1891,
+          "bytes": 3763,
+          "maxOutput": 384,
+          "inputReserve": 4275,
+          "spentBefore": 0,
+          "readVisible": 1
+        }
+      ],
+      "tools": [],
+      "prior": {
+        "net": 921,
+        "firstInput": 912,
+        "min": 571,
+        "max": 1371,
+        "calls": 1,
+        "tools": 0,
+        "strict": 1
+      }
+    },
+    {
+      "task": 0,
+      "arm": 1,
+      "strict": 1,
+      "value": 1,
+      "format": 1,
+      "evidence": null,
+      "ms": 1853,
+      "events": [
+        {
+          "call": 1,
+          "fresh": 840,
+          "cache": 0,
+          "write": 0,
+          "out": 9,
+          "ms": 1559,
+          "firstTokenMs": 1531,
+          "firstTextMs": 1529,
+          "bytes": 3862,
+          "maxOutput": 384,
+          "inputReserve": 4374,
+          "spentBefore": 828,
+          "readVisible": 1
+        }
+      ],
+      "tools": [],
+      "prior": {
+        "net": 939,
+        "firstInput": 930,
+        "min": 589,
+        "max": 1389,
+        "calls": 1,
+        "tools": 0,
+        "strict": 1
+      }
+    },
+    {
+      "task": 0,
+      "arm": 2,
+      "strict": 1,
+      "value": 1,
+      "format": 1,
+      "evidence": null,
+      "ms": 2439,
+      "events": [
+        {
+          "call": 1,
+          "fresh": 665,
+          "cache": 0,
+          "write": 0,
+          "out": 9,
+          "ms": 2347,
+          "firstTokenMs": 2302,
+          "firstTextMs": 2302,
+          "bytes": 2895,
+          "maxOutput": 384,
+          "inputReserve": 3407,
+          "spentBefore": 1677,
+          "readVisible": 0
+        }
+      ],
+      "tools": [],
+      "prior": {
+        "net": 797,
+        "firstInput": 788,
+        "min": 447,
+        "max": 1247,
+        "calls": 1,
+        "tools": 0,
+        "strict": 1
+      }
+    },
+    {
+      "task": 0,
+      "arm": 3,
+      "strict": 1,
+      "value": 1,
+      "format": 1,
+      "evidence": null,
+      "ms": 1613,
+      "events": [
+        {
+          "call": 1,
+          "fresh": 686,
+          "cache": 0,
+          "write": 0,
+          "out": 9,
+          "ms": 1533,
+          "firstTokenMs": 1519,
+          "firstTextMs": 1519,
+          "bytes": 2994,
+          "maxOutput": 384,
+          "inputReserve": 3506,
+          "spentBefore": 2351,
+          "readVisible": 0
+        }
+      ],
+      "tools": [],
+      "prior": {
+        "net": 815,
+        "firstInput": 806,
+        "min": 465,
+        "max": 1265,
+        "calls": 1,
+        "tools": 0,
+        "strict": 1
+      }
+    },
+    {
+      "task": 1,
+      "arm": 1,
+      "strict": 1,
+      "value": 1,
+      "format": 1,
+      "evidence": 1,
+      "ms": 5316,
+      "events": [
+        {
+          "call": 1,
+          "fresh": 868,
+          "cache": 0,
+          "write": 0,
+          "out": 66,
+          "ms": 2990,
+          "firstTokenMs": 2975,
+          "firstTextMs": null,
+          "bytes": 3913,
+          "maxOutput": 384,
+          "inputReserve": 4425,
+          "spentBefore": 3046,
+          "readVisible": 1
+        },
+        {
+          "call": 2,
+          "fresh": 994,
+          "cache": 0,
+          "write": 0,
+          "out": 24,
+          "ms": 2163,
+          "firstTokenMs": 1923,
+          "firstTextMs": 1923,
+          "bytes": 4657,
+          "maxOutput": 384,
+          "inputReserve": 5169,
+          "spentBefore": 3980,
+          "readVisible": 1
+        }
+      ],
+      "tools": [
+        {
+          "id": 1,
+          "call": 1,
+          "ok": 1,
+          "retry": 0,
+          "returned": 2,
+          "exposed": 1,
+          "expectedAbsent": 0
+        },
+        {
+          "id": 1,
+          "call": 1,
+          "ok": 1,
+          "retry": 0,
+          "returned": 2,
+          "exposed": 1,
+          "expectedAbsent": 0
+        }
+      ],
+      "prior": {
+        "net": 2118,
+        "firstInput": 930,
+        "min": 841,
+        "max": 2568,
+        "calls": 2,
+        "tools": 2,
+        "strict": 1
+      }
+    },
+    {
+      "task": 1,
+      "arm": 3,
+      "strict": 1,
+      "value": 1,
+      "format": 1,
+      "evidence": 1,
+      "ms": 7755,
+      "events": [
+        {
+          "call": 1,
+          "fresh": 714,
+          "cache": 0,
+          "write": 0,
+          "out": 19,
+          "ms": 2248,
+          "firstTokenMs": 2146,
+          "firstTextMs": null,
+          "bytes": 3045,
+          "maxOutput": 384,
+          "inputReserve": 3557,
+          "spentBefore": 4998,
+          "readVisible": 0
+        },
+        {
+          "call": 2,
+          "fresh": 1102,
+          "cache": 0,
+          "write": 0,
+          "out": 66,
+          "ms": 2912,
+          "firstTokenMs": 2907,
+          "firstTextMs": null,
+          "bytes": 4881,
+          "maxOutput": 384,
+          "inputReserve": 5393,
+          "spentBefore": 5731,
+          "readVisible": 1
+        },
+        {
+          "call": 3,
+          "fresh": 129,
+          "cache": 1099,
+          "write": 0,
+          "out": 24,
+          "ms": 2352,
+          "firstTokenMs": 2188,
+          "firstTextMs": 2188,
+          "bytes": 5629,
+          "maxOutput": 384,
+          "inputReserve": 6141,
+          "spentBefore": 6899,
+          "readVisible": 1
+        }
+      ],
+      "tools": [
+        {
+          "id": 0,
+          "call": 1,
+          "ok": 1,
+          "retry": 0,
+          "returned": 2,
+          "exposed": 1,
+          "expectedAbsent": 0
+        },
+        {
+          "id": 1,
+          "call": 2,
+          "ok": 1,
+          "retry": 0,
+          "returned": 3,
+          "exposed": 1,
+          "expectedAbsent": 0
+        },
+        {
+          "id": 1,
+          "call": 2,
+          "ok": 1,
+          "retry": 0,
+          "returned": 3,
+          "exposed": 1,
+          "expectedAbsent": 0
+        }
+      ],
+      "prior": {
+        "net": 2084,
+        "firstInput": 806,
+        "min": 931,
+        "max": 2534,
+        "calls": 3,
+        "tools": 3,
+        "strict": 1
+      }
+    },
+    {
+      "task": 1,
+      "arm": 0,
+      "strict": 1,
+      "value": 1,
+      "format": 1,
+      "evidence": 1,
+      "ms": 5183,
+      "events": [
+        {
+          "call": 1,
+          "fresh": 847,
+          "cache": 0,
+          "write": 0,
+          "out": 66,
+          "ms": 2953,
+          "firstTokenMs": 2942,
+          "firstTextMs": null,
+          "bytes": 3814,
+          "maxOutput": 384,
+          "inputReserve": 4326,
+          "spentBefore": 7052,
+          "readVisible": 1
+        },
+        {
+          "call": 2,
+          "fresh": 973,
+          "cache": 0,
+          "write": 0,
+          "out": 24,
+          "ms": 1983,
+          "firstTokenMs": 1815,
+          "firstTextMs": 1815,
+          "bytes": 4558,
+          "maxOutput": 384,
+          "inputReserve": 5070,
+          "spentBefore": 7965,
+          "readVisible": 1
+        }
+      ],
+      "tools": [
+        {
+          "id": 1,
+          "call": 1,
+          "ok": 1,
+          "retry": 0,
+          "returned": 2,
+          "exposed": 1,
+          "expectedAbsent": 0
+        },
+        {
+          "id": 1,
+          "call": 1,
+          "ok": 1,
+          "retry": 0,
+          "returned": 2,
+          "exposed": 1,
+          "expectedAbsent": 0
+        }
+      ],
+      "prior": {
+        "net": 2082,
+        "firstInput": 912,
+        "min": 823,
+        "max": 2532,
+        "calls": 2,
+        "tools": 2,
+        "strict": 1
+      }
+    },
+    {
+      "task": 1,
+      "arm": 2,
+      "strict": 1,
+      "value": 1,
+      "format": 1,
+      "evidence": 1,
+      "ms": 6992,
+      "events": [
+        {
+          "call": 1,
+          "fresh": 693,
+          "cache": 0,
+          "write": 0,
+          "out": 19,
+          "ms": 1725,
+          "firstTokenMs": 1664,
+          "firstTextMs": null,
+          "bytes": 2946,
+          "maxOutput": 384,
+          "inputReserve": 3458,
+          "spentBefore": 8962,
+          "readVisible": 0
+        },
+        {
+          "call": 2,
+          "fresh": 1081,
+          "cache": 0,
+          "write": 0,
+          "out": 66,
+          "ms": 3179,
+          "firstTokenMs": 3141,
+          "firstTextMs": null,
+          "bytes": 4782,
+          "maxOutput": 384,
+          "inputReserve": 5294,
+          "spentBefore": 9674,
+          "readVisible": 1
+        },
+        {
+          "call": 3,
+          "fresh": 129,
+          "cache": 1078,
+          "write": 0,
+          "out": 24,
+          "ms": 1844,
+          "firstTokenMs": 1667,
+          "firstTextMs": 1667,
+          "bytes": 5526,
+          "maxOutput": 384,
+          "inputReserve": 6038,
+          "spentBefore": 10821,
+          "readVisible": 1
+        }
+      ],
+      "tools": [
+        {
+          "id": 0,
+          "call": 1,
+          "ok": 1,
+          "retry": 0,
+          "returned": 2,
+          "exposed": 1,
+          "expectedAbsent": 0
+        },
+        {
+          "id": 1,
+          "call": 2,
+          "ok": 1,
+          "retry": 0,
+          "returned": 3,
+          "exposed": 1,
+          "expectedAbsent": 0
+        },
+        {
+          "id": 1,
+          "call": 2,
+          "ok": 1,
+          "retry": 0,
+          "returned": 3,
+          "exposed": 1,
+          "expectedAbsent": 0
+        }
+      ],
+      "prior": {
+        "net": 2048,
+        "firstInput": 788,
+        "min": 913,
+        "max": 2498,
+        "calls": 3,
+        "tools": 3,
+        "strict": 1
+      }
+    },
+    {
+      "task": 2,
+      "arm": 2,
+      "strict": 1,
+      "value": 1,
+      "format": 1,
+      "evidence": 1,
+      "ms": 6787,
+      "events": [
+        {
+          "call": 1,
+          "fresh": 670,
+          "cache": 0,
+          "write": 0,
+          "out": 19,
+          "ms": 1853,
+          "firstTokenMs": 1805,
+          "firstTextMs": null,
+          "bytes": 2892,
+          "maxOutput": 384,
+          "inputReserve": 3404,
+          "spentBefore": 10974,
+          "readVisible": 0
+        },
+        {
+          "call": 2,
+          "fresh": 1058,
+          "cache": 0,
+          "write": 0,
+          "out": 27,
+          "ms": 1909,
+          "firstTokenMs": 1670,
+          "firstTextMs": null,
+          "bytes": 4728,
+          "maxOutput": 384,
+          "inputReserve": 5240,
+          "spentBefore": 11663,
+          "readVisible": 1
+        },
+        {
+          "call": 3,
+          "fresh": 78,
+          "cache": 1055,
+          "write": 0,
+          "out": 10,
+          "ms": 2818,
+          "firstTokenMs": 2786,
+          "firstTextMs": 2786,
+          "bytes": 5175,
+          "maxOutput": 384,
+          "inputReserve": 5687,
+          "spentBefore": 12748,
+          "readVisible": 1
+        }
+      ],
+      "tools": [
+        {
+          "id": 0,
+          "call": 1,
+          "ok": 1,
+          "retry": 0,
+          "returned": 2,
+          "exposed": 1,
+          "expectedAbsent": 0
+        },
+        {
+          "id": 1,
+          "call": 2,
+          "ok": 0,
+          "retry": 0,
+          "returned": 3,
+          "exposed": 1,
+          "expectedAbsent": 1
+        }
+      ],
+      "prior": {
+        "net": 1908,
+        "firstInput": 788,
+        "min": 773,
+        "max": 2358,
+        "calls": 3,
+        "tools": 2,
+        "strict": 1
+      }
+    },
+    {
+      "task": 2,
+      "arm": 0,
+      "strict": 1,
+      "value": 1,
+      "format": 1,
+      "evidence": 1,
+      "ms": 4035,
+      "events": [
+        {
+          "call": 1,
+          "fresh": 824,
+          "cache": 0,
+          "write": 0,
+          "out": 27,
+          "ms": 2059,
+          "firstTokenMs": 1776,
+          "firstTextMs": null,
+          "bytes": 3760,
+          "maxOutput": 384,
+          "inputReserve": 4272,
+          "spentBefore": 12836,
+          "readVisible": 1
+        },
+        {
+          "call": 2,
+          "fresh": 899,
+          "cache": 0,
+          "write": 0,
+          "out": 10,
+          "ms": 1841,
+          "firstTokenMs": 1800,
+          "firstTextMs": 1800,
+          "bytes": 4207,
+          "maxOutput": 384,
+          "inputReserve": 4719,
+          "spentBefore": 13687,
+          "readVisible": 1
+        }
+      ],
+      "tools": [
+        {
+          "id": 1,
+          "call": 1,
+          "ok": 0,
+          "retry": 0,
+          "returned": 2,
+          "exposed": 1,
+          "expectedAbsent": 1
+        }
+      ],
+      "prior": {
+        "net": 1942,
+        "firstInput": 912,
+        "min": 683,
+        "max": 2392,
+        "calls": 2,
+        "tools": 1,
+        "strict": 1
+      }
+    },
+    {
+      "task": 2,
+      "arm": 3,
+      "strict": 1,
+      "value": 1,
+      "format": 1,
+      "evidence": 1,
+      "ms": 6090,
+      "events": [
+        {
+          "call": 1,
+          "fresh": 691,
+          "cache": 0,
+          "write": 0,
+          "out": 19,
+          "ms": 1794,
+          "firstTokenMs": 1657,
+          "firstTextMs": null,
+          "bytes": 2991,
+          "maxOutput": 384,
+          "inputReserve": 3503,
+          "spentBefore": 14596,
+          "readVisible": 0
+        },
+        {
+          "call": 2,
+          "fresh": 1079,
+          "cache": 0,
+          "write": 0,
+          "out": 27,
+          "ms": 1992,
+          "firstTokenMs": 1787,
+          "firstTextMs": null,
+          "bytes": 4827,
+          "maxOutput": 384,
+          "inputReserve": 5339,
+          "spentBefore": 15306,
+          "readVisible": 1
+        },
+        {
+          "call": 3,
+          "fresh": 78,
+          "cache": 1076,
+          "write": 0,
+          "out": 10,
+          "ms": 2099,
+          "firstTokenMs": 2042,
+          "firstTextMs": 2042,
+          "bytes": 5274,
+          "maxOutput": 384,
+          "inputReserve": 5786,
+          "spentBefore": 16412,
+          "readVisible": 1
+        }
+      ],
+      "tools": [
+        {
+          "id": 0,
+          "call": 1,
+          "ok": 1,
+          "retry": 0,
+          "returned": 2,
+          "exposed": 1,
+          "expectedAbsent": 0
+        },
+        {
+          "id": 1,
+          "call": 2,
+          "ok": 0,
+          "retry": 0,
+          "returned": 3,
+          "exposed": 1,
+          "expectedAbsent": 1
+        }
+      ],
+      "prior": {
+        "net": 1944,
+        "firstInput": 806,
+        "min": 791,
+        "max": 2394,
+        "calls": 3,
+        "tools": 2,
+        "strict": 1
+      }
+    },
+    {
+      "task": 2,
+      "arm": 1,
+      "strict": 1,
+      "value": 1,
+      "format": 1,
+      "evidence": 1,
+      "ms": 4820,
+      "events": [
+        {
+          "call": 1,
+          "fresh": 845,
+          "cache": 0,
+          "write": 0,
+          "out": 27,
+          "ms": 2379,
+          "firstTokenMs": 2363,
+          "firstTextMs": null,
+          "bytes": 3859,
+          "maxOutput": 384,
+          "inputReserve": 4371,
+          "spentBefore": 16500,
+          "readVisible": 1
+        },
+        {
+          "call": 2,
+          "fresh": 920,
+          "cache": 0,
+          "write": 0,
+          "out": 10,
+          "ms": 2197,
+          "firstTokenMs": 2146,
+          "firstTextMs": 2146,
+          "bytes": 4306,
+          "maxOutput": 384,
+          "inputReserve": 4818,
+          "spentBefore": 17372,
+          "readVisible": 1
+        }
+      ],
+      "tools": [
+        {
+          "id": 1,
+          "call": 1,
+          "ok": 0,
+          "retry": 0,
+          "returned": 2,
+          "exposed": 1,
+          "expectedAbsent": 1
+        }
+      ],
+      "prior": {
+        "net": 1978,
+        "firstInput": 930,
+        "min": 701,
+        "max": 2428,
+        "calls": 2,
+        "tools": 1,
+        "strict": 1
+      }
+    }
+  ]
+}

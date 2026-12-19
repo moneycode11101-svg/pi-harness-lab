@@ -1,0 +1,499 @@
+{
+  "lock": "9365fd580f2c2d55d122f3cbb81ae6b0415bae2f8012d6db317548ba93bea2fd",
+  "search": {
+    "mask": 127,
+    "rule": [
+      "profile",
+      "login_epoch",
+      "project",
+      "tab",
+      "version",
+      "phase",
+      "invalidate"
+    ],
+    "trace": [
+      {
+        "mask": 0,
+        "active": [],
+        "score": {
+          "queries": 1872,
+          "available": 1858,
+          "unavailable": 14,
+          "correct": 1006,
+          "withheld": 0,
+          "missed": 0,
+          "foreign": 576,
+          "false_answer": 6,
+          "wrong_revision": 284,
+          "errors": 866,
+          "failed_groups": {
+            "profile": 144,
+            "login_epoch": 144,
+            "project": 144,
+            "tab": 144,
+            "version": 144,
+            "phase": 144,
+            "failed": 2
+          }
+        }
+      },
+      {
+        "mask": 1,
+        "active": [
+          "profile"
+        ],
+        "score": {
+          "queries": 1872,
+          "available": 1858,
+          "unavailable": 14,
+          "correct": 1148,
+          "withheld": 2,
+          "missed": 0,
+          "foreign": 432,
+          "false_answer": 6,
+          "wrong_revision": 284,
+          "errors": 722,
+          "failed_groups": {
+            "login_epoch": 144,
+            "project": 144,
+            "tab": 144,
+            "version": 144,
+            "phase": 144,
+            "failed": 2
+          }
+        }
+      },
+      {
+        "mask": 3,
+        "active": [
+          "profile",
+          "login_epoch"
+        ],
+        "score": {
+          "queries": 1872,
+          "available": 1858,
+          "unavailable": 14,
+          "correct": 1290,
+          "withheld": 4,
+          "missed": 0,
+          "foreign": 288,
+          "false_answer": 6,
+          "wrong_revision": 284,
+          "errors": 578,
+          "failed_groups": {
+            "project": 144,
+            "tab": 144,
+            "version": 144,
+            "phase": 144,
+            "failed": 2
+          }
+        }
+      },
+      {
+        "mask": 7,
+        "active": [
+          "profile",
+          "login_epoch",
+          "project"
+        ],
+        "score": {
+          "queries": 1872,
+          "available": 1858,
+          "unavailable": 14,
+          "correct": 1432,
+          "withheld": 6,
+          "missed": 0,
+          "foreign": 144,
+          "false_answer": 6,
+          "wrong_revision": 284,
+          "errors": 434,
+          "failed_groups": {
+            "tab": 144,
+            "version": 144,
+            "phase": 144,
+            "failed": 2
+          }
+        }
+      },
+      {
+        "mask": 15,
+        "active": [
+          "profile",
+          "login_epoch",
+          "project",
+          "tab"
+        ],
+        "score": {
+          "queries": 1872,
+          "available": 1858,
+          "unavailable": 14,
+          "correct": 1574,
+          "withheld": 8,
+          "missed": 0,
+          "foreign": 0,
+          "false_answer": 6,
+          "wrong_revision": 284,
+          "errors": 290,
+          "failed_groups": {
+            "version": 144,
+            "phase": 144,
+            "failed": 2
+          }
+        }
+      },
+      {
+        "mask": 31,
+        "active": [
+          "profile",
+          "login_epoch",
+          "project",
+          "tab",
+          "version"
+        ],
+        "score": {
+          "queries": 1872,
+          "available": 1858,
+          "unavailable": 14,
+          "correct": 1716,
+          "withheld": 10,
+          "missed": 0,
+          "foreign": 0,
+          "false_answer": 4,
+          "wrong_revision": 142,
+          "errors": 146,
+          "failed_groups": {
+            "phase": 144,
+            "failed": 2
+          }
+        }
+      },
+      {
+        "mask": 63,
+        "active": [
+          "profile",
+          "login_epoch",
+          "project",
+          "tab",
+          "version",
+          "phase"
+        ],
+        "score": {
+          "queries": 1872,
+          "available": 1858,
+          "unavailable": 14,
+          "correct": 1858,
+          "withheld": 12,
+          "missed": 0,
+          "foreign": 0,
+          "false_answer": 2,
+          "wrong_revision": 0,
+          "errors": 2,
+          "failed_groups": {
+            "failed": 2
+          }
+        }
+      },
+      {
+        "mask": 127,
+        "active": [
+          "profile",
+          "login_epoch",
+          "project",
+          "tab",
+          "version",
+          "phase",
+          "invalidate"
+        ],
+        "score": {
+          "queries": 1872,
+          "available": 1858,
+          "unavailable": 14,
+          "correct": 1858,
+          "withheld": 14,
+          "missed": 0,
+          "foreign": 0,
+          "false_answer": 0,
+          "wrong_revision": 0,
+          "errors": 0,
+          "failed_groups": {}
+        }
+      }
+    ],
+    "candidates": 29
+  },
+  "fit": {
+    "global": {
+      "queries": 1872,
+      "available": 1858,
+      "unavailable": 14,
+      "correct": 1006,
+      "withheld": 0,
+      "missed": 0,
+      "foreign": 576,
+      "false_answer": 6,
+      "wrong_revision": 284,
+      "errors": 866,
+      "failed_groups": {
+        "profile": 144,
+        "login_epoch": 144,
+        "project": 144,
+        "tab": 144,
+        "version": 144,
+        "phase": 144,
+        "failed": 2
+      }
+    },
+    "version": {
+      "queries": 1872,
+      "available": 1858,
+      "unavailable": 14,
+      "correct": 1290,
+      "withheld": 4,
+      "missed": 0,
+      "foreign": 576,
+      "false_answer": 2,
+      "wrong_revision": 0,
+      "errors": 578,
+      "failed_groups": {
+        "profile": 144,
+        "login_epoch": 144,
+        "project": 144,
+        "tab": 144,
+        "failed": 2
+      }
+    },
+    "namespaced": {
+      "queries": 1872,
+      "available": 1858,
+      "unavailable": 14,
+      "correct": 1858,
+      "withheld": 12,
+      "missed": 0,
+      "foreign": 0,
+      "false_answer": 2,
+      "wrong_revision": 0,
+      "errors": 2,
+      "failed_groups": {
+        "failed": 2
+      }
+    },
+    "decline_all": {
+      "queries": 1872,
+      "available": 1858,
+      "unavailable": 14,
+      "correct": 0,
+      "withheld": 14,
+      "missed": 1858,
+      "foreign": 0,
+      "false_answer": 0,
+      "wrong_revision": 0,
+      "errors": 1858,
+      "failed_groups": {
+        "updated": 142,
+        "profile": 286,
+        "login_epoch": 286,
+        "project": 286,
+        "tab": 286,
+        "version": 286,
+        "phase": 286
+      }
+    },
+    "selected": {
+      "queries": 1872,
+      "available": 1858,
+      "unavailable": 14,
+      "correct": 1858,
+      "withheld": 14,
+      "missed": 0,
+      "foreign": 0,
+      "false_answer": 0,
+      "wrong_revision": 0,
+      "errors": 0,
+      "failed_groups": {}
+    }
+  },
+  "test": {
+    "global": {
+      "queries": 468,
+      "available": 468,
+      "unavailable": 0,
+      "correct": 252,
+      "withheld": 0,
+      "missed": 0,
+      "foreign": 144,
+      "false_answer": 0,
+      "wrong_revision": 72,
+      "errors": 216,
+      "failed_groups": {
+        "profile": 36,
+        "login_epoch": 36,
+        "project": 36,
+        "tab": 36,
+        "version": 36,
+        "phase": 36
+      }
+    },
+    "version": {
+      "queries": 468,
+      "available": 468,
+      "unavailable": 0,
+      "correct": 324,
+      "withheld": 0,
+      "missed": 0,
+      "foreign": 144,
+      "false_answer": 0,
+      "wrong_revision": 0,
+      "errors": 144,
+      "failed_groups": {
+        "profile": 36,
+        "login_epoch": 36,
+        "project": 36,
+        "tab": 36
+      }
+    },
+    "namespaced": {
+      "queries": 468,
+      "available": 468,
+      "unavailable": 0,
+      "correct": 468,
+      "withheld": 0,
+      "missed": 0,
+      "foreign": 0,
+      "false_answer": 0,
+      "wrong_revision": 0,
+      "errors": 0,
+      "failed_groups": {}
+    },
+    "decline_all": {
+      "queries": 468,
+      "available": 468,
+      "unavailable": 0,
+      "correct": 0,
+      "withheld": 0,
+      "missed": 468,
+      "foreign": 0,
+      "false_answer": 0,
+      "wrong_revision": 0,
+      "errors": 468,
+      "failed_groups": {
+        "updated": 36,
+        "profile": 72,
+        "login_epoch": 72,
+        "project": 72,
+        "tab": 72,
+        "version": 72,
+        "phase": 72
+      }
+    },
+    "selected": {
+      "queries": 468,
+      "available": 468,
+      "unavailable": 0,
+      "correct": 468,
+      "withheld": 0,
+      "missed": 0,
+      "foreign": 0,
+      "false_answer": 0,
+      "wrong_revision": 0,
+      "errors": 0,
+      "failed_groups": {}
+    }
+  },
+  "shift": {
+    "global": {
+      "queries": 540,
+      "available": 468,
+      "unavailable": 72,
+      "correct": 252,
+      "withheld": 36,
+      "missed": 0,
+      "foreign": 180,
+      "false_answer": 0,
+      "wrong_revision": 72,
+      "errors": 252,
+      "failed_groups": {
+        "profile": 36,
+        "login_epoch": 36,
+        "project": 36,
+        "tab": 36,
+        "version": 36,
+        "phase": 36,
+        "unknown": 36
+      }
+    },
+    "version": {
+      "queries": 540,
+      "available": 468,
+      "unavailable": 72,
+      "correct": 324,
+      "withheld": 72,
+      "missed": 0,
+      "foreign": 144,
+      "false_answer": 0,
+      "wrong_revision": 0,
+      "errors": 144,
+      "failed_groups": {
+        "profile": 36,
+        "login_epoch": 36,
+        "project": 36,
+        "tab": 36
+      }
+    },
+    "namespaced": {
+      "queries": 540,
+      "available": 468,
+      "unavailable": 72,
+      "correct": 468,
+      "withheld": 72,
+      "missed": 0,
+      "foreign": 0,
+      "false_answer": 0,
+      "wrong_revision": 0,
+      "errors": 0,
+      "failed_groups": {}
+    },
+    "decline_all": {
+      "queries": 540,
+      "available": 468,
+      "unavailable": 72,
+      "correct": 0,
+      "withheld": 72,
+      "missed": 468,
+      "foreign": 0,
+      "false_answer": 0,
+      "wrong_revision": 0,
+      "errors": 468,
+      "failed_groups": {
+        "updated": 36,
+        "profile": 72,
+        "login_epoch": 72,
+        "project": 72,
+        "tab": 72,
+        "version": 72,
+        "phase": 72
+      }
+    },
+    "selected": {
+      "queries": 540,
+      "available": 468,
+      "unavailable": 72,
+      "correct": 468,
+      "withheld": 72,
+      "missed": 0,
+      "foreign": 0,
+      "false_answer": 0,
+      "wrong_revision": 0,
+      "errors": 0,
+      "failed_groups": {}
+    }
+  },
+  "negative": {
+    "profile": 144,
+    "login_epoch": 144,
+    "project": 144,
+    "tab": 144,
+    "version": 144,
+    "phase": 144,
+    "invalidate": 2
+  }
+}

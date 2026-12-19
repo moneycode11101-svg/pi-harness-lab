@@ -1,0 +1,283 @@
+{
+  "mock": {
+    "network": 0,
+    "distinctSessions": 12,
+    "firstDeveloper": 24,
+    "fullPrefixUnchanged": 12,
+    "toolAppends": 4,
+    "rootDeclarations": 0,
+    "implementation": "pinned SDK prepareResponsesPrompt with simulated replies"
+  },
+  "paid": {
+    "source": "9f433849dc11a218cd7b89b6ca1004fc2cf8a85b3713ab368e0f4aaeefb1a25f",
+    "previousItemIdentityAvailable": false,
+    "sessionKeyRecorded": false
+  },
+  "notes": "Mock compares serialized input items only. Paid columns are counters and change flags. No endpoint inference.",
+  "rows": [
+    {
+      "task": 0,
+      "arm": 0,
+      "paid": [
+        {
+          "input": 819,
+          "cache": 0,
+          "schemaChanged": null,
+          "systemSetChanged": null
+        }
+      ],
+      "mockDeclarationGroups": [
+        1
+      ]
+    },
+    {
+      "task": 0,
+      "arm": 1,
+      "paid": [
+        {
+          "input": 840,
+          "cache": 0,
+          "schemaChanged": null,
+          "systemSetChanged": null
+        }
+      ],
+      "mockDeclarationGroups": [
+        1
+      ]
+    },
+    {
+      "task": 0,
+      "arm": 2,
+      "paid": [
+        {
+          "input": 665,
+          "cache": 0,
+          "schemaChanged": null,
+          "systemSetChanged": null
+        }
+      ],
+      "mockDeclarationGroups": [
+        1
+      ]
+    },
+    {
+      "task": 0,
+      "arm": 3,
+      "paid": [
+        {
+          "input": 686,
+          "cache": 0,
+          "schemaChanged": null,
+          "systemSetChanged": null
+        }
+      ],
+      "mockDeclarationGroups": [
+        1
+      ]
+    },
+    {
+      "task": 1,
+      "arm": 1,
+      "paid": [
+        {
+          "input": 868,
+          "cache": 0,
+          "schemaChanged": null,
+          "systemSetChanged": null
+        },
+        {
+          "input": 994,
+          "cache": 0,
+          "schemaChanged": false,
+          "systemSetChanged": false
+        }
+      ],
+      "mockDeclarationGroups": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": 1,
+      "arm": 3,
+      "paid": [
+        {
+          "input": 714,
+          "cache": 0,
+          "schemaChanged": null,
+          "systemSetChanged": null
+        },
+        {
+          "input": 1102,
+          "cache": 0,
+          "schemaChanged": true,
+          "systemSetChanged": true
+        },
+        {
+          "input": 1228,
+          "cache": 1099,
+          "schemaChanged": false,
+          "systemSetChanged": false
+        }
+      ],
+      "mockDeclarationGroups": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "task": 1,
+      "arm": 0,
+      "paid": [
+        {
+          "input": 847,
+          "cache": 0,
+          "schemaChanged": null,
+          "systemSetChanged": null
+        },
+        {
+          "input": 973,
+          "cache": 0,
+          "schemaChanged": false,
+          "systemSetChanged": false
+        }
+      ],
+      "mockDeclarationGroups": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": 1,
+      "arm": 2,
+      "paid": [
+        {
+          "input": 693,
+          "cache": 0,
+          "schemaChanged": null,
+          "systemSetChanged": null
+        },
+        {
+          "input": 1081,
+          "cache": 0,
+          "schemaChanged": true,
+          "systemSetChanged": true
+        },
+        {
+          "input": 1207,
+          "cache": 1078,
+          "schemaChanged": false,
+          "systemSetChanged": false
+        }
+      ],
+      "mockDeclarationGroups": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "task": 2,
+      "arm": 2,
+      "paid": [
+        {
+          "input": 670,
+          "cache": 0,
+          "schemaChanged": null,
+          "systemSetChanged": null
+        },
+        {
+          "input": 1058,
+          "cache": 0,
+          "schemaChanged": true,
+          "systemSetChanged": true
+        },
+        {
+          "input": 1133,
+          "cache": 1055,
+          "schemaChanged": false,
+          "systemSetChanged": false
+        }
+      ],
+      "mockDeclarationGroups": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "task": 2,
+      "arm": 0,
+      "paid": [
+        {
+          "input": 824,
+          "cache": 0,
+          "schemaChanged": null,
+          "systemSetChanged": null
+        },
+        {
+          "input": 899,
+          "cache": 0,
+          "schemaChanged": false,
+          "systemSetChanged": false
+        }
+      ],
+      "mockDeclarationGroups": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": 2,
+      "arm": 3,
+      "paid": [
+        {
+          "input": 691,
+          "cache": 0,
+          "schemaChanged": null,
+          "systemSetChanged": null
+        },
+        {
+          "input": 1079,
+          "cache": 0,
+          "schemaChanged": true,
+          "systemSetChanged": true
+        },
+        {
+          "input": 1154,
+          "cache": 1076,
+          "schemaChanged": false,
+          "systemSetChanged": false
+        }
+      ],
+      "mockDeclarationGroups": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "task": 2,
+      "arm": 1,
+      "paid": [
+        {
+          "input": 845,
+          "cache": 0,
+          "schemaChanged": null,
+          "systemSetChanged": null
+        },
+        {
+          "input": 920,
+          "cache": 0,
+          "schemaChanged": false,
+          "systemSetChanged": false
+        }
+      ],
+      "mockDeclarationGroups": [
+        1,
+        1
+      ]
+    }
+  ]
+}

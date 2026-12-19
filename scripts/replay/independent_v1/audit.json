@@ -1,0 +1,231 @@
+{
+  "elapsed_ms": {
+    "gpu": 7.118615999843314,
+    "kernel": 5.656576156616211,
+    "serial": 54.391507999980604,
+    "speedup": 7.6407419646147225
+  },
+  "policy": [
+    5,
+    30000,
+    0,
+    0,
+    7,
+    6,
+    0,
+    12,
+    371
+  ],
+  "result_sha256": "aee99d050a47e60384372714d300d9ebdda298f3541cbb3b96c72fa01992a8e8",
+  "source_peaks": {
+    "agency": 10109,
+    "book": 10331,
+    "both": 11325,
+    "cli": 20589,
+    "lazy": 11102,
+    "path": 10484,
+    "pi": 10960,
+    "tiny": 10574,
+    "tools": 10758
+  },
+  "summary": {
+    "extreme": {
+      "eligible_ref_slots": 31968,
+      "first_excluded_kinds": {
+        "delta": 4,
+        "lookup": 6,
+        "state": 1,
+        "state+lookup": 5
+      },
+      "first_fold_block": [
+        10,
+        26.5,
+        35
+      ],
+      "first_on_any_fold": 14,
+      "first_on_first_fold": 12,
+      "first_recall_turn": [
+        110,
+        280.0,
+        2600
+      ],
+      "missed_blocks": 9431,
+      "missed_blocks_later_than_fold": 8690,
+      "missed_both_same_ref": 0,
+      "missed_by_kind": {
+        "delta": 1652,
+        "lookup": 7594,
+        "state": 7556
+      },
+      "missed_refs": 16802,
+      "missed_worlds": 16,
+      "n": 16,
+      "raw_matches": 192,
+      "total_folds": 824,
+      "turns": 10000
+    },
+    "fit": {
+      "eligible_ref_slots": 31968,
+      "first_excluded_kinds": {},
+      "first_fold_block": [
+        10,
+        27.0,
+        35
+      ],
+      "first_on_any_fold": 0,
+      "first_on_first_fold": 0,
+      "first_recall_turn": null,
+      "missed_blocks": 0,
+      "missed_blocks_later_than_fold": 0,
+      "missed_both_same_ref": 0,
+      "missed_by_kind": {},
+      "missed_refs": 0,
+      "missed_worlds": 0,
+      "n": 16,
+      "raw_matches": 192,
+      "total_folds": 813,
+      "turns": 10000
+    },
+    "shift": {
+      "eligible_ref_slots": 63936,
+      "first_excluded_kinds": {
+        "delta": 7,
+        "delta+lookup": 3,
+        "log": 1,
+        "lookup": 10,
+        "state": 6,
+        "state+lookup": 4,
+        "state+state": 1
+      },
+      "first_fold_block": [
+        10,
+        18.0,
+        35
+      ],
+      "first_on_any_fold": 17,
+      "first_on_first_fold": 17,
+      "first_recall_turn": [
+        110,
+        195.0,
+        390
+      ],
+      "missed_blocks": 13703,
+      "missed_blocks_later_than_fold": 12626,
+      "missed_both_same_ref": 1,
+      "missed_by_kind": {
+        "delta": 1420,
+        "log": 817,
+        "lookup": 6826,
+        "state": 6769
+      },
+      "missed_refs": 15832,
+      "missed_worlds": 32,
+      "n": 32,
+      "raw_matches": 384,
+      "total_folds": 1848,
+      "turns": 10000
+    },
+    "short": {
+      "eligible_ref_slots": 6336,
+      "first_excluded_kinds": {
+        "lookup": 13,
+        "state+lookup": 19
+      },
+      "first_fold_block": [
+        10,
+        26.0,
+        35
+      ],
+      "first_on_any_fold": 32,
+      "first_on_first_fold": 32,
+      "first_recall_turn": [
+        110,
+        270.0,
+        360
+      ],
+      "missed_blocks": 218,
+      "missed_blocks_later_than_fold": 66,
+      "missed_both_same_ref": 0,
+      "missed_by_kind": {
+        "lookup": 152,
+        "state": 145
+      },
+      "missed_refs": 297,
+      "missed_worlds": 32,
+      "n": 32,
+      "raw_matches": 384,
+      "total_folds": 152,
+      "turns": 1000
+    },
+    "short_shift": {
+      "eligible_ref_slots": 6336,
+      "first_excluded_kinds": {
+        "delta": 6,
+        "log+lookup": 1,
+        "lookup": 12,
+        "lookup+lookup": 1,
+        "state": 8,
+        "state+lookup": 4
+      },
+      "first_fold_block": [
+        10,
+        18.0,
+        35
+      ],
+      "first_on_any_fold": 17,
+      "first_on_first_fold": 17,
+      "first_recall_turn": [
+        110,
+        200.0,
+        380
+      ],
+      "missed_blocks": 812,
+      "missed_blocks_later_than_fold": 720,
+      "missed_both_same_ref": 1,
+      "missed_by_kind": {
+        "delta": 102,
+        "log": 41,
+        "lookup": 392,
+        "state": 393
+      },
+      "missed_refs": 928,
+      "missed_worlds": 32,
+      "n": 32,
+      "raw_matches": 384,
+      "total_folds": 176,
+      "turns": 1000
+    },
+    "test": {
+      "eligible_ref_slots": 63936,
+      "first_excluded_kinds": {
+        "lookup": 18,
+        "state+lookup": 14
+      },
+      "first_fold_block": [
+        10,
+        26.0,
+        35
+      ],
+      "first_on_any_fold": 32,
+      "first_on_first_fold": 32,
+      "first_recall_turn": [
+        110,
+        270.0,
+        360
+      ],
+      "missed_blocks": 2588,
+      "missed_blocks_later_than_fold": 856,
+      "missed_both_same_ref": 0,
+      "missed_by_kind": {
+        "lookup": 1732,
+        "state": 1761
+      },
+      "missed_refs": 3493,
+      "missed_worlds": 32,
+      "n": 32,
+      "raw_matches": 384,
+      "total_folds": 1732,
+      "turns": 10000
+    }
+  }
+}
