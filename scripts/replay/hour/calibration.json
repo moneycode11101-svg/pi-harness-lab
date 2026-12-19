@@ -1,0 +1,234 @@
+{
+  "cli_paced_one_job": {
+    "interval_ms": 7200,
+    "turns": 1,
+    "requests": 9,
+    "tail_reminders": 9
+  },
+  "model": "gpt-6.3-astra",
+  "effort": "persistent",
+  "calls_are": [
+    "uncached_input",
+    "cached_input",
+    "output"
+  ],
+  "live": {
+    "base": [
+      {
+        "task": "sensor",
+        "answer": "8",
+        "tools": [],
+        "ms": 7307,
+        "calls": [
+          [
+            1417,
+            0,
+            32
+          ]
+        ]
+      },
+      {
+        "task": "latest",
+        "answer": "19|L6,L8,L9",
+        "tools": [
+          "read"
+        ],
+        "ms": 8161,
+        "calls": [
+          [
+            170,
+            1369,
+            26
+          ],
+          [
+            219,
+            1491,
+            37
+          ]
+        ]
+      },
+      {
+        "task": "replay",
+        "answer": "AD|17",
+        "tools": [],
+        "ms": 4059,
+        "calls": [
+          [
+            132,
+            1662,
+            35
+          ]
+        ]
+      }
+    ],
+    "v2": [
+      {
+        "task": "sensor",
+        "answer": "8",
+        "tools": [],
+        "ms": 6029,
+        "calls": [
+          [
+            1273,
+            0,
+            34
+          ]
+        ]
+      },
+      {
+        "task": "latest",
+        "answer": "19|L6,L8,L9",
+        "tools": [
+          "read"
+        ],
+        "ms": 7803,
+        "calls": [
+          [
+            172,
+            1225,
+            26
+          ],
+          [
+            219,
+            1349,
+            37
+          ]
+        ]
+      },
+      {
+        "task": "replay",
+        "answer": "AD|17",
+        "tools": [],
+        "ms": 9529,
+        "calls": [
+          [
+            132,
+            1520,
+            37
+          ]
+        ]
+      }
+    ],
+    "cli": [
+      {
+        "task": "sensor",
+        "answer": "8",
+        "tools": [],
+        "ms": 3506,
+        "calls": [
+          [
+            10386,
+            0,
+            44
+          ]
+        ]
+      },
+      {
+        "task": "latest",
+        "answer": "19|L6,L8,L9",
+        "tools": [
+          "cat"
+        ],
+        "ms": 8467,
+        "calls": [
+          [
+            354,
+            10351,
+            149
+          ],
+          [
+            374,
+            10670,
+            69
+          ]
+        ]
+      },
+      {
+        "task": "replay",
+        "answer": "AD|17",
+        "tools": [],
+        "ms": 2540,
+        "calls": [
+          [
+            336,
+            11009,
+            42
+          ]
+        ]
+      }
+    ]
+  },
+  "spent": {
+    "fresh": 15184,
+    "cache": 40646,
+    "out": 568,
+    "net": 15752,
+    "gross": 56398,
+    "unknown": 0,
+    "calls": 12
+  },
+  "mock_structure": {
+    "base-mixed": {
+      "user_turns": 500,
+      "calls": 652,
+      "tools": 152,
+      "lost_items_per_followup": 1,
+      "matching_transitions": 651
+    },
+    "base-single": {
+      "user_turns": 1,
+      "calls": 500,
+      "tools": 499,
+      "lost_items_per_followup": 1,
+      "matching_transitions": 499
+    },
+    "base-low": {
+      "user_turns": 20,
+      "calls": 28,
+      "tools": 8,
+      "lost_items_per_followup": 0,
+      "matching_transitions": 27
+    },
+    "v2-mixed": {
+      "user_turns": 500,
+      "calls": 652,
+      "tools": 152,
+      "lost_items_per_followup": 1,
+      "matching_transitions": 651
+    },
+    "v2-single": {
+      "user_turns": 1,
+      "calls": 500,
+      "tools": 499,
+      "lost_items_per_followup": 1,
+      "matching_transitions": 499
+    },
+    "v2-low": {
+      "user_turns": 20,
+      "calls": 28,
+      "tools": 8,
+      "lost_items_per_followup": 0,
+      "matching_transitions": 27
+    },
+    "cli-mixed": {
+      "user_turns": 500,
+      "calls": 651,
+      "tools": 151,
+      "lost_items_per_followup": 0,
+      "matching_transitions": 650
+    },
+    "cli-single": {
+      "user_turns": 1,
+      "calls": 500,
+      "tools": 499,
+      "lost_items_per_followup": 0,
+      "matching_transitions": 499
+    }
+  },
+  "cli_paced_local": {
+    "interval_ms": 7200,
+    "turns": 13,
+    "requests": 18,
+    "tail_reminders": 13
+  }
+}

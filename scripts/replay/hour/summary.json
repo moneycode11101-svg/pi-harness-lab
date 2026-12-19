@@ -1,0 +1,2824 @@
+{
+  "metadata": {
+    "virtual_seconds": 3600,
+    "units": 500,
+    "interval_seconds": 7.2,
+    "fixed_quality": null,
+    "subscription_calls_during_replay": 0,
+    "paired_seeds": 512,
+    "workload_percentiles": [
+      5,
+      50,
+      95
+    ],
+    "nominal_window": "400/360",
+    "meters": "net=uncached+output, gross=net+cached"
+  },
+  "measured_pilot": {
+    "fresh": 15184,
+    "cache": 40646,
+    "out": 568,
+    "net": 15752,
+    "gross": 56398,
+    "unknown": 0,
+    "calls": 12
+  },
+  "calibrated": {
+    "cli": {
+      "gap": 35,
+      "add_user": 185,
+      "add_tool": 32,
+      "start": 10440,
+      "net": 11754,
+      "output_offset": 39
+    },
+    "base": {
+      "gap": 48,
+      "add_user": 0,
+      "add_tool": 0,
+      "start": 1471,
+      "net": 2068,
+      "output_offset": 27
+    },
+    "v2": {
+      "gap": 48,
+      "add_user": 0,
+      "add_tool": 0,
+      "start": 1327,
+      "net": 1930,
+      "output_offset": 29
+    }
+  },
+  "backtest": {
+    "cli": {
+      "actual100": {
+        "net": 15369,
+        "gross": 2141091,
+        "calls": 131,
+        "tools": 31,
+        "hit_pct": 99.413961,
+        "input_now": 20589,
+        "folds": 0
+      },
+      "actual_last50": {
+        "net": 5821,
+        "gross": 1203263,
+        "calls": 65,
+        "tools": 15,
+        "hit_pct": 99.633564
+      },
+      "predicted_last50": {
+        "net": 5755,
+        "gross": 1202897,
+        "calls": 65,
+        "tools": 15,
+        "hit_pct": 99.636043
+      },
+      "net_error_pct": -1.133826,
+      "hit_error_pp": 0.002479
+    },
+    "base": {
+      "actual100": {
+        "net": 13351,
+        "gross": 907193,
+        "calls": 132,
+        "tools": 32,
+        "hit_pct": 98.745795,
+        "input_now": 10960,
+        "folds": 0
+      },
+      "actual_last50": {
+        "net": 5179,
+        "gross": 583762,
+        "calls": 65,
+        "tools": 15,
+        "hit_pct": 99.280683
+      },
+      "predicted_last50": {
+        "net": 5119,
+        "gross": 583613,
+        "calls": 65,
+        "tools": 15,
+        "hit_pct": 99.284833
+      },
+      "net_error_pct": -1.158525,
+      "hit_error_pp": 0.00415
+    }
+  },
+  "repeated": {
+    "main": {
+      "cli": {
+        "measured_output_pattern": {
+          "fresh": 199362,
+          "cache": 63670655,
+          "output": 17367,
+          "net": 216729,
+          "gross": 63887384,
+          "input_now": 175317,
+          "peak": 175317,
+          "calls": 688,
+          "tools": 125,
+          "folds": 0,
+          "hit_pct": 99.687863,
+          "first": 10391,
+          "later": 206338,
+          "later_hit_pct": 99.704076
+        },
+        "same_pi_outputs": {
+          "fresh": 199362,
+          "cache": 63670655,
+          "output": 17367,
+          "net": 216729,
+          "gross": 63887384,
+          "input_now": 175317,
+          "peak": 175317,
+          "calls": 688,
+          "tools": 125,
+          "folds": 0,
+          "hit_pct": 99.687863,
+          "first": 10391,
+          "later": 206338,
+          "later_hit_pct": 99.704076
+        },
+        "first_cumulative_99": 138,
+        "checkpoints": {
+          "1": {
+            "net": 10391,
+            "gross": 10391,
+            "hit_pct": 0.0,
+            "calls": 1,
+            "tools": 0,
+            "input_now": 10386,
+            "folds": 0
+          },
+          "2": {
+            "net": 11194,
+            "gross": 42917,
+            "hit_pct": 74.08454,
+            "calls": 4,
+            "tools": 1,
+            "input_now": 10992,
+            "folds": 0
+          },
+          "8": {
+            "net": 13421,
+            "gross": 127139,
+            "hit_pct": 89.639842,
+            "calls": 11,
+            "tools": 2,
+            "input_now": 12793,
+            "folds": 0
+          },
+          "10": {
+            "net": 14499,
+            "gross": 180624,
+            "hit_pct": 92.164173,
+            "calls": 15,
+            "tools": 3,
+            "input_now": 13634,
+            "folds": 0
+          },
+          "20": {
+            "net": 18429,
+            "gross": 380744,
+            "hit_pct": 95.331753,
+            "calls": 28,
+            "tools": 5,
+            "input_now": 16797,
+            "folds": 0
+          },
+          "50": {
+            "net": 31024,
+            "gross": 1305089,
+            "hit_pct": 97.755048,
+            "calls": 70,
+            "tools": 13,
+            "input_now": 26844,
+            "folds": 0
+          },
+          "100": {
+            "net": 51479,
+            "gross": 3699684,
+            "hit_pct": 98.70105,
+            "calls": 138,
+            "tools": 25,
+            "input_now": 43217,
+            "folds": 0
+          },
+          "200": {
+            "net": 92741,
+            "gross": 11897075,
+            "hit_pct": 99.278468,
+            "calls": 275,
+            "tools": 50,
+            "input_now": 76201,
+            "folds": 0
+          },
+          "250": {
+            "net": 113649,
+            "gross": 17825664,
+            "hit_pct": 99.411044,
+            "calls": 345,
+            "tools": 63,
+            "input_now": 92894,
+            "folds": 0
+          },
+          "300": {
+            "net": 134104,
+            "gross": 24711659,
+            "hit_pct": 99.499268,
+            "calls": 413,
+            "tools": 75,
+            "input_now": 109267,
+            "folds": 0
+          },
+          "400": {
+            "net": 175366,
+            "gross": 41957900,
+            "hit_pct": 99.615044,
+            "calls": 550,
+            "tools": 100,
+            "input_now": 142251,
+            "folds": 0
+          },
+          "500": {
+            "net": 216729,
+            "gross": 63887384,
+            "hit_pct": 99.687863,
+            "calls": 688,
+            "tools": 125,
+            "input_now": 175317,
+            "folds": 0
+          }
+        }
+      },
+      "base": {
+        "measured_output_pattern": {
+          "fresh": 89198,
+          "cache": 18876420,
+          "output": 11715,
+          "net": 100913,
+          "gross": 18977333,
+          "input_now": 59246,
+          "peak": 59246,
+          "calls": 625,
+          "tools": 125,
+          "folds": 0,
+          "hit_pct": 99.529686,
+          "first": 1422,
+          "later": 99491,
+          "later_hit_pct": 99.537123
+        },
+        "same_pi_outputs": {
+          "fresh": 89198,
+          "cache": 18876420,
+          "output": 11715,
+          "net": 100913,
+          "gross": 18977333,
+          "input_now": 59246,
+          "peak": 59246,
+          "calls": 625,
+          "tools": 125,
+          "folds": 0,
+          "hit_pct": 99.529686,
+          "first": 1422,
+          "later": 99491,
+          "later_hit_pct": 99.537123
+        },
+        "first_cumulative_99": 227,
+        "checkpoints": {
+          "1": {
+            "net": 1422,
+            "gross": 1422,
+            "hit_pct": 0.0,
+            "calls": 1,
+            "tools": 0,
+            "input_now": 1417,
+            "folds": 0
+          },
+          "2": {
+            "net": 1822,
+            "gross": 4655,
+            "hit_pct": 61.426713,
+            "calls": 3,
+            "tools": 1,
+            "input_now": 1683,
+            "folds": 0
+          },
+          "8": {
+            "net": 2913,
+            "gross": 18893,
+            "hit_pct": 85.431703,
+            "calls": 10,
+            "tools": 2,
+            "input_now": 2293,
+            "folds": 0
+          },
+          "10": {
+            "net": 3416,
+            "gross": 26326,
+            "hit_pct": 87.794597,
+            "calls": 13,
+            "tools": 3,
+            "input_now": 2609,
+            "folds": 0
+          },
+          "20": {
+            "net": 5273,
+            "gross": 64553,
+            "hit_pct": 92.454537,
+            "calls": 25,
+            "tools": 5,
+            "input_now": 3686,
+            "folds": 0
+          },
+          "50": {
+            "net": 11386,
+            "gross": 273581,
+            "hit_pct": 96.250138,
+            "calls": 63,
+            "tools": 13,
+            "input_now": 7239,
+            "folds": 0
+          },
+          "100": {
+            "net": 21213,
+            "gross": 901683,
+            "hit_pct": 97.898747,
+            "calls": 125,
+            "tools": 25,
+            "input_now": 12946,
+            "folds": 0
+          },
+          "200": {
+            "net": 41169,
+            "gross": 3250325,
+            "hit_pct": 98.876364,
+            "calls": 250,
+            "tools": 50,
+            "input_now": 24517,
+            "folds": 0
+          },
+          "250": {
+            "net": 51236,
+            "gross": 4982356,
+            "hit_pct": 99.088413,
+            "calls": 313,
+            "tools": 63,
+            "input_now": 30389,
+            "folds": 0
+          },
+          "300": {
+            "net": 61063,
+            "gross": 7045758,
+            "hit_pct": 99.232136,
+            "calls": 375,
+            "tools": 75,
+            "input_now": 36096,
+            "folds": 0
+          },
+          "400": {
+            "net": 81019,
+            "gross": 12288150,
+            "hit_pct": 99.416724,
+            "calls": 500,
+            "tools": 100,
+            "input_now": 47667,
+            "folds": 0
+          },
+          "500": {
+            "net": 100913,
+            "gross": 18977333,
+            "hit_pct": 99.529686,
+            "calls": 625,
+            "tools": 125,
+            "input_now": 59246,
+            "folds": 0
+          }
+        }
+      },
+      "v2": {
+        "measured_output_pattern": {
+          "fresh": 88868,
+          "cache": 18728904,
+          "output": 11529,
+          "net": 100397,
+          "gross": 18829301,
+          "input_now": 58916,
+          "peak": 58916,
+          "calls": 625,
+          "tools": 125,
+          "folds": 0,
+          "hit_pct": 99.527744,
+          "first": 1278,
+          "later": 99119,
+          "later_hit_pct": 99.534478
+        },
+        "same_pi_outputs": {
+          "fresh": 89054,
+          "cache": 18786564,
+          "output": 11715,
+          "net": 100769,
+          "gross": 18887333,
+          "input_now": 59102,
+          "peak": 59102,
+          "calls": 625,
+          "tools": 125,
+          "folds": 0,
+          "hit_pct": 99.528206,
+          "first": 1278,
+          "later": 99491,
+          "later_hit_pct": 99.534919
+        },
+        "first_cumulative_99": 229,
+        "checkpoints": {
+          "1": {
+            "net": 1278,
+            "gross": 1278,
+            "hit_pct": 0.0,
+            "calls": 1,
+            "tools": 0,
+            "input_now": 1273,
+            "folds": 0
+          },
+          "2": {
+            "net": 1678,
+            "gross": 4223,
+            "hit_pct": 60.885167,
+            "calls": 3,
+            "tools": 1,
+            "input_now": 1539,
+            "folds": 0
+          },
+          "8": {
+            "net": 2763,
+            "gross": 17447,
+            "hit_pct": 85.065462,
+            "calls": 10,
+            "tools": 2,
+            "input_now": 2146,
+            "folds": 0
+          },
+          "10": {
+            "net": 3266,
+            "gross": 24439,
+            "hit_pct": 87.451985,
+            "calls": 13,
+            "tools": 3,
+            "input_now": 2462,
+            "folds": 0
+          },
+          "20": {
+            "net": 5117,
+            "gross": 60881,
+            "hit_pct": 92.245087,
+            "calls": 25,
+            "tools": 5,
+            "input_now": 3536,
+            "folds": 0
+          },
+          "50": {
+            "net": 11206,
+            "gross": 263969,
+            "hit_pct": 96.17489,
+            "calls": 63,
+            "tools": 13,
+            "input_now": 7077,
+            "folds": 0
+          },
+          "100": {
+            "net": 20997,
+            "gross": 881451,
+            "hit_pct": 97.870951,
+            "calls": 125,
+            "tools": 25,
+            "input_now": 12766,
+            "folds": 0
+          },
+          "200": {
+            "net": 40875,
+            "gross": 3205175,
+            "hit_pct": 98.867382,
+            "calls": 250,
+            "tools": 50,
+            "input_now": 24298,
+            "folds": 0
+          },
+          "250": {
+            "net": 50906,
+            "gross": 4922869,
+            "hit_pct": 99.082222,
+            "calls": 313,
+            "tools": 63,
+            "input_now": 30152,
+            "folds": 0
+          },
+          "300": {
+            "net": 60697,
+            "gross": 6971001,
+            "hit_pct": 99.227567,
+            "calls": 375,
+            "tools": 75,
+            "input_now": 35841,
+            "folds": 0
+          },
+          "400": {
+            "net": 80575,
+            "gross": 12179100,
+            "hit_pct": 99.41392,
+            "calls": 500,
+            "tools": 100,
+            "input_now": 47373,
+            "folds": 0
+          },
+          "500": {
+            "net": 100397,
+            "gross": 18829301,
+            "hit_pct": 99.527744,
+            "calls": 625,
+            "tools": 125,
+            "input_now": 58916,
+            "folds": 0
+          }
+        }
+      }
+    },
+    "search": {
+      "base": {
+        "measured_output_pattern": {
+          "fresh": 65738,
+          "cache": 11746334,
+          "output": 8519,
+          "net": 74257,
+          "gross": 11820591,
+          "input_now": 29738,
+          "peak": 29738,
+          "calls": 751,
+          "tools": 251,
+          "folds": 0,
+          "hit_pct": 99.443468,
+          "first": 1394,
+          "later": 72863,
+          "later_hit_pct": 99.455163
+        },
+        "same_pi_outputs": {
+          "fresh": 65738,
+          "cache": 11746334,
+          "output": 8519,
+          "net": 74257,
+          "gross": 11820591,
+          "input_now": 29738,
+          "peak": 29738,
+          "calls": 751,
+          "tools": 251,
+          "folds": 0,
+          "hit_pct": 99.443468,
+          "first": 1394,
+          "later": 72863,
+          "later_hit_pct": 99.455163
+        },
+        "first_cumulative_99": 259,
+        "checkpoints": {
+          "1": {
+            "net": 1394,
+            "gross": 1394,
+            "hit_pct": 0.0,
+            "calls": 1,
+            "tools": 0,
+            "input_now": 1389,
+            "folds": 0
+          },
+          "2": {
+            "net": 2047,
+            "gross": 6537,
+            "hit_pct": 69.247378,
+            "calls": 4,
+            "tools": 2,
+            "input_now": 1850,
+            "folds": 0
+          },
+          "8": {
+            "net": 2917,
+            "gross": 24891,
+            "hit_pct": 88.834088,
+            "calls": 13,
+            "tools": 5,
+            "input_now": 2186,
+            "folds": 0
+          },
+          "10": {
+            "net": 3207,
+            "gross": 31681,
+            "hit_pct": 90.416614,
+            "calls": 16,
+            "tools": 6,
+            "input_now": 2298,
+            "folds": 0
+          },
+          "20": {
+            "net": 4657,
+            "gross": 70671,
+            "hit_pct": 93.887245,
+            "calls": 31,
+            "tools": 11,
+            "input_now": 2858,
+            "folds": 0
+          },
+          "50": {
+            "net": 9007,
+            "gross": 238041,
+            "hit_pct": 96.568735,
+            "calls": 76,
+            "tools": 26,
+            "input_now": 4538,
+            "folds": 0
+          },
+          "100": {
+            "net": 16257,
+            "gross": 684991,
+            "hit_pct": 97.872297,
+            "calls": 151,
+            "tools": 51,
+            "input_now": 7338,
+            "folds": 0
+          },
+          "200": {
+            "net": 30757,
+            "gross": 2208891,
+            "hit_pct": 98.760447,
+            "calls": 301,
+            "tools": 101,
+            "input_now": 12938,
+            "folds": 0
+          },
+          "250": {
+            "net": 38007,
+            "gross": 3285841,
+            "hit_pct": 98.971895,
+            "calls": 376,
+            "tools": 126,
+            "input_now": 15738,
+            "folds": 0
+          },
+          "300": {
+            "net": 45257,
+            "gross": 4572791,
+            "hit_pct": 99.121259,
+            "calls": 451,
+            "tools": 151,
+            "input_now": 18538,
+            "folds": 0
+          },
+          "400": {
+            "net": 59757,
+            "gross": 7776691,
+            "hit_pct": 99.318676,
+            "calls": 601,
+            "tools": 201,
+            "input_now": 24138,
+            "folds": 0
+          },
+          "500": {
+            "net": 74257,
+            "gross": 11820591,
+            "hit_pct": 99.443468,
+            "calls": 751,
+            "tools": 251,
+            "input_now": 29738,
+            "folds": 0
+          }
+        }
+      },
+      "v2": {
+        "measured_output_pattern": {
+          "fresh": 65180,
+          "cache": 11363320,
+          "output": 8500,
+          "net": 73680,
+          "gross": 11437000,
+          "input_now": 29228,
+          "peak": 29228,
+          "calls": 750,
+          "tools": 250,
+          "folds": 0,
+          "hit_pct": 99.429671,
+          "first": 1251,
+          "later": 72429,
+          "later_hit_pct": 99.440513
+        },
+        "same_pi_outputs": {
+          "fresh": 65180,
+          "cache": 11363320,
+          "output": 8500,
+          "net": 73680,
+          "gross": 11437000,
+          "input_now": 29228,
+          "peak": 29228,
+          "calls": 750,
+          "tools": 250,
+          "folds": 0,
+          "hit_pct": 99.429671,
+          "first": 1251,
+          "later": 72429,
+          "later_hit_pct": 99.440513
+        },
+        "first_cumulative_99": 272,
+        "checkpoints": {
+          "1": {
+            "net": 1251,
+            "gross": 1251,
+            "hit_pct": 0.0,
+            "calls": 1,
+            "tools": 0,
+            "input_now": 1246,
+            "folds": 0
+          },
+          "2": {
+            "net": 1470,
+            "gross": 3916,
+            "hit_pct": 63.008758,
+            "calls": 3,
+            "tools": 1,
+            "input_now": 1340,
+            "folds": 0
+          },
+          "8": {
+            "net": 2340,
+            "gross": 17680,
+            "hit_pct": 87.437301,
+            "calls": 12,
+            "tools": 4,
+            "input_now": 1676,
+            "folds": 0
+          },
+          "10": {
+            "net": 2630,
+            "gross": 22940,
+            "hit_pct": 89.196311,
+            "calls": 15,
+            "tools": 5,
+            "input_now": 1788,
+            "folds": 0
+          },
+          "20": {
+            "net": 4080,
+            "gross": 54280,
+            "hit_pct": 93.06637,
+            "calls": 30,
+            "tools": 10,
+            "input_now": 2348,
+            "folds": 0
+          },
+          "50": {
+            "net": 8430,
+            "gross": 198700,
+            "hit_pct": 96.168815,
+            "calls": 75,
+            "tools": 25,
+            "input_now": 4028,
+            "folds": 0
+          },
+          "100": {
+            "net": 15680,
+            "gross": 607400,
+            "hit_pct": 97.691927,
+            "calls": 150,
+            "tools": 50,
+            "input_now": 6828,
+            "folds": 0
+          },
+          "200": {
+            "net": 30180,
+            "gross": 2054800,
+            "hit_pct": 98.69455,
+            "calls": 300,
+            "tools": 100,
+            "input_now": 12428,
+            "folds": 0
+          },
+          "250": {
+            "net": 37430,
+            "gross": 3093500,
+            "hit_pct": 98.925953,
+            "calls": 375,
+            "tools": 125,
+            "input_now": 15228,
+            "folds": 0
+          },
+          "300": {
+            "net": 44680,
+            "gross": 4342200,
+            "hit_pct": 99.087409,
+            "calls": 450,
+            "tools": 150,
+            "input_now": 18028,
+            "folds": 0
+          },
+          "400": {
+            "net": 59180,
+            "gross": 7469600,
+            "hit_pct": 99.298119,
+            "calls": 600,
+            "tools": 200,
+            "input_now": 23628,
+            "folds": 0
+          },
+          "500": {
+            "net": 73680,
+            "gross": 11437000,
+            "hit_pct": 99.429671,
+            "calls": 750,
+            "tools": 250,
+            "input_now": 29228,
+            "folds": 0
+          }
+        }
+      }
+    }
+  },
+  "simulated": {
+    "mixed": {
+      "cli": {
+        "estimate": {
+          "fresh": 175395,
+          "cache": 53171630,
+          "output": 14071,
+          "net": 189466,
+          "gross": 53361096,
+          "input_now": 152645,
+          "peak": 152645,
+          "calls": 651,
+          "tools": 151,
+          "folds": 0,
+          "hit_pct": 99.671219,
+          "first": 10449,
+          "later": 179017,
+          "later_hit_pct": 99.690728
+        },
+        "first_cumulative_99": 141,
+        "checkpoints": {
+          "1": {
+            "net": 10449,
+            "gross": 10449,
+            "hit_pct": 0.0,
+            "calls": 1,
+            "tools": 0,
+            "input_now": 10440,
+            "folds": 0
+          },
+          "2": {
+            "net": 11432,
+            "gross": 32465,
+            "hit_pct": 64.914663,
+            "calls": 3,
+            "tools": 1,
+            "input_now": 11298,
+            "folds": 0
+          },
+          "8": {
+            "net": 14760,
+            "gross": 148472,
+            "hit_pct": 90.234981,
+            "calls": 12,
+            "tools": 4,
+            "input_now": 14085,
+            "folds": 0
+          },
+          "10": {
+            "net": 15333,
+            "gross": 177398,
+            "hit_pct": 91.515614,
+            "calls": 14,
+            "tools": 4,
+            "input_now": 14570,
+            "folds": 0
+          },
+          "20": {
+            "net": 18801,
+            "gross": 385922,
+            "hit_pct": 95.270731,
+            "calls": 27,
+            "tools": 7,
+            "input_now": 17314,
+            "folds": 0
+          },
+          "50": {
+            "net": 29336,
+            "gross": 1227133,
+            "hit_pct": 97.722548,
+            "calls": 66,
+            "tools": 16,
+            "input_now": 25640,
+            "folds": 0
+          },
+          "100": {
+            "net": 46967,
+            "gross": 3351856,
+            "hit_pct": 98.68233,
+            "calls": 131,
+            "tools": 31,
+            "input_now": 39579,
+            "folds": 0
+          },
+          "200": {
+            "net": 82568,
+            "gross": 10341721,
+            "hit_pct": 99.255705,
+            "calls": 261,
+            "tools": 61,
+            "input_now": 67831,
+            "folds": 0
+          },
+          "250": {
+            "net": 100311,
+            "gross": 15214502,
+            "hit_pct": 99.386578,
+            "calls": 326,
+            "tools": 76,
+            "input_now": 81911,
+            "folds": 0
+          },
+          "300": {
+            "net": 118193,
+            "gross": 21006472,
+            "hit_pct": 99.477322,
+            "calls": 391,
+            "tools": 91,
+            "input_now": 96102,
+            "folds": 0
+          },
+          "400": {
+            "net": 153829,
+            "gross": 35346098,
+            "hit_pct": 99.596512,
+            "calls": 521,
+            "tools": 121,
+            "input_now": 124372,
+            "folds": 0
+          },
+          "500": {
+            "net": 189466,
+            "gross": 53361096,
+            "hit_pct": 99.671219,
+            "calls": 651,
+            "tools": 151,
+            "input_now": 152645,
+            "folds": 0
+          }
+        },
+        "sensitivity": {
+          "one_mid": {
+            "net": 271342,
+            "gross": 53361096,
+            "hit_pct": 99.517741,
+            "calls": 651,
+            "tools": 151,
+            "input_now": 152645,
+            "folds": 0
+          },
+          "one_late": {
+            "net": 327885,
+            "gross": 53361096,
+            "hit_pct": 99.41175,
+            "calls": 651,
+            "tools": 151,
+            "input_now": 152645,
+            "folds": 0
+          },
+          "every_100": {
+            "net": 517210,
+            "gross": 53361096,
+            "hit_pct": 99.056856,
+            "calls": 651,
+            "tools": 151,
+            "input_now": 152645,
+            "folds": 0
+          },
+          "272/240": {
+            "net": 189466,
+            "gross": 53361096,
+            "hit_pct": 99.671219,
+            "calls": 651,
+            "tools": 151,
+            "input_now": 152645,
+            "folds": 0,
+            "fold_at": []
+          },
+          "272/255616": {
+            "net": 189466,
+            "gross": 53361096,
+            "hit_pct": 99.671219,
+            "calls": 651,
+            "tools": 151,
+            "input_now": 152645,
+            "folds": 0,
+            "fold_at": []
+          },
+          "400/360": {
+            "net": 189466,
+            "gross": 53361096,
+            "hit_pct": 99.671219,
+            "calls": 651,
+            "tools": 151,
+            "input_now": 152645,
+            "folds": 0,
+            "fold_at": []
+          },
+          "plus_30_visible": {
+            "net": 219436,
+            "gross": 58236216,
+            "hit_pct": 99.672953,
+            "calls": 651,
+            "tools": 151,
+            "input_now": 167615,
+            "folds": 0
+          },
+          "pilot_output_sensitivity": {
+            "net": 228427,
+            "gross": 59698752,
+            "hit_pct": 99.673418,
+            "calls": 651,
+            "tools": 151,
+            "input_now": 172106,
+            "folds": 0
+          },
+          "gap_3_if_reusable": {
+            "net": 168666,
+            "gross": 53361096,
+            "hit_pct": 99.710209,
+            "calls": 651,
+            "tools": 151,
+            "input_now": 152645,
+            "folds": 0
+          }
+        }
+      },
+      "base": {
+        "estimate": {
+          "fresh": 75962,
+          "cache": 15382318,
+          "output": 9776,
+          "net": 85738,
+          "gross": 15468056,
+          "input_now": 44714,
+          "peak": 44714,
+          "calls": 652,
+          "tools": 152,
+          "folds": 0,
+          "hit_pct": 99.5086,
+          "first": 1480,
+          "later": 84258,
+          "later_hit_pct": 99.51807
+        },
+        "first_cumulative_99": 223,
+        "checkpoints": {
+          "1": {
+            "net": 1480,
+            "gross": 1480,
+            "hit_pct": 0.0,
+            "calls": 1,
+            "tools": 0,
+            "input_now": 1471,
+            "folds": 0
+          },
+          "2": {
+            "net": 2230,
+            "gross": 5114,
+            "hit_pct": 56.939783,
+            "calls": 3,
+            "tools": 1,
+            "input_now": 2085,
+            "folds": 0
+          },
+          "8": {
+            "net": 4749,
+            "gross": 36232,
+            "hit_pct": 87.440633,
+            "calls": 13,
+            "tools": 5,
+            "input_now": 3946,
+            "folds": 0
+          },
+          "10": {
+            "net": 4978,
+            "gross": 44325,
+            "hit_pct": 89.262704,
+            "calls": 15,
+            "tools": 5,
+            "input_now": 4061,
+            "folds": 0
+          },
+          "20": {
+            "net": 6548,
+            "gross": 102558,
+            "hit_pct": 94.010399,
+            "calls": 28,
+            "tools": 8,
+            "input_now": 4821,
+            "folds": 0
+          },
+          "50": {
+            "net": 11358,
+            "gross": 337903,
+            "hit_pct": 96.928689,
+            "calls": 67,
+            "tools": 17,
+            "input_now": 7179,
+            "folds": 0
+          },
+          "100": {
+            "net": 19462,
+            "gross": 935705,
+            "hit_pct": 98.129606,
+            "calls": 132,
+            "tools": 32,
+            "input_now": 11176,
+            "folds": 0
+          },
+          "200": {
+            "net": 36015,
+            "gross": 2933359,
+            "hit_pct": 98.904972,
+            "calls": 262,
+            "tools": 62,
+            "input_now": 19550,
+            "folds": 0
+          },
+          "250": {
+            "net": 44227,
+            "gross": 4340827,
+            "hit_pct": 99.092814,
+            "calls": 327,
+            "tools": 77,
+            "input_now": 23687,
+            "folds": 0
+          },
+          "300": {
+            "net": 52593,
+            "gross": 6021282,
+            "hit_pct": 99.22346,
+            "calls": 392,
+            "tools": 92,
+            "input_now": 27944,
+            "folds": 0
+          },
+          "400": {
+            "net": 69144,
+            "gross": 10199384,
+            "hit_pct": 99.398296,
+            "calls": 522,
+            "tools": 122,
+            "input_now": 36315,
+            "folds": 0
+          },
+          "500": {
+            "net": 85738,
+            "gross": 15468056,
+            "hit_pct": 99.5086,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 44714,
+            "folds": 0
+          }
+        },
+        "sensitivity": {
+          "one_mid": {
+            "net": 109377,
+            "gross": 15468056,
+            "hit_pct": 99.355679,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 44714,
+            "folds": 0
+          },
+          "one_late": {
+            "net": 126155,
+            "gross": 15468056,
+            "hit_pct": 99.247141,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 44714,
+            "folds": 0
+          },
+          "every_100": {
+            "net": 180531,
+            "gross": 15468056,
+            "hit_pct": 98.895382,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 44714,
+            "folds": 0
+          },
+          "272/240": {
+            "net": 85738,
+            "gross": 15468056,
+            "hit_pct": 99.5086,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 44714,
+            "folds": 0,
+            "fold_at": []
+          },
+          "272/255616": {
+            "net": 85738,
+            "gross": 15468056,
+            "hit_pct": 99.5086,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 44714,
+            "folds": 0,
+            "fold_at": []
+          },
+          "400/360": {
+            "net": 85738,
+            "gross": 15468056,
+            "hit_pct": 99.5086,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 44714,
+            "folds": 0,
+            "fold_at": []
+          },
+          "plus_30_visible": {
+            "net": 115708,
+            "gross": 20343326,
+            "hit_pct": 99.552468,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 59684,
+            "folds": 0
+          },
+          "pilot_output_sensitivity": {
+            "net": 112711,
+            "gross": 19855799,
+            "hit_pct": 99.549049,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 58187,
+            "folds": 0
+          },
+          "gap_3_if_reusable": {
+            "net": 56443,
+            "gross": 15468056,
+            "hit_pct": 99.69811,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 44714,
+            "folds": 0
+          }
+        }
+      },
+      "v2": {
+        "estimate": {
+          "fresh": 75818,
+          "cache": 15288574,
+          "output": 9776,
+          "net": 85594,
+          "gross": 15374168,
+          "input_now": 44570,
+          "peak": 44570,
+          "calls": 652,
+          "tools": 152,
+          "folds": 0,
+          "hit_pct": 99.506534,
+          "first": 1336,
+          "later": 84258,
+          "later_hit_pct": 99.515129
+        },
+        "first_cumulative_99": 225,
+        "checkpoints": {
+          "1": {
+            "net": 1336,
+            "gross": 1336,
+            "hit_pct": 0.0,
+            "calls": 1,
+            "tools": 0,
+            "input_now": 1327,
+            "folds": 0
+          },
+          "2": {
+            "net": 2086,
+            "gross": 4682,
+            "hit_pct": 56.032808,
+            "calls": 3,
+            "tools": 1,
+            "input_now": 1941,
+            "folds": 0
+          },
+          "8": {
+            "net": 4605,
+            "gross": 34360,
+            "hit_pct": 87.173703,
+            "calls": 13,
+            "tools": 5,
+            "input_now": 3802,
+            "folds": 0
+          },
+          "10": {
+            "net": 4834,
+            "gross": 42165,
+            "hit_pct": 89.052958,
+            "calls": 15,
+            "tools": 5,
+            "input_now": 3917,
+            "folds": 0
+          },
+          "20": {
+            "net": 6404,
+            "gross": 98526,
+            "hit_pct": 93.911005,
+            "calls": 28,
+            "tools": 8,
+            "input_now": 4677,
+            "folds": 0
+          },
+          "50": {
+            "net": 11214,
+            "gross": 328255,
+            "hit_pct": 96.882143,
+            "calls": 67,
+            "tools": 17,
+            "input_now": 7035,
+            "folds": 0
+          },
+          "100": {
+            "net": 19318,
+            "gross": 916697,
+            "hit_pct": 98.106481,
+            "calls": 132,
+            "tools": 32,
+            "input_now": 11032,
+            "folds": 0
+          },
+          "200": {
+            "net": 35871,
+            "gross": 2895631,
+            "hit_pct": 98.895665,
+            "calls": 262,
+            "tools": 62,
+            "input_now": 19406,
+            "folds": 0
+          },
+          "250": {
+            "net": 44083,
+            "gross": 4293739,
+            "hit_pct": 99.086211,
+            "calls": 327,
+            "tools": 77,
+            "input_now": 23543,
+            "folds": 0
+          },
+          "300": {
+            "net": 52449,
+            "gross": 5964834,
+            "hit_pct": 99.21852,
+            "calls": 392,
+            "tools": 92,
+            "input_now": 27800,
+            "folds": 0
+          },
+          "400": {
+            "net": 69000,
+            "gross": 10124216,
+            "hit_pct": 99.395249,
+            "calls": 522,
+            "tools": 122,
+            "input_now": 36171,
+            "folds": 0
+          },
+          "500": {
+            "net": 85594,
+            "gross": 15374168,
+            "hit_pct": 99.506534,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 44570,
+            "folds": 0
+          }
+        },
+        "sensitivity": {
+          "one_mid": {
+            "net": 109089,
+            "gross": 15374168,
+            "hit_pct": 99.353616,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 44570,
+            "folds": 0
+          },
+          "one_late": {
+            "net": 125867,
+            "gross": 15374168,
+            "hit_pct": 99.244415,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 44570,
+            "folds": 0
+          },
+          "every_100": {
+            "net": 179811,
+            "gross": 15374168,
+            "hit_pct": 98.893318,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 44570,
+            "folds": 0
+          },
+          "272/240": {
+            "net": 85594,
+            "gross": 15374168,
+            "hit_pct": 99.506534,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 44570,
+            "folds": 0,
+            "fold_at": []
+          },
+          "272/255616": {
+            "net": 85594,
+            "gross": 15374168,
+            "hit_pct": 99.506534,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 44570,
+            "folds": 0,
+            "fold_at": []
+          },
+          "400/360": {
+            "net": 85594,
+            "gross": 15374168,
+            "hit_pct": 99.506534,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 44570,
+            "folds": 0,
+            "fold_at": []
+          },
+          "plus_30_visible": {
+            "net": 115564,
+            "gross": 20249438,
+            "hit_pct": 99.551103,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 59540,
+            "folds": 0
+          },
+          "pilot_output_sensitivity": {
+            "net": 114565,
+            "gross": 20086929,
+            "hit_pct": 99.549965,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 59041,
+            "folds": 0
+          },
+          "gap_3_if_reusable": {
+            "net": 56299,
+            "gross": 15374168,
+            "hit_pct": 99.697202,
+            "calls": 652,
+            "tools": 152,
+            "input_now": 44570,
+            "folds": 0
+          }
+        }
+      }
+    },
+    "one_job": {
+      "cli": {
+        "estimate": {
+          "fresh": 129202,
+          "cache": 30415048,
+          "output": 13011,
+          "net": 142213,
+          "gross": 30557261,
+          "input_now": 111737,
+          "peak": 111737,
+          "calls": 500,
+          "tools": 499,
+          "folds": 0,
+          "hit_pct": 99.577001,
+          "first": 10466,
+          "later": 131747,
+          "later_hit_pct": 99.611048
+        },
+        "first_cumulative_99": 187,
+        "checkpoints": {
+          "1": {
+            "net": 10466,
+            "gross": 10466,
+            "hit_pct": 0.0,
+            "calls": 1,
+            "tools": 1,
+            "input_now": 10440,
+            "folds": 0
+          },
+          "2": {
+            "net": 10730,
+            "gross": 21135,
+            "hit_pct": 49.352559,
+            "calls": 2,
+            "tools": 2,
+            "input_now": 10643,
+            "folds": 0
+          },
+          "8": {
+            "net": 12314,
+            "gross": 89412,
+            "hit_pct": 86.42886,
+            "calls": 8,
+            "tools": 8,
+            "input_now": 11861,
+            "folds": 0
+          },
+          "10": {
+            "net": 12842,
+            "gross": 113795,
+            "hit_pct": 88.917955,
+            "calls": 10,
+            "tools": 10,
+            "input_now": 12267,
+            "folds": 0
+          },
+          "20": {
+            "net": 15482,
+            "gross": 247890,
+            "hit_pct": 93.951571,
+            "calls": 20,
+            "tools": 20,
+            "input_now": 14297,
+            "folds": 0
+          },
+          "50": {
+            "net": 23402,
+            "gross": 771975,
+            "hit_pct": 97.132124,
+            "calls": 50,
+            "tools": 50,
+            "input_now": 20387,
+            "folds": 0
+          },
+          "100": {
+            "net": 36602,
+            "gross": 2051450,
+            "hit_pct": 98.340435,
+            "calls": 100,
+            "tools": 100,
+            "input_now": 30537,
+            "folds": 0
+          },
+          "200": {
+            "net": 63002,
+            "gross": 6132900,
+            "hit_pct": 99.05671,
+            "calls": 200,
+            "tools": 200,
+            "input_now": 50837,
+            "folds": 0
+          },
+          "250": {
+            "net": 76202,
+            "gross": 8934875,
+            "hit_pct": 99.21932,
+            "calls": 250,
+            "tools": 250,
+            "input_now": 60987,
+            "folds": 0
+          },
+          "300": {
+            "net": 89402,
+            "gross": 12244350,
+            "hit_pct": 99.333129,
+            "calls": 300,
+            "tools": 300,
+            "input_now": 71137,
+            "folds": 0
+          },
+          "400": {
+            "net": 115802,
+            "gross": 20385800,
+            "hit_pct": 99.4827,
+            "calls": 400,
+            "tools": 400,
+            "input_now": 91437,
+            "folds": 0
+          },
+          "500": {
+            "net": 142213,
+            "gross": 30557261,
+            "hit_pct": 99.577001,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 111737,
+            "folds": 0
+          }
+        },
+        "sensitivity": {
+          "one_mid": {
+            "net": 203165,
+            "gross": 30557261,
+            "hit_pct": 99.377447,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 111737,
+            "folds": 0
+          },
+          "one_late": {
+            "net": 243765,
+            "gross": 30557261,
+            "hit_pct": 99.244526,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 111737,
+            "folds": 0
+          },
+          "every_100": {
+            "net": 386021,
+            "gross": 30557261,
+            "hit_pct": 98.778788,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 111737,
+            "folds": 0
+          },
+          "272/240": {
+            "net": 142213,
+            "gross": 30557261,
+            "hit_pct": 99.577001,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 111737,
+            "folds": 0,
+            "fold_at": []
+          },
+          "272/255616": {
+            "net": 142213,
+            "gross": 30557261,
+            "hit_pct": 99.577001,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 111737,
+            "folds": 0,
+            "fold_at": []
+          },
+          "400/360": {
+            "net": 142213,
+            "gross": 30557261,
+            "hit_pct": 99.577001,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 111737,
+            "folds": 0,
+            "fold_at": []
+          },
+          "plus_30_visible": {
+            "net": 172153,
+            "gross": 34314731,
+            "hit_pct": 99.579511,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 126707,
+            "folds": 0
+          },
+          "gap_3_if_reusable": {
+            "net": 126245,
+            "gross": 30557261,
+            "hit_pct": 99.629279,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 111737,
+            "folds": 0
+          }
+        }
+      },
+      "base": {
+        "estimate": {
+          "fresh": 110752,
+          "cache": 21956998,
+          "output": 13011,
+          "net": 123763,
+          "gross": 22080761,
+          "input_now": 86800,
+          "peak": 86800,
+          "calls": 500,
+          "tools": 499,
+          "folds": 0,
+          "hit_pct": 99.498127,
+          "first": 1497,
+          "later": 122266,
+          "later_hit_pct": 99.50476
+        },
+        "first_cumulative_99": 246,
+        "checkpoints": {
+          "1": {
+            "net": 1497,
+            "gross": 1497,
+            "hit_pct": 0.0,
+            "calls": 1,
+            "tools": 1,
+            "input_now": 1471,
+            "folds": 0
+          },
+          "2": {
+            "net": 1742,
+            "gross": 3165,
+            "hit_pct": 45.711532,
+            "calls": 2,
+            "tools": 2,
+            "input_now": 1642,
+            "folds": 0
+          },
+          "8": {
+            "net": 3212,
+            "gross": 16764,
+            "hit_pct": 81.855521,
+            "calls": 8,
+            "tools": 8,
+            "input_now": 2668,
+            "folds": 0
+          },
+          "10": {
+            "net": 3702,
+            "gross": 22665,
+            "hit_pct": 84.637358,
+            "calls": 10,
+            "tools": 10,
+            "input_now": 3010,
+            "folds": 0
+          },
+          "20": {
+            "net": 6152,
+            "gross": 62430,
+            "hit_pct": 90.902924,
+            "calls": 20,
+            "tools": 20,
+            "input_now": 4720,
+            "folds": 0
+          },
+          "50": {
+            "net": 13502,
+            "gross": 284325,
+            "hit_pct": 95.68872,
+            "calls": 50,
+            "tools": 50,
+            "input_now": 9850,
+            "folds": 0
+          },
+          "100": {
+            "net": 25752,
+            "gross": 996150,
+            "hit_pct": 97.66977,
+            "calls": 100,
+            "tools": 100,
+            "input_now": 18400,
+            "folds": 0
+          },
+          "200": {
+            "net": 50252,
+            "gross": 3702300,
+            "hit_pct": 98.781423,
+            "calls": 200,
+            "tools": 200,
+            "input_now": 35500,
+            "folds": 0
+          },
+          "250": {
+            "net": 62502,
+            "gross": 5696625,
+            "hit_pct": 99.015804,
+            "calls": 250,
+            "tools": 250,
+            "input_now": 44050,
+            "folds": 0
+          },
+          "300": {
+            "net": 74752,
+            "gross": 8118450,
+            "hit_pct": 99.174517,
+            "calls": 300,
+            "tools": 300,
+            "input_now": 52600,
+            "folds": 0
+          },
+          "400": {
+            "net": 99252,
+            "gross": 14244600,
+            "hit_pct": 99.375785,
+            "calls": 400,
+            "tools": 400,
+            "input_now": 69700,
+            "folds": 0
+          },
+          "500": {
+            "net": 123763,
+            "gross": 22080761,
+            "hit_pct": 99.498127,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 86800,
+            "folds": 0
+          }
+        },
+        "sensitivity": {
+          "one_mid": {
+            "net": 167765,
+            "gross": 22080761,
+            "hit_pct": 99.298732,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 86800,
+            "folds": 0
+          },
+          "one_late": {
+            "net": 201965,
+            "gross": 22080761,
+            "hit_pct": 99.143755,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 86800,
+            "folds": 0
+          },
+          "every_100": {
+            "net": 299771,
+            "gross": 22080761,
+            "hit_pct": 98.700547,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 86800,
+            "folds": 0
+          },
+          "272/240": {
+            "net": 123763,
+            "gross": 22080761,
+            "hit_pct": 99.498127,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 86800,
+            "folds": 0,
+            "fold_at": []
+          },
+          "272/255616": {
+            "net": 123763,
+            "gross": 22080761,
+            "hit_pct": 99.498127,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 86800,
+            "folds": 0,
+            "fold_at": []
+          },
+          "400/360": {
+            "net": 123763,
+            "gross": 22080761,
+            "hit_pct": 99.498127,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 86800,
+            "folds": 0,
+            "fold_at": []
+          },
+          "plus_30_visible": {
+            "net": 153703,
+            "gross": 25838231,
+            "hit_pct": 99.512899,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 101770,
+            "folds": 0
+          },
+          "gap_3_if_reusable": {
+            "net": 101308,
+            "gross": 22080761,
+            "hit_pct": 99.599882,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 86800,
+            "folds": 0
+          }
+        }
+      },
+      "v2": {
+        "estimate": {
+          "fresh": 110608,
+          "cache": 21885142,
+          "output": 13011,
+          "net": 123619,
+          "gross": 22008761,
+          "input_now": 86656,
+          "peak": 86656,
+          "calls": 500,
+          "tools": 499,
+          "folds": 0,
+          "hit_pct": 99.497139,
+          "first": 1353,
+          "later": 122266,
+          "later_hit_pct": 99.503142
+        },
+        "first_cumulative_99": 247,
+        "checkpoints": {
+          "1": {
+            "net": 1353,
+            "gross": 1353,
+            "hit_pct": 0.0,
+            "calls": 1,
+            "tools": 1,
+            "input_now": 1327,
+            "folds": 0
+          },
+          "2": {
+            "net": 1598,
+            "gross": 2877,
+            "hit_pct": 45.274336,
+            "calls": 2,
+            "tools": 2,
+            "input_now": 1498,
+            "folds": 0
+          },
+          "8": {
+            "net": 3068,
+            "gross": 15612,
+            "hit_pct": 81.433394,
+            "calls": 8,
+            "tools": 8,
+            "input_now": 2524,
+            "folds": 0
+          },
+          "10": {
+            "net": 3558,
+            "gross": 21225,
+            "hit_pct": 84.26902,
+            "calls": 10,
+            "tools": 10,
+            "input_now": 2866,
+            "folds": 0
+          },
+          "20": {
+            "net": 6008,
+            "gross": 59550,
+            "hit_pct": 90.703032,
+            "calls": 20,
+            "tools": 20,
+            "input_now": 4576,
+            "folds": 0
+          },
+          "50": {
+            "net": 13358,
+            "gross": 277125,
+            "hit_pct": 95.628388,
+            "calls": 50,
+            "tools": 50,
+            "input_now": 9706,
+            "folds": 0
+          },
+          "100": {
+            "net": 25608,
+            "gross": 981750,
+            "hit_pct": 97.650207,
+            "calls": 100,
+            "tools": 100,
+            "input_now": 18256,
+            "folds": 0
+          },
+          "200": {
+            "net": 50108,
+            "gross": 3673500,
+            "hit_pct": 98.775782,
+            "calls": 200,
+            "tools": 200,
+            "input_now": 35356,
+            "folds": 0
+          },
+          "250": {
+            "net": 62358,
+            "gross": 5660625,
+            "hit_pct": 99.012084,
+            "calls": 250,
+            "tools": 250,
+            "input_now": 43906,
+            "folds": 0
+          },
+          "300": {
+            "net": 74608,
+            "gross": 8075250,
+            "hit_pct": 99.171882,
+            "calls": 300,
+            "tools": 300,
+            "input_now": 52456,
+            "folds": 0
+          },
+          "400": {
+            "net": 99108,
+            "gross": 14187000,
+            "hit_pct": 99.374265,
+            "calls": 400,
+            "tools": 400,
+            "input_now": 69556,
+            "folds": 0
+          },
+          "500": {
+            "net": 123619,
+            "gross": 22008761,
+            "hit_pct": 99.497139,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 86656,
+            "folds": 0
+          }
+        },
+        "sensitivity": {
+          "one_mid": {
+            "net": 167477,
+            "gross": 22008761,
+            "hit_pct": 99.297746,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 86656,
+            "folds": 0
+          },
+          "one_late": {
+            "net": 201677,
+            "gross": 22008761,
+            "hit_pct": 99.142262,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 86656,
+            "folds": 0
+          },
+          "every_100": {
+            "net": 299051,
+            "gross": 22008761,
+            "hit_pct": 98.699567,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 86656,
+            "folds": 0
+          },
+          "272/240": {
+            "net": 123619,
+            "gross": 22008761,
+            "hit_pct": 99.497139,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 86656,
+            "folds": 0,
+            "fold_at": []
+          },
+          "272/255616": {
+            "net": 123619,
+            "gross": 22008761,
+            "hit_pct": 99.497139,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 86656,
+            "folds": 0,
+            "fold_at": []
+          },
+          "400/360": {
+            "net": 123619,
+            "gross": 22008761,
+            "hit_pct": 99.497139,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 86656,
+            "folds": 0,
+            "fold_at": []
+          },
+          "plus_30_visible": {
+            "net": 153559,
+            "gross": 25766231,
+            "hit_pct": 99.512096,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 101626,
+            "folds": 0
+          },
+          "gap_3_if_reusable": {
+            "net": 101164,
+            "gross": 22008761,
+            "hit_pct": 99.599227,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 86656,
+            "folds": 0
+          }
+        }
+      }
+    },
+    "heavy": {
+      "cli": {
+        "estimate": {
+          "fresh": 293996,
+          "cache": 71417629,
+          "output": 92737,
+          "net": 386733,
+          "gross": 71804362,
+          "input_now": 276531,
+          "peak": 276531,
+          "calls": 500,
+          "tools": 499,
+          "folds": 0,
+          "hit_pct": 99.59003,
+          "first": 10858,
+          "later": 375875,
+          "later_hit_pct": 99.604531
+        },
+        "first_cumulative_99": 196,
+        "checkpoints": {
+          "1": {
+            "net": 10858,
+            "gross": 10858,
+            "hit_pct": 0.0,
+            "calls": 1,
+            "tools": 1,
+            "input_now": 10440,
+            "folds": 0
+          },
+          "2": {
+            "net": 11705,
+            "gross": 22110,
+            "hit_pct": 48.646501,
+            "calls": 2,
+            "tools": 2,
+            "input_now": 10949,
+            "folds": 0
+          },
+          "8": {
+            "net": 13598,
+            "gross": 93154,
+            "hit_pct": 86.451361,
+            "calls": 8,
+            "tools": 8,
+            "input_now": 12223,
+            "folds": 0
+          },
+          "10": {
+            "net": 14601,
+            "gross": 118702,
+            "hit_pct": 88.655448,
+            "calls": 10,
+            "tools": 10,
+            "input_now": 13006,
+            "folds": 0
+          },
+          "20": {
+            "net": 23333,
+            "gross": 290575,
+            "hit_pct": 92.943394,
+            "calls": 20,
+            "tools": 20,
+            "input_now": 19625,
+            "folds": 0
+          },
+          "50": {
+            "net": 46552,
+            "gross": 1158263,
+            "hit_pct": 96.749099,
+            "calls": 50,
+            "tools": 50,
+            "input_now": 35640,
+            "folds": 0
+          },
+          "100": {
+            "net": 85458,
+            "gross": 3650018,
+            "hit_pct": 98.13693,
+            "calls": 100,
+            "tools": 100,
+            "input_now": 64206,
+            "folds": 0
+          },
+          "200": {
+            "net": 160745,
+            "gross": 12668085,
+            "hit_pct": 99.023144,
+            "calls": 200,
+            "tools": 200,
+            "input_now": 116419,
+            "folds": 0
+          },
+          "250": {
+            "net": 198751,
+            "gross": 19184791,
+            "hit_pct": 99.207035,
+            "calls": 250,
+            "tools": 250,
+            "input_now": 143041,
+            "folds": 0
+          },
+          "300": {
+            "net": 235568,
+            "gross": 27020548,
+            "hit_pct": 99.331403,
+            "calls": 300,
+            "tools": 300,
+            "input_now": 169824,
+            "folds": 0
+          },
+          "400": {
+            "net": 311904,
+            "gross": 46744289,
+            "hit_pct": 99.491612,
+            "calls": 400,
+            "tools": 400,
+            "input_now": 223298,
+            "folds": 0
+          },
+          "500": {
+            "net": 386733,
+            "gross": 71804362,
+            "hit_pct": 99.59003,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 276531,
+            "folds": 0
+          }
+        },
+        "sensitivity": {
+          "one_mid": {
+            "net": 529739,
+            "gross": 71804362,
+            "hit_pct": 99.390612,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 276531,
+            "folds": 0
+          },
+          "one_late": {
+            "net": 638114,
+            "gross": 71804362,
+            "hit_pct": 99.239486,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 276531,
+            "folds": 0
+          },
+          "every_100": {
+            "net": 960340,
+            "gross": 71804362,
+            "hit_pct": 98.79015,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 276531,
+            "folds": 0
+          },
+          "272/240": {
+            "net": 407529,
+            "gross": 56899510,
+            "hit_pct": 99.445855,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 57342,
+            "folds": 1,
+            "fold_at": [
+              433
+            ]
+          },
+          "272/255616": {
+            "net": 409005,
+            "gross": 62693143,
+            "hit_pct": 99.494783,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 42910,
+            "folds": 1,
+            "fold_at": [
+              462
+            ]
+          },
+          "400/360": {
+            "net": 386733,
+            "gross": 71804362,
+            "hit_pct": 99.59003,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 276531,
+            "folds": 0,
+            "fold_at": []
+          },
+          "plus_30_visible": {
+            "net": 416673,
+            "gross": 75561832,
+            "hit_pct": 99.590525,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 291501,
+            "folds": 0
+          },
+          "gap_3_if_reusable": {
+            "net": 370765,
+            "gross": 71804362,
+            "hit_pct": 99.612297,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 276531,
+            "folds": 0
+          }
+        }
+      },
+      "base": {
+        "estimate": {
+          "fresh": 275546,
+          "cache": 62959579,
+          "output": 92737,
+          "net": 368283,
+          "gross": 63327862,
+          "input_now": 251594,
+          "peak": 251594,
+          "calls": 500,
+          "tools": 499,
+          "folds": 0,
+          "hit_pct": 99.564252,
+          "first": 1889,
+          "later": 366394,
+          "later_hit_pct": 99.566568
+        },
+        "first_cumulative_99": 215,
+        "checkpoints": {
+          "1": {
+            "net": 1889,
+            "gross": 1889,
+            "hit_pct": 0.0,
+            "calls": 1,
+            "tools": 1,
+            "input_now": 1471,
+            "folds": 0
+          },
+          "2": {
+            "net": 2717,
+            "gross": 4140,
+            "hit_pct": 41.620357,
+            "calls": 2,
+            "tools": 2,
+            "input_now": 1948,
+            "folds": 0
+          },
+          "8": {
+            "net": 4496,
+            "gross": 20506,
+            "hit_pct": 82.627993,
+            "calls": 8,
+            "tools": 8,
+            "input_now": 3030,
+            "folds": 0
+          },
+          "10": {
+            "net": 5461,
+            "gross": 27572,
+            "hit_pct": 84.097824,
+            "calls": 10,
+            "tools": 10,
+            "input_now": 3749,
+            "folds": 0
+          },
+          "20": {
+            "net": 14003,
+            "gross": 105115,
+            "hit_pct": 89.262481,
+            "calls": 20,
+            "tools": 20,
+            "input_now": 10048,
+            "folds": 0
+          },
+          "50": {
+            "net": 36652,
+            "gross": 670613,
+            "hit_pct": 95.849057,
+            "calls": 50,
+            "tools": 50,
+            "input_now": 25103,
+            "folds": 0
+          },
+          "100": {
+            "net": 74608,
+            "gross": 2594718,
+            "hit_pct": 97.795013,
+            "calls": 100,
+            "tools": 100,
+            "input_now": 52069,
+            "folds": 0
+          },
+          "200": {
+            "net": 147995,
+            "gross": 10237485,
+            "hit_pct": 98.915366,
+            "calls": 200,
+            "tools": 200,
+            "input_now": 101082,
+            "folds": 0
+          },
+          "250": {
+            "net": 185051,
+            "gross": 15946541,
+            "hit_pct": 99.131698,
+            "calls": 250,
+            "tools": 250,
+            "input_now": 126104,
+            "folds": 0
+          },
+          "300": {
+            "net": 220918,
+            "gross": 22894648,
+            "hit_pct": 99.274765,
+            "calls": 300,
+            "tools": 300,
+            "input_now": 151287,
+            "folds": 0
+          },
+          "400": {
+            "net": 295354,
+            "gross": 40603089,
+            "hit_pct": 99.455412,
+            "calls": 400,
+            "tools": 400,
+            "input_now": 201561,
+            "folds": 0
+          },
+          "500": {
+            "net": 368283,
+            "gross": 63327862,
+            "hit_pct": 99.564252,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 251594,
+            "folds": 0
+          }
+        },
+        "sensitivity": {
+          "one_mid": {
+            "net": 494339,
+            "gross": 63327862,
+            "hit_pct": 99.364907,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 251594,
+            "folds": 0
+          },
+          "one_late": {
+            "net": 596314,
+            "gross": 63327862,
+            "hit_pct": 99.203644,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 251594,
+            "folds": 0
+          },
+          "every_100": {
+            "net": 874090,
+            "gross": 63327862,
+            "hit_pct": 98.764369,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 251594,
+            "folds": 0
+          },
+          "272/240": {
+            "net": 381322,
+            "gross": 58104976,
+            "hit_pct": 99.502545,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 24512,
+            "folds": 1,
+            "fold_at": [
+              478
+            ]
+          },
+          "272/255616": {
+            "net": 368283,
+            "gross": 63327862,
+            "hit_pct": 99.564252,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 251594,
+            "folds": 0,
+            "fold_at": []
+          },
+          "400/360": {
+            "net": 368283,
+            "gross": 63327862,
+            "hit_pct": 99.564252,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 251594,
+            "folds": 0,
+            "fold_at": []
+          },
+          "plus_30_visible": {
+            "net": 398223,
+            "gross": 67085332,
+            "hit_pct": 99.566249,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 266564,
+            "folds": 0
+          },
+          "gap_3_if_reusable": {
+            "net": 345828,
+            "gross": 63327862,
+            "hit_pct": 99.599762,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 251594,
+            "folds": 0
+          }
+        }
+      },
+      "v2": {
+        "estimate": {
+          "fresh": 275402,
+          "cache": 62887723,
+          "output": 92737,
+          "net": 368139,
+          "gross": 63255862,
+          "input_now": 251450,
+          "peak": 251450,
+          "calls": 500,
+          "tools": 499,
+          "folds": 0,
+          "hit_pct": 99.563983,
+          "first": 1745,
+          "later": 366394,
+          "later_hit_pct": 99.566075
+        },
+        "first_cumulative_99": 215,
+        "checkpoints": {
+          "1": {
+            "net": 1745,
+            "gross": 1745,
+            "hit_pct": 0.0,
+            "calls": 1,
+            "tools": 1,
+            "input_now": 1327,
+            "folds": 0
+          },
+          "2": {
+            "net": 2573,
+            "gross": 3852,
+            "hit_pct": 40.849569,
+            "calls": 2,
+            "tools": 2,
+            "input_now": 1804,
+            "folds": 0
+          },
+          "8": {
+            "net": 4352,
+            "gross": 19354,
+            "hit_pct": 82.320018,
+            "calls": 8,
+            "tools": 8,
+            "input_now": 2886,
+            "folds": 0
+          },
+          "10": {
+            "net": 5317,
+            "gross": 26132,
+            "hit_pct": 83.755835,
+            "calls": 10,
+            "tools": 10,
+            "input_now": 3605,
+            "folds": 0
+          },
+          "20": {
+            "net": 13859,
+            "gross": 102235,
+            "hit_pct": 89.095895,
+            "calls": 20,
+            "tools": 20,
+            "input_now": 9904,
+            "folds": 0
+          },
+          "50": {
+            "net": 36508,
+            "gross": 663413,
+            "hit_pct": 95.825385,
+            "calls": 50,
+            "tools": 50,
+            "input_now": 24959,
+            "folds": 0
+          },
+          "100": {
+            "net": 74464,
+            "gross": 2580318,
+            "hit_pct": 97.788241,
+            "calls": 100,
+            "tools": 100,
+            "input_now": 51925,
+            "folds": 0
+          },
+          "200": {
+            "net": 147851,
+            "gross": 10208685,
+            "hit_pct": 98.913711,
+            "calls": 200,
+            "tools": 200,
+            "input_now": 100938,
+            "folds": 0
+          },
+          "250": {
+            "net": 184907,
+            "gross": 15910541,
+            "hit_pct": 99.130636,
+            "calls": 250,
+            "tools": 250,
+            "input_now": 125960,
+            "folds": 0
+          },
+          "300": {
+            "net": 220774,
+            "gross": 22851448,
+            "hit_pct": 99.274023,
+            "calls": 300,
+            "tools": 300,
+            "input_now": 151143,
+            "folds": 0
+          },
+          "400": {
+            "net": 295210,
+            "gross": 40545489,
+            "hit_pct": 99.454993,
+            "calls": 400,
+            "tools": 400,
+            "input_now": 201417,
+            "folds": 0
+          },
+          "500": {
+            "net": 368139,
+            "gross": 63255862,
+            "hit_pct": 99.563983,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 251450,
+            "folds": 0
+          }
+        },
+        "sensitivity": {
+          "one_mid": {
+            "net": 494051,
+            "gross": 63255862,
+            "hit_pct": 99.364639,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 251450,
+            "folds": 0
+          },
+          "one_late": {
+            "net": 596026,
+            "gross": 63255862,
+            "hit_pct": 99.203192,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 251450,
+            "folds": 0
+          },
+          "every_100": {
+            "net": 873370,
+            "gross": 63255862,
+            "hit_pct": 98.7641,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 251450,
+            "folds": 0
+          },
+          "272/240": {
+            "net": 381034,
+            "gross": 58032976,
+            "hit_pct": 99.502424,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 24368,
+            "folds": 1,
+            "fold_at": [
+              478
+            ]
+          },
+          "272/255616": {
+            "net": 368139,
+            "gross": 63255862,
+            "hit_pct": 99.563983,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 251450,
+            "folds": 0,
+            "fold_at": []
+          },
+          "400/360": {
+            "net": 368139,
+            "gross": 63255862,
+            "hit_pct": 99.563983,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 251450,
+            "folds": 0,
+            "fold_at": []
+          },
+          "plus_30_visible": {
+            "net": 398079,
+            "gross": 67013332,
+            "hit_pct": 99.565998,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 266420,
+            "folds": 0
+          },
+          "gap_3_if_reusable": {
+            "net": 345684,
+            "gross": 63255862,
+            "hit_pct": 99.599534,
+            "calls": 500,
+            "tools": 499,
+            "input_now": 251450,
+            "folds": 0
+          }
+        }
+      }
+    }
+  },
+  "workload_sensitivity": {
+    "mixed": {
+      "cli": {
+        "net": [
+          189258,
+          189487,
+          189717
+        ],
+        "hit_pct": [
+          99.671147,
+          99.671256,
+          99.671357
+        ]
+      },
+      "base": {
+        "net": [
+          85555,
+          85763,
+          85991
+        ],
+        "hit_pct": [
+          99.508231,
+          99.508756,
+          99.509465
+        ]
+      },
+      "v2": {
+        "net": [
+          85411,
+          85619,
+          85847
+        ],
+        "hit_pct": [
+          99.506164,
+          99.506692,
+          99.507409
+        ]
+      },
+      "paired_v2_minus_base": [
+        -144,
+        -144,
+        -144
+      ]
+    },
+    "heavy": {
+      "cli": {
+        "net": [
+          374888,
+          387976,
+          401974
+        ],
+        "hit_pct": [
+          99.581433,
+          99.590454,
+          99.598836
+        ]
+      },
+      "base": {
+        "net": [
+          356438,
+          369526,
+          383524
+        ],
+        "hit_pct": [
+          99.55388,
+          99.564609,
+          99.574718
+        ]
+      },
+      "v2": {
+        "net": [
+          356294,
+          369382,
+          383380
+        ],
+        "hit_pct": [
+          99.553593,
+          99.564339,
+          99.57447
+        ]
+      },
+      "paired_v2_minus_base": [
+        -144,
+        -144,
+        -144
+      ]
+    }
+  }
+}
