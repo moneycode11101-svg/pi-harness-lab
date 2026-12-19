@@ -1,0 +1,116 @@
+{
+  "preambles": {
+    "pilot": "You are an assistant running inside pi. Follow the requested outcome, constraints and output format. Answer directly when you have enough information. Reuse confirmed facts while current. Check relevant sources when details are missing or may have changed. Use read for files, grep for targeted search, and load_tools for missing capabilities. Keep precise references when needed. Check results against the request. For optimization, verify feasibility and whether a better solution exists. State material uncertainties.",
+    "v2": "You are an assistant running inside pi. Follow the requested outcome, constraints and output format. Answer directly when you have enough information. Reuse confirmed facts while current. Check relevant sources when details are missing or may have changed. Use read for files and grep for targeted search. Request related missing capabilities together with load_tools. Use tools already available directly. For large sources, narrow by path and line range. If a result is incomplete, retrieve the relevant part before drawing conclusions. Keep precise references when needed. Check results against the request, including units, edge cases and constraints. After changes, run a focused check. State material uncertainties and what remains unverified."
+  },
+  "startup": {
+    "base": [
+      "load_tools",
+      "read",
+      "ls",
+      "find",
+      "bash"
+    ],
+    "pilot": [
+      "load_tools",
+      "read",
+      "ls",
+      "find",
+      "bash",
+      "grep"
+    ],
+    "v2": [
+      "load_tools",
+      "read",
+      "ls",
+      "find",
+      "bash",
+      "grep"
+    ]
+  },
+  "wire_prompt_bytes": {
+    "base": 2132,
+    "pilot": 701,
+    "v2": 930
+  },
+  "forecast": {
+    "main": {
+      "0": {
+        "first": 1027,
+        "next_cache": 1024,
+        "net": {
+          "960": 2004.0215780726624,
+          "1024": 2004.0215780726624,
+          "1088": 3028.021578072662
+        }
+      },
+      "24": {
+        "first": 1051,
+        "next_cache": 1048,
+        "net": {
+          "960": 2028.0215780726624,
+          "1024": 2028.0215780726624,
+          "1088": 3076.021578072662
+        }
+      },
+      "57.25": {
+        "first": 1084.25,
+        "next_cache": 1081.25,
+        "net": {
+          "960": 2061.271578072662,
+          "1024": 2061.271578072662,
+          "1088": 3142.521578072662
+        }
+      },
+      "96": {
+        "first": 1123,
+        "next_cache": 1120,
+        "net": {
+          "960": 2100.021578072662,
+          "1024": 2100.021578072662,
+          "1088": 2100.021578072662
+        }
+      }
+    },
+    "search": {
+      "0": {
+        "first": 1002,
+        "next_cache": 0,
+        "net": {
+          "960": 1222.978434796289,
+          "1024": 2221.978434796289,
+          "1088": 3292.1609974827684
+        }
+      },
+      "24": {
+        "first": 1026,
+        "next_cache": 0,
+        "net": {
+          "960": 1246.978434796289,
+          "1024": 2269.978434796289,
+          "1088": 2269.978434796289
+        }
+      },
+      "57.25": {
+        "first": 1059.25,
+        "next_cache": 1056.25,
+        "net": {
+          "960": 1280.228434796289,
+          "1024": 1280.228434796289,
+          "1088": 2336.478434796289
+        }
+      },
+      "96": {
+        "first": 1098,
+        "next_cache": 1095,
+        "net": {
+          "960": 1318.978434796289,
+          "1024": 1318.978434796289,
+          "1088": 1318.978434796289
+        }
+      }
+    }
+  },
+  "reference": "8786f8e",
+  "candidate": "de27769"
+}

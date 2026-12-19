@@ -1,0 +1,83 @@
+{
+  "main": {
+    "tasks": [
+      {
+        "id": "sensor",
+        "prompt": "No tools. A sensor samples every 8 ms starting at t=3 ms. How many samples fall in [19,83) ms? Reply with the integer only.",
+        "expected": "8",
+        "files": []
+      },
+      {
+        "id": "latest",
+        "prompt": "Read state.csv. Use the read tool if available, otherwise run only cat state.csv in the working directory. No other commands. For each job take the latest t at or before 20, breaking ties by largest numeric rev. Among those winners keep only active=1. Give the total qty and their lines in file order. Header is L1. Reply only TOTAL|Lx,Ly,..., no spaces.",
+        "expected": "19|L6,L8,L9",
+        "files": [
+          "state.csv"
+        ]
+      },
+      {
+        "id": "replay",
+        "prompt": "No tools. Recompute from the same table for t strictly before 20. Give the retained active job letters in alphabetic order concatenated, then the total qty. Reply only LETTERS|TOTAL.",
+        "expected": "AD|17",
+        "files": []
+      },
+      {
+        "id": "convolution",
+        "prompt": "No tools. A 2D convolution has 12 input channels, 24 output channels, 4 groups, 3x3 kernels, one bias per output channel, stride 2, dilation 2, padding 2 on each side. Input HxW=19x23. Give trainable scalar count and output height and width. Reply only PARAMS|H|W.",
+        "expected": "672|10|12",
+        "files": []
+      },
+      {
+        "id": "join",
+        "prompt": "Read rates.csv. Use the read tool if available, otherwise run only cat rates.csv in the working directory. No other commands. Using the earlier active winners at t<=20 from state.csv (already in context), sum qty times cents, matching SKU exactly including case and zeros. Cite each used rates.csv line once in file order. Header L1. Reply only CENTS|Lx,Ly,..., no spaces.",
+        "expected": "971|L3,L5,L6",
+        "files": [
+          "rates.csv"
+        ]
+      },
+      {
+        "id": "allocation",
+        "prompt": "No tools. Nonnegative integers x,y satisfy 4x+7y<=43 and 7x+3y<=42. Maximize 17x+23y. Ties prefer lower x+y then lower x. Reply only x|y|maximum.",
+        "expected": "2|5|149",
+        "files": []
+      },
+      {
+        "id": "sync",
+        "prompt": "No tools. Video runs at exactly 30000/1001 frames per second, numbered from 0, with half-open frame intervals. A 48kHz audio event starts at sample 160160, numbered from 0. The audio starts 20 ms before video time zero. Which video frame contains the event? Integer only.",
+        "expected": "99",
+        "files": []
+      },
+      {
+        "id": "correction",
+        "prompt": "No tools. Return to the t<=20 order total in cents. The rate for lowercase t was mistyped, it should be 19 cents instead. All other entries stand. Reply only OLD|NEW|DIFFERENCE with integers where DIFFERENCE is NEW minus OLD, no plus sign.",
+        "expected": "971|983|12",
+        "files": []
+      }
+    ],
+    "files": {
+      "state.csv": "job,t,rev,sku,qty,active\nA,18,7,S-3,11,1\nB,19,2,S-03,9,1\nC,19,1,T,4,0\nA,20,9,S-03,12,1\nD,18,3,t,6,1\nB,19,10,S-3,7,0\nA,20,10,S-3,8,1\nC,20,1,S-03,5,1\nD,21,4,T,30,0\nE,21,1,S-3,20,1\n",
+      "rates.csv": "sku,cents\nT,41\nS-03,89\ns-3,111\nt,17\nS-3,53\n"
+    }
+  },
+  "search": {
+    "tasks": [
+      {
+        "id": "short",
+        "prompt": "2+3? Integer only.",
+        "expected": "5",
+        "files": []
+      },
+      {
+        "id": "lookup",
+        "prompt": "Use the grep tool on state.csv with pattern K27. If grep is missing, first enable the files group with load_tools. No other tools. Return only the matching record's integer qty.",
+        "expected": "613",
+        "files": [
+          "state.csv"
+        ]
+      }
+    ],
+    "files": {
+      "state.csv": "key,qty\nK00,131\nK01,260\nK02,389\nK03,518\nK04,143\nK05,272\nK06,401\nK07,530\nK08,155\nK09,284\nK10,413\nK11,542\nK12,167\nK13,296\nK14,425\nK15,554\nK16,179\nK17,308\nK18,437\nK19,566\nK20,191\nK21,320\nK22,449\nK23,578\nK24,203\nK25,332\nK26,461\nK27,613\nK28,215\nK29,344\nK30,473\nK31,602\nK32,227\nK33,356\nK34,485\nK35,110\nK36,239\nK37,368\nK38,497\nK39,122\nK40,251\nK41,380\nK42,509\nK43,134\nK44,263\nK45,392\nK46,521\nK47,146\nK48,275\nK49,404\nK50,533\nK51,158\nK52,287\nK53,416\nK54,545\nK55,170\nK56,299\nK57,428\nK58,557\nK59,182\nK60,311\nK61,440\nK62,569\nK63,194\nK64,323\nK65,452\nK66,581\nK67,206\nK68,335\nK69,464\nK70,593\nK71,218\nK72,347\nK73,476\nK74,101\nK75,230\nK76,359\nK77,488\nK78,113\nK79,242\n"
+    }
+  }
+}

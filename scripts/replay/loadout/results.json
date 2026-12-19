@@ -1,0 +1,635 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "meters": [
+    "fresh",
+    "cached",
+    "output"
+  ],
+  "runs": {
+    "main": {
+      "base": [
+        {
+          "task": "sensor",
+          "answer": "8",
+          "tools": [],
+          "ms": 1679,
+          "first_text_ms": 1616,
+          "calls": [
+            [
+              1212,
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "task": "latest",
+          "answer": "19|L6,L8,L9",
+          "tools": [
+            "read"
+          ],
+          "ms": 4717,
+          "first_text_ms": 4656,
+          "calls": [
+            [
+              98,
+              1209,
+              26
+            ],
+            [
+              174,
+              1304,
+              12
+            ]
+          ]
+        },
+        {
+          "task": "replay",
+          "answer": "AD|17",
+          "tools": [],
+          "ms": 1964,
+          "first_text_ms": 1914,
+          "calls": [
+            [
+              62,
+              1475,
+              7
+            ]
+          ]
+        },
+        {
+          "task": "convolution",
+          "answer": "672|10|12",
+          "tools": [],
+          "ms": 2078,
+          "first_text_ms": 2006,
+          "calls": [
+            [
+              95,
+              1534,
+              9
+            ]
+          ]
+        },
+        {
+          "task": "join",
+          "answer": "971|L3,L5,L6",
+          "tools": [
+            "read"
+          ],
+          "ms": 5163,
+          "first_text_ms": 5092,
+          "calls": [
+            [
+              103,
+              1626,
+              26
+            ],
+            [
+              69,
+              1726,
+              25
+            ]
+          ]
+        },
+        {
+          "task": "allocation",
+          "answer": "2|5|149",
+          "tools": [],
+          "ms": 4618,
+          "first_text_ms": 4542,
+          "calls": [
+            [
+              88,
+              1792,
+              46
+            ]
+          ]
+        },
+        {
+          "task": "sync",
+          "answer": "99",
+          "tools": [],
+          "ms": 2537,
+          "first_text_ms": 2483,
+          "calls": [
+            [
+              123,
+              1877,
+              23
+            ]
+          ]
+        },
+        {
+          "task": "correction",
+          "answer": "971|983|12",
+          "tools": [],
+          "ms": 2177,
+          "first_text_ms": 2043,
+          "calls": [
+            [
+              91,
+              1997,
+              9
+            ]
+          ]
+        }
+      ],
+      "pilot": [
+        {
+          "task": "sensor",
+          "answer": "8",
+          "tools": [],
+          "ms": 2101,
+          "first_text_ms": 2062,
+          "calls": [
+            [
+              1027,
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "task": "latest",
+          "answer": "19|L6,L8,L9",
+          "tools": [
+            "read"
+          ],
+          "ms": 4366,
+          "first_text_ms": 4194,
+          "calls": [
+            [
+              98,
+              1024,
+              26
+            ],
+            [
+              174,
+              1119,
+              12
+            ]
+          ]
+        },
+        {
+          "task": "replay",
+          "answer": "AD|17",
+          "tools": [],
+          "ms": 1727,
+          "first_text_ms": 1674,
+          "calls": [
+            [
+              62,
+              1290,
+              7
+            ]
+          ]
+        },
+        {
+          "task": "convolution",
+          "answer": "672|10|12",
+          "tools": [],
+          "ms": 5546,
+          "first_text_ms": 5534,
+          "calls": [
+            [
+              95,
+              1349,
+              25
+            ]
+          ]
+        },
+        {
+          "task": "join",
+          "answer": "971|L3,L5,L6",
+          "tools": [
+            "read"
+          ],
+          "ms": 4340,
+          "first_text_ms": 4268,
+          "calls": [
+            [
+              119,
+              1441,
+              26
+            ],
+            [
+              69,
+              1557,
+              25
+            ]
+          ]
+        },
+        {
+          "task": "allocation",
+          "answer": "2|5|149",
+          "tools": [],
+          "ms": 3452,
+          "first_text_ms": 3398,
+          "calls": [
+            [
+              88,
+              1623,
+              46
+            ]
+          ]
+        },
+        {
+          "task": "sync",
+          "answer": "99",
+          "tools": [],
+          "ms": 2404,
+          "first_text_ms": 2353,
+          "calls": [
+            [
+              123,
+              1708,
+              22
+            ]
+          ]
+        }
+      ],
+      "cli": [
+        {
+          "task": "sensor",
+          "answer": "8",
+          "tools": [],
+          "ms": 2029,
+          "first_text_ms": 1983,
+          "calls": [
+            [
+              9212,
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "task": "latest",
+          "answer": "19|L6,L8,L9",
+          "tools": [
+            "cat"
+          ],
+          "ms": 8068,
+          "first_text_ms": 2678,
+          "calls": [
+            [
+              98,
+              9209,
+              54
+            ],
+            [
+              81,
+              9304,
+              26
+            ],
+            [
+              187,
+              9382,
+              12
+            ]
+          ]
+        },
+        {
+          "task": "replay",
+          "answer": "AD|17",
+          "tools": [],
+          "ms": 2790,
+          "first_text_ms": 2736,
+          "calls": [
+            [
+              62,
+              9566,
+              7
+            ]
+          ]
+        },
+        {
+          "task": "convolution",
+          "answer": "672|10|12",
+          "tools": [],
+          "ms": 3408,
+          "first_text_ms": 3343,
+          "calls": [
+            [
+              95,
+              9625,
+              27
+            ]
+          ]
+        },
+        {
+          "task": "join",
+          "answer": "971|L3,L5,L6",
+          "tools": [
+            "cat"
+          ],
+          "ms": 5142,
+          "first_text_ms": 2268,
+          "calls": [
+            [
+              121,
+              9717,
+              45
+            ],
+            [
+              101,
+              9835,
+              25
+            ]
+          ]
+        },
+        {
+          "task": "allocation",
+          "answer": "2|5|149",
+          "tools": [],
+          "ms": 2872,
+          "first_text_ms": 2820,
+          "calls": [
+            [
+              88,
+              9933,
+              46
+            ]
+          ]
+        },
+        {
+          "task": "sync",
+          "answer": "99",
+          "tools": [],
+          "ms": 2248,
+          "first_text_ms": 2156,
+          "calls": [
+            [
+              123,
+              10018,
+              22
+            ]
+          ]
+        },
+        {
+          "task": "correction",
+          "answer": "971|983|12",
+          "tools": [],
+          "ms": 3854,
+          "first_text_ms": 3628,
+          "calls": [
+            [
+              90,
+              10138,
+              9
+            ]
+          ]
+        }
+      ],
+      "v2": [
+        {
+          "task": "sensor",
+          "answer": "8",
+          "tools": [],
+          "ms": 1646,
+          "first_text_ms": 1590,
+          "calls": [
+            [
+              1071,
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "task": "latest",
+          "answer": "19|L6,L8,L9",
+          "tools": [
+            "read"
+          ],
+          "ms": 4107,
+          "first_text_ms": 3993,
+          "calls": [
+            [
+              98,
+              1068,
+              26
+            ],
+            [
+              174,
+              1163,
+              12
+            ]
+          ]
+        },
+        {
+          "task": "replay",
+          "answer": "AD|17",
+          "tools": [],
+          "ms": 2450,
+          "first_text_ms": 2348,
+          "calls": [
+            [
+              62,
+              1334,
+              7
+            ]
+          ]
+        },
+        {
+          "task": "convolution",
+          "answer": "672|10|12",
+          "tools": [],
+          "ms": 1687,
+          "first_text_ms": 1664,
+          "calls": [
+            [
+              95,
+              1393,
+              9
+            ]
+          ]
+        },
+        {
+          "task": "join",
+          "answer": "971|L3,L5,L6",
+          "tools": [
+            "read"
+          ],
+          "ms": 4767,
+          "first_text_ms": 4625,
+          "calls": [
+            [
+              103,
+              1485,
+              26
+            ],
+            [
+              69,
+              1585,
+              25
+            ]
+          ]
+        },
+        {
+          "task": "allocation",
+          "answer": "2|5|149",
+          "tools": [],
+          "ms": 5125,
+          "first_text_ms": 4786,
+          "calls": [
+            [
+              88,
+              1651,
+              46
+            ]
+          ]
+        },
+        {
+          "task": "sync",
+          "answer": "99",
+          "tools": [],
+          "ms": 2178,
+          "first_text_ms": 2110,
+          "calls": [
+            [
+              123,
+              1736,
+              20
+            ]
+          ]
+        },
+        {
+          "task": "correction",
+          "answer": "971|983|12",
+          "tools": [],
+          "ms": 1695,
+          "first_text_ms": 1640,
+          "calls": [
+            [
+              88,
+              1856,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    "search": {
+      "pilot": [
+        {
+          "task": "short",
+          "answer": "5",
+          "tools": [],
+          "ms": 1772,
+          "first_text_ms": 1678,
+          "calls": [
+            [
+              1002,
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "task": "lookup",
+          "answer": "613",
+          "tools": [
+            "grep"
+          ],
+          "ms": 4483,
+          "first_text_ms": 4445,
+          "calls": [
+            [
+              1052,
+              0,
+              24
+            ],
+            [
+              47,
+              1049,
+              5
+            ]
+          ]
+        }
+      ],
+      "base": [
+        {
+          "task": "short",
+          "answer": "5",
+          "tools": [],
+          "ms": 1901,
+          "first_text_ms": 1836,
+          "calls": [
+            [
+              1184,
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "task": "lookup",
+          "answer": "613",
+          "tools": [
+            "load_tools",
+            "grep"
+          ],
+          "ms": 6030,
+          "first_text_ms": 5950,
+          "calls": [
+            [
+              53,
+              1181,
+              19
+            ],
+            [
+              370,
+              1231,
+              24
+            ],
+            [
+              47,
+              1598,
+              5
+            ]
+          ]
+        }
+      ],
+      "v2": [
+        {
+          "task": "short",
+          "answer": "5",
+          "tools": [],
+          "ms": 1693,
+          "first_text_ms": 1626,
+          "calls": [
+            [
+              1044,
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "task": "lookup",
+          "answer": "613",
+          "tools": [
+            "grep"
+          ],
+          "ms": 4472,
+          "first_text_ms": 4333,
+          "calls": [
+            [
+              53,
+              1041,
+              24
+            ],
+            [
+              47,
+              1091,
+              5
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
